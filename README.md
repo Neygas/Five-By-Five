@@ -5,11 +5,14 @@ king, queen, rook, bishop and knight shuffled on ranks 1 and 5 (each side shuffl
 You play White and move first.
 
 ## Screens
-- Home: Play (shows Continue when a level was left mid game), Level select, Customize (colour themes and piece sets, saved on the device),
+- Home: Play (shows Continue when a level was left mid game), Daily puzzle, Level select, Customize (colour themes and piece sets, saved on the device),
   how to play (top left) and settings with difficulty (top right).
 - Level select: beaten levels have a gold outline, the current level a red one, later levels are locked.
 - Game: only the board with Hint, Undo and Restart, plus a home button. A win shows confetti and
   Home or Next level; a loss offers Undo or Try again.
+
+- Daily puzzle: one start per local calendar day, the same for every player (day 1 is 9 December 2026).
+  Starts come from `tools/daily/daily.json`, separate from the levels. Solved days and the streak are saved on the device.
 
 ## Rules
 - Pawns move one square, no castling, no en passant, promotion is always to a queen.
@@ -25,6 +28,10 @@ You play White and move first.
 - `tools/levels/`: the 365 levels, the recorded winning game for each against the Hard
   computer, and the scripts that made and verify them (`node tools/levels/verify.js tools/levels/levels_detail.json`).
   If the engine or end rules change, rerun the batch and verify.
+- `tools/daily/`: the daily starts, each with a recorded winning game against the Hard computer
+  (`node tools/levels/verify.js tools/daily/daily_detail.json`). `batch_daily.js` tests new starts (skipping
+  the levels), `assemble_daily.js` merges them and updates the DAILY list in `index.html`. The list is append only:
+  day N always uses entry N, so never reorder or remove entries.
 - `tools/engine.js`: the same rules engine and computer opponent as a Node module, for level
   generation and testing.
 

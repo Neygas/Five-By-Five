@@ -40,6 +40,7 @@ h1{font-size:44px;line-height:1;margin:0;font-weight:700;letter-spacing:-.5px}
 .menu{display:flex;flex-direction:column;gap:12px;width:100%;max-width:340px}
 .big{min-height:60px;border-radius:16px;border:0;background:var(--pw);color:var(--pb);font:700 20px Rubik,system-ui,sans-serif;cursor:pointer;box-shadow:0 6px 0 rgba(0,0,0,.2);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.15;padding:8px}
 .big small{font-weight:400;font-size:14px;opacity:.75}
+.big.daily.done{box-shadow:0 0 0 3px var(--win),0 6px 0 rgba(0,0,0,.2)}
 .big.main{background:var(--acc);color:#fff;min-height:72px;font-size:24px}
 .big:active{transform:translateY(3px);box-shadow:0 3px 0 rgba(0,0,0,.2)}
 /* game */
@@ -128,6 +129,7 @@ h1{font-size:44px;line-height:1;margin:0;font-weight:700;letter-spacing:-.5px}
 <div><h1>Five by Five</h1><p class="sub">Shuffled 5x5 chess puzzles</p></div>
 <div class="menu">
 <button class="big main" id="play"><span id="playT">Play</span><small id="playS">Level 1</small></button>
+<button class="big daily" id="daily"><span>Daily puzzle</span><small id="dailyS"></small></button>
 <button class="big" data-go="levels">Level select</button>
 <button class="big" data-go="custom">Customize</button>
 </div></div>
@@ -163,6 +165,7 @@ h1{font-size:44px;line-height:1;margin:0;font-weight:700;letter-spacing:-.5px}
 <div class="card"><h3>Winning and losing</h3><ul><li>You win by checkmate, or when Black has no legal move left.</li><li>You lose if you are checkmated or have no legal move.</li><li>You also lose if the same position appears three times, or if you can no longer give checkmate (only your king left, or a lone bishop or knight against a bare king).</li></ul></div>
 <div class="card"><h3>Buttons</h3><ul><li>Hint: shows a strong move. The piece gets a gold outline and the target square a dashed circle.</li><li>Undo: takes back your last move and the computer's reply.</li><li>Restart: starts the level again.</li></ul></div>
 <div class="card"><h3>Levels</h3><p>Beat a level to unlock the next one. Gold outline: beaten. Red outline: your current level. Grey: still locked. Every level has been beaten in a test game against the Hard computer.</p></div>
+<div class="card"><h3>Daily puzzle</h3><p>One new start every day, the same for everyone who plays that day, and separate from the levels. It changes at midnight on your phone. Solve it on consecutive days to build a streak. Every daily start has also been beaten against the Hard computer.</p></div>
 </section>
 
 <section class="scr" id="s-custom">
@@ -284,6 +287,7 @@ const E = (() => {
 
 
 const PUZ=["KRBQN/nbkrq","KBRNQ/nrqkb","BKQRN/nrkbq","RQKNB/qbnkr","BNKQR/rqbkn","BRQNK/knqbr","BRQNK/rbqkn","RQNBK/qrnbk","BRKNQ/kbnqr","KRBNQ/bnkrq","QNRBK/nqrkb","KRNQB/qbkrn","NQKRB/kbnrq","NKRBQ/qnbkr","QNBKR/qrnbk","KRQNB/kbrqn","QNKRB/kqrbn","NKQRB/qrkbn","RNBKQ/nbkrq","BQKRN/nbrkq","BNQRK/nqrbk","BRKQN/qrkbn","QBNRK/bqknr","RBNQK/nkrbq","BNQKR/nrqbk","KNQRB/krbqn","NKBRQ/nqkbr","BRQNK/nrqkb","NRKQB/qbkrn","BQRNK/rqbnk","BKQNR/qnbrk","RNKQB/nqkbr","KNRQB/rbkqn","KBRNQ/rnqkb","NBQRK/nbqkr","RNBKQ/bnkqr","RQKNB/nrqkb","QBKRN/brqkn","NKQRB/qknbr","BKQNR/bqrnk","KNBQR/rbqnk","KBQNR/qbrkn","NQKRB/qkbnr","KRNQB/rnqkb","KNRBQ/qkrbn","NBQKR/bqrkn","QNRKB/qnkbr","NQKRB/qbknr","NRQKB/brkqn","RQKBN/bkqrn","BNKQR/qrbkn","RKBQN/nrkbq","KRQNB/bkqrn","NRBQK/qbkrn","BNRQK/bnkqr","NQRKB/knrbq","KBQRN/bkrnq","QRKBN/rqkbn","BRKNQ/krbnq","QRNKB/rqbnk","RBQNK/bnkrq","QRKNB/knqbr","QRNKB/qknbr","QRBNK/rbkqn","KBQRN/nqrkb","NKBQR/nqbkr","BRQKN/brqkn","BRKNQ/rbkqn","QRKBN/bqknr","KRNQB/qkbnr","RKBQN/kqbrn","QBRKN/kqbrn","QKBNR/nbkrq","KNRQB/nrbkq","BQRKN/rbqkn","QRBNK/kqbnr","KNBRQ/rnbqk","KNRBQ/knrqb","RKBNQ/bkrnq","RKBQN/rnkbq","RKBQN/qbrnk","KRQNB/nrqbk","QNRKB/knqrb","QRBNK/rbknq","QBNRK/rnbkq","KNRQB/rnqbk","BRKQN/rkbqn","BKQNR/bkqrn","BQKRN/bknrq","BKNRQ/nrbkq","NQBRK/rbkqn","BRQNK/qnrkb","NKBRQ/rbqnk","RBQKN/nkqbr","QRNBK/rnbkq","BNKRQ/qrbkn","BNKQR/bqknr","KQBRN/bnrkq","NQBRK/nbrqk","NQBRK/rnkbq","KRNQB/bnkqr","NBQRK/nqbrk","BNKRQ/rkbqn","KBRNQ/nkbqr","RKNQB/qrbnk","KRBNQ/rnkqb","NBRKQ/knrqb","KRQNB/krbnq","KNRBQ/rqknb","KRBNQ/kbnrq","BQRKN/rqknb","QKBRN/brnkq","KNRQB/bknrq","BKQNR/rbqnk","QKNRB/qknrb","NBKRQ/qbrnk","RKQNB/nrbqk","BNQKR/rbkqn","QKNBR/nqrbk","KNRQB/bqnkr","KRQNB/bnrkq","BRKQN/rqbnk","RQNBK/qrnkb","QRBKN/nqrbk","KQNRB/brnqk","NQKBR/rbnkq","NKRQB/nbqrk","BQKNR/nkbrq","RBKNQ/kbrnq","BRKQN/qrbkn","NRQKB/nqbkr","BNKQR/qrknb","QNRBK/brkqn","KNQBR/rbnqk","KNQRB/brqkn","QNRKB/bqnkr","QRBNK/bnqkr","NKBRQ/nbqkr","QBRNK/nqrkb","NKRQB/rqnkb","RKNBQ/qkbrn","RBQNK/rkbnq","NQKBR/brqnk","BKNQR/qbrkn","NBKRQ/krbqn","QNRBK/rnbkq","NBRKQ/kbqrn","KRNQB/qrbnk","QBNRK/brnqk","QNBRK/nrbkq","NQBRK/kqbrn","NRQBK/qrbkn","QBNRK/kbqrn","QNKRB/qnrbk","KRNQB/rbkqn","BNQKR/qrbnk","RKBNQ/nkbrq","KNBRQ/qbnrk","NBQKR/kqbrn","QRKBN/rqbnk","QKNRB/nbqrk","KQBNR/qkbrn","KBRNQ/nkqrb","QKNRB/rknqb","RKQBN/bnrqk","NBKRQ/rnkbq","NBQRK/brnqk","BQNKR/bqnrk","NRQBK/nkqbr","KQRBN/qnrbk","QNKBR/bnqkr","QBRNK/kqrnb","QKBRN/rqbkn","QRKBN/qknbr","BRNQK/qrkbn","QKRBN/rkbqn","NQRKB/rbnkq","BQRNK/qrknb","NRKBQ/qbnrk","KRNBQ/nkbqr","RQBKN/brkqn","NKQBR/bknqr","KRBNQ/rnbkq","KBQRN/kqnrb","KRQNB/bkrnq","NKQRB/qnbrk","QRNBK/kbqrn","KBNQR/nkbqr","KQBRN/brknq","QBKRN/rnkbq","BQKNR/qkrbn","RQNKB/bnkqr","QBRKN/rnbkq","RNQKB/rqnkb","NBQRK/nkrbq","RNQBK/nbkrq","NBRKQ/qrnkb","BRKQN/brknq","KBQRN/krnbq","NKBRQ/bqrkn","KRQNB/rbkqn","KQBNR/qbknr","QNRBK/rnqbk","BKNRQ/bnrqk","BKQRN/nqrkb","KQNBR/qbkrn","QKRBN/rnbkq","RKQNB/brkqn","BQRKN/nqbkr","KBQRN/bqnrk","BRQNK/kbrnq","BNRQK/nbkrq","QRKBN/rknbq","NBRKQ/nqrbk","NBQRK/qrbkn","QKRBN/nqbrk","KNQBR/rqkbn","KNQRB/bnkrq","BKNQR/brkqn","BQRNK/rbqkn","RQKBN/nqkbr","KQBNR/brqnk","NRQKB/bnkqr","KBQRN/rqbkn","NQBRK/kqnrb","QBRKN/nrkqb","RKQBN/brnqk","NBQKR/krqnb","KQNBR/brnqk","KRBQN/bqnkr","NKQBR/nrqkb","NQBKR/kbrqn","KBNQR/qbnkr","BRKQN/brqnk","KQNBR/nkrqb","KBQRN/bnqkr","QBRKN/rqnkb","KQNRB/nrqbk","QBNRK/nbkrq","RNKQB/rbknq","NQRKB/knrqb","QBNKR/bkqnr","KRNBQ/knqrb","NQKBR/knqbr","QNKRB/nqrkb","BKNRQ/qrbkn","RBKNQ/brnqk","RNKBQ/nbqrk","KQRNB/nqkbr","KBNRQ/rnqkb","QRKNB/rkqbn","QBRKN/bkqrn","KNBQR/bkrqn","QNRKB/qknbr","QKNBR/bknqr","RNQBK/rnkbq","KRNBQ/rbnkq","NQBRK/qbrkn","NQKRB/rqbnk","KNQBR/qrkbn","QBRNK/qnrbk","KBQRN/nkbqr","KRBQN/kqbnr","RBKNQ/brnkq","BNRQK/nqbrk","QBRKN/rkbqn","KRBQN/bkrqn","BKNRQ/rnbkq","NBRQK/krqnb","KQBRN/qnbkr","BNQRK/krqnb","NQBRK/qbnkr","NKQBR/knbqr","BQNRK/brqnk","QNKBR/krbqn","NRKQB/bknrq","RNBKQ/qrbnk","KQNBR/bkqrn","KNBRQ/qrknb","KQNBR/nqrkb","NBKQR/bqnrk","RQKNB/qbrnk","RNKQB/nrbqk","RBKQN/qbrkn","BKQNR/bkqnr","BNKQR/brnkq","QKBNR/qnbkr","BRKNQ/bnkrq","NQRBK/nbqkr","NBRQK/kbqnr","RKNBQ/nkrbq","QNBRK/rnqbk","NRBKQ/brqkn","NKBQR/nrqkb","BNRQK/qbkrn","RKBNQ/rkqbn","BQNKR/rbqnk","QRBNK/rnbkq","BNKQR/kqnrb","KBNQR/krnqb","NKQRB/bknqr","BNKRQ/bnkqr","RKQNB/bknqr","KQNBR/rbnqk","NBKRQ/qnrbk","KNRQB/rkqnb","NKRBQ/brnqk","BNKQR/nbkqr","RKBQN/kbqnr","QKRBN/qbkrn","RBNQK/nqkbr","RBKNQ/nkqbr","QRNKB/qnbrk","RKQNB/bknrq","RBNQK/rbknq","KQNBR/bqnrk","QKBRN/qnkbr","RQKNB/nbqrk","QBNKR/kbnqr","NRBKQ/qbrkn","KBQRN/nrqbk","NBQKR/qrknb","RKQBN/nrbkq","KNRQB/brqnk","BRNKQ/kqbrn","KQBNR/bkqrn","QBKRN/knqbr","NBKQR/qknrb","BNQKR/rnkbq","KQRBN/krnqb","QNBRK/qkbrn","KBRQN/knbqr","KQBRN/rbqkn","BNRKQ/kbrnq","BQKRN/nrqkb","RKBQN/rkbnq","NBRQK/qbkrn","RKQBN/rnqbk","NRKBQ/nqbrk","RKQBN/qkbnr","NQKBR/nqrkb","QNBKR/qrkbn","NBKRQ/nrkbq","RNKBQ/nrkbq","KBNQR/rqbnk","KBQNR/qbknr","BQKRN/kqnrb","NBKQR/brknq","NKBQR/kqnrb","NKBRQ/qbnkr","QKNBR/rqnkb","KBNRQ/qrnbk","KRQNB/rknqb","RNQBK/bqknr","RNBKQ/nqbkr","RBNQK/qbnkr","RKNBQ/rnkbq","NRBKQ/nqkrb","RQBKN/nbqkr","RQKNB/rbnqk","KQBNR/qrnkb","BRNQK/nqrkb","RQKBN/bnkrq","KQNRB/nkbqr","RQBNK/nqrkb"];
+const DAILY=["NKRQB/rbqnk","NRKQB/qknbr","NBQRK/qnbkr","NKRBQ/kbnqr","NBKQR/knrbq","QRBNK/kbrnq","QRBNK/nrqbk","QBRKN/rqbnk","RKNQB/knrqb","QRBKN/qkrbn","NRKQB/qnbrk","BKNRQ/kqrnb","RNBQK/bkrqn","KRQBN/kqnbr","KQNBR/knrqb","QRKBN/qknrb","BKRNQ/rnkqb","NRBQK/qrknb","KQBNR/nrbqk","NKRQB/bqrnk","RNKQB/qbknr","QRKNB/rnkqb","RBQNK/nbkqr","BRQKN/nbrkq","NQRBK/qkbrn","NQKBR/nrbqk","QRBKN/rqbkn","QNBKR/qbnkr","KQBNR/kbqnr","QRKBN/kqrbn","BNRQK/qrkbn","NKBRQ/qnbrk"];
 const SVG={
 P:'<circle class="b" cx="20" cy="13" r="6"/><path class="b" d="M14 31 17 20h6l3 11z"/>',
 R:'<path class="b" d="M13 31l1-17h12l1 17z"/><path class="b" d="M11 14V7h4v3h3V7h4v3h3V7h4v7z"/>',
@@ -309,8 +313,15 @@ const pieceSvg=(p,set=pset)=>{const W=p===p.toUpperCase(),t=p.toUpperCase(),S=SE
 const $=id=>document.getElementById(id);
 const LV=[{d:2,n:150,name:'Easy'},{d:3,n:25,name:'Normal'},{d:5,n:0,name:'Hard'}];
 const store=(k,v)=>{try{v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}};
-let solved=new Set(),lvl=1,idx=0,saved=null,theme='cobalt';
+let solved=new Set(),lvl=1,idx=0,saved=null,theme='cobalt',dwon=new Set(),dsave=null,day=0;
 try{solved=new Set(JSON.parse(localStorage.getItem('fxf2-won')||'[]'));lvl=+(localStorage.getItem('fxf-lvl')??1)||0;saved=JSON.parse(localStorage.getItem('fxf3-save')||'null');theme=localStorage.getItem('fxf-theme')||'cobalt';pset=localStorage.getItem('fxf-pieces')||'classic'}catch(e){}
+try{dwon=new Set(JSON.parse(localStorage.getItem('fxf-dwon')||'[]'));dsave=JSON.parse(localStorage.getItem('fxf-dsave')||'null')}catch(e){}
+// Daily puzzle: day 1 is 9 December 2026 (local date). Every player gets the same start on the same date.
+const D0=Date.UTC(2026,11,9);
+const today=()=>{const d=new Date();return Math.round((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-D0)/864e5)+1};
+const dcode=n=>DAILY[((n-1)%DAILY.length+DAILY.length)%DAILY.length];
+const streak=()=>{let n=today(),c=0;if(!dwon.has(n))n--;while(dwon.has(n)){c++;n--}return c};
+const plural=(n,w)=>`${n} ${w}${n===1?'':'s'}`;
 if(!SETS[pset])pset='classic';
 // Levels unlock in order: the current level is the first one not yet beaten.
 const cur=()=>{let i=0;while(i<PUZ.length&&solved.has(i))i++;return Math.min(i,PUZ.length-1)};
@@ -340,7 +351,16 @@ function renderHome(){
   const c=saved&&saved.hist&&saved.hist.length;
   $('playT').textContent=c?'Continue':'Play';
   $('playS').textContent=c?`Level ${saved.idx+1}`:allDone()?'All levels beaten':`Level ${cur()+1}`;
+  const t=today(),st=streak(),done=dwon.has(t);
+  if(dsave&&dsave.day!==t){dsave=null;store('fxf-dsave',null);}
+  $('daily').classList.toggle('done',done);
+  if(done){const n=new Date(),m=Math.max(1,Math.ceil((new Date(n.getFullYear(),n.getMonth(),n.getDate()+1)-n)/6e4));
+    $('dailyS').textContent=`Solved, streak ${st}. Next in ${m>=60?Math.floor(m/60)+'h ':''}${m%60}m`;}
+  else $('dailyS').textContent=`${dsave?'Continue ':''}#${t}${st?`, streak ${st}`:''}`;
 }
+$('daily').onclick=()=>{const t=today();if(dsave&&dsave.day===t){day=t;restore(dsave);}else loadDaily(t);show('game');};
+setInterval(()=>{if(screen==='home'&&!document.hidden)renderHome()},30000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&screen==='home')renderHome()});
 $('play').onclick=()=>{if(saved&&saved.hist&&saved.hist.length)resume();else load(cur());show('game');};
 
 /* ---------- level select ---------- */
@@ -375,17 +395,27 @@ $('sets').addEventListener('click',e=>{const t=e.target.closest('[data-p]');if(!
 applyTheme();
 
 /* ---------- game ---------- */
-function save(){saved=state==='play'&&hist.length?{idx,b,hist,last,reps}:null;store('fxf3-save',saved?JSON.stringify(saved):null);}
-function fresh(i){idx=i;const [pw,pb=pw.toLowerCase()]=PUZ[idx].split('/');b=Array(25).fill('');for(let f=0;f<5;f++){b[f]=pw[f];b[5+f]='P';b[15+f]='p';b[20+f]=pb[f];}}
-function load(i){clearTimeout(timer);fresh((i+PUZ.length)%PUZ.length);
-  sel=null;last=null;hint=null;busy=false;state='play';hist=[];reps={};reps[key(b,'w')]=1;save();closeOv();render();}
-function resume(){clearTimeout(timer);idx=saved.idx;b=saved.b;hist=saved.hist;last=saved.last;reps=saved.reps;sel=null;hint=null;busy=false;state='play';closeOv();render();}
-function win(why){state='won';solved.add(idx);store('fxf2-won',JSON.stringify([...solved]));
+function save(){if(day){dsave=state==='play'&&hist.length?{day,b,hist,last,reps}:null;store('fxf-dsave',dsave?JSON.stringify(dsave):null);return;}
+  saved=state==='play'&&hist.length?{idx,b,hist,last,reps}:null;store('fxf3-save',saved?JSON.stringify(saved):null);}
+function fresh(i){idx=i;setup(PUZ[idx]);}
+function setup(code){const [pw,pb=pw.toLowerCase()]=code.split('/');b=Array(25).fill('');for(let f=0;f<5;f++){b[f]=pw[f];b[5+f]='P';b[15+f]='p';b[20+f]=pb[f];}}
+function load(i){clearTimeout(timer);day=0;fresh((i+PUZ.length)%PUZ.length);begin();}
+function loadDaily(n){clearTimeout(timer);day=n;setup(dcode(n));begin();}
+const restart=()=>day?loadDaily(day):load(idx);
+function begin(){sel=null;last=null;hint=null;busy=false;state='play';hist=[];reps={};reps[key(b,'w')]=1;save();closeOv();render();}
+function resume(){idx=saved.idx;day=0;restore(saved);}
+function restore(s){clearTimeout(timer);b=s.b;hist=s.hist;last=s.last;reps=s.reps;sel=null;hint=null;busy=false;state='play';closeOv();render();}
+function win(why){
+  if(day){state='won';dwon.add(day);store('fxf-dwon',JSON.stringify([...dwon].sort((a,c)=>a-c).slice(-400)));
+    const st=streak(),mv=hist.length,d=day;
+    openOv('won',why,`Daily puzzle #${d} solved in ${plural(mv,'move')} on ${LV[lvl].name}. Streak: ${plural(st,'day')}.`,'Home',goHome,'Share',()=>shareDaily(d,mv,st));
+    confetti();return;}
+  state='won';solved.add(idx);store('fxf2-won',JSON.stringify([...solved]));
   const nx=idx+1<PUZ.length?idx+1:null;
   openOv('won',why,nx!==null?`Level ${idx+1} beaten on ${LV[lvl].name}.`:'That was the last level. Every level is beaten.',
     'Home',goHome,nx!==null?'Next level':'Level select',()=>nx!==null?load(nx):show('levels','replace'));
   confetti();}
-function lose(t,p){state='lost';openOv('lost',t,p,'Undo',undo,'Try again',()=>load(idx));}
+function lose(t,p){state='lost';openOv('lost',t,p,'Undo',undo,'Try again',restart);}
 function over(c){ // check game end with side c to move; returns true if ended
   const st=E.status(b,c);
   if(st==='mate'){c==='b'?win('Checkmate!'):lose('Checkmated','The computer mated your king.');return true;}
@@ -402,7 +432,7 @@ function render(){
     const lab=sqName(s)+(p?' '+(p===p.toUpperCase()?'white ':'black ')+NM(p):'');
     h+=`<button class="${cls}" data-s="${s}" role="gridcell" aria-label="${lab}">${p?pieceSvg(p):''}${tgt?(p?'<i class="ring"></i>':'<i class="dot"></i>'):''}${f===4?`<span class="co r">${r+1}</span>`:''}${r===0?`<span class="co f">${'abcde'[f]}</span>`:''}</button>`;}
   $('bd').innerHTML=h;
-  $('glab').innerHTML=`Level ${idx+1}<small>${LV[lvl].name}</small>`;
+  $('glab').innerHTML=`${day?'Daily #'+day:'Level '+(idx+1)}<small>${LV[lvl].name}</small>`;
   $('undo').disabled=busy||!hist.length;$('hint').disabled=busy||state!=='play';$('reset').disabled=busy&&!hist.length;
 }
 function tap(s){
@@ -418,19 +448,26 @@ function move(m){
   b=E.apply(b,m);last=m;sel=null;hint=null;reps[key(b,'b')]=(reps[key(b,'b')]||0)+1;
   if(over('b')){save();render();return;}
   busy=true;render();
-  const wait=350+Math.random()*550+(Math.random()<.1?400:0),t0=performance.now(),me=idx;
+  const wait=350+Math.random()*550+(Math.random()<.1?400:0),t0=performance.now(),me=idx,md=day;
   timer=setTimeout(()=>{const L=LV[lvl];
     const r=E.think(b,'b',L.d,L.n,nb=>reps[key(nb,'w')]>=2?'win':null);
-    timer=setTimeout(()=>{if(me===idx&&busy)blackMoves(r)},Math.max(0,wait-(performance.now()-t0)));},40);
+    timer=setTimeout(()=>{if(me===idx&&md===day&&busy)blackMoves(r)},Math.max(0,wait-(performance.now()-t0)));},40);
 }
 function blackMoves(r){
   const d=desc(r,b);b=E.apply(b,r);last=r;busy=false;reps[key(b,'w')]=(reps[key(b,'w')]||0)+1;
   if(!over('w'))say((E.inCheck(b,'w')?'Check. ':'')+'Black played '+d+'.');save();render();}
 function undo(){if(busy||!hist.length)return;const h=hist.pop();b=h.b;last=h.last;reps=h.reps;sel=null;hint=null;state='play';closeOv();save();render();}
 $('bd').addEventListener('click',e=>{const t=e.target.closest('.sq');if(t)tap(+t.dataset.s)});
-$('reset').onclick=()=>load(idx);
+$('reset').onclick=restart;
 $('undo').onclick=undo;
 $('hint').onclick=()=>{if(busy||state!=='play')return;$('hint').disabled=true;setTimeout(()=>{const m=E.think(b,'w',4,0,nb=>reps[key(nb,'b')]>=2?'loss':null);if(!m)return;hint=m;sel=null;say(`Hint: move your ${NM(b[m.from])} from ${sqName(m.from)} to ${sqName(m.to)}.`);render();},40);};
+
+function shareDaily(d,mv,st){
+  const txt=`Five by Five daily #${d}: solved in ${plural(mv,'move')} on ${LV[lvl].name}. Streak: ${plural(st,'day')}.`,url=location.href.split(/[?#]/)[0];
+  const done=()=>{$('ovB').textContent='Copied'};
+  if(navigator.share)navigator.share({text:txt,url}).catch(()=>{});
+  else if(navigator.clipboard)navigator.clipboard.writeText(txt+' '+url).then(done,()=>{});
+}
 
 /* ---------- end of game popup ---------- */
 function openOv(kind,t,p,a,fa,bt,fb){const pop=$('ov').firstElementChild;pop.className='pop '+kind;$('ovT').textContent=t;$('ovP').textContent=p;
