@@ -3,6 +3,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Five by Five</title>
 <meta name="claude:search" content="Five by Five, a 5x5 chess puzzle game against the computer. Home screen with Play or Continue, level select and customize; settings for difficulty and a how to play page. Each side has a king, queen, rook, bishop, knight and five pawns; the back rank pieces are shuffled per level and you win by checkmating the computer. Cobalt ground, sand coloured board, confetti on a win.">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('fxf-theme')||'cobalt'}catch(e){}</script>
 <link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#2a44c9"><link rel="apple-touch-icon" href="icons/icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
@@ -10,9 +11,15 @@
 /* VOICE: playful but tidy, a pocket puzzle app
    IDEA: a travel chess set, the board is the whole screen
    COLOUR and TYPE: cobalt ground, sand and slate squares, coral accent, gold for wins; Rubik
-   LAYOUT: one screen at a time: home, levels, game, settings, rules, customize */
-:root{color-scheme:light dark;--bg:light-dark(#2a44c9,#121a4a);--panel:light-dark(#3651d6,#1b2560);--ink:#fff;--soft:light-dark(#d9defa,#aab3e6);
+   LAYOUT: one screen at a time: home, levels, game, settings, rules, customize
+   THEMES: each theme only swaps the colour variables below; the player picks one in Customize */
+:root,[data-theme=cobalt]{color-scheme:light dark;--bg:light-dark(#2a44c9,#121a4a);--panel:light-dark(#3651d6,#1b2560);--ink:#fff;--soft:light-dark(#d9defa,#aab3e6);
 --lt:#f1e9d8;--dk:#8c97c9;--acc:#ff5a3c;--win:#ffd23f;--pw:#fffaf0;--pb:#1b1d2e}
+[data-theme=sage]{color-scheme:dark;--bg:#3d6a55;--panel:#4a7a63;--ink:#fff;--soft:#d3e6da;--lt:#eef0e1;--dk:#94b09a;--acc:#ee7d45;--win:#ffd23f;--pw:#fffbf2;--pb:#1d2a24}
+[data-theme=lagoon]{color-scheme:dark;--bg:#0f6670;--panel:#187680;--ink:#fff;--soft:#cdeaea;--lt:#f2ecdc;--dk:#7fb2ae;--acc:#ff7558;--win:#ffd23f;--pw:#fffaf0;--pb:#14272b}
+[data-theme=dusk]{color-scheme:dark;--bg:#4a3566;--panel:#58427a;--ink:#fff;--soft:#ddd1ee;--lt:#f4e7e1;--dk:#a68dba;--acc:#ff7a6b;--win:#ffd23f;--pw:#fffaf3;--pb:#241830}
+[data-theme=paper]{color-scheme:light;--bg:#efe6d2;--panel:#e2d5ba;--ink:#2b2418;--soft:#6a5c44;--lt:#fbf6ea;--dk:#c6a578;--acc:#d4553a;--win:#e2a400;--pw:#fffdf7;--pb:#2b2418}
+[data-theme=night]{color-scheme:dark;--bg:#15171c;--panel:#23262e;--ink:#f1f2f5;--soft:#a6acb9;--lt:#cdd0d7;--dk:#5f6676;--acc:#ff8a5c;--win:#ffd23f;--pw:#f6f3ec;--pb:#111317}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Rubik,system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
@@ -43,8 +50,8 @@ h1{font-size:44px;line-height:1;margin:0;font-weight:700;letter-spacing:-.5px}
 .sq{aspect-ratio:1;position:relative;border:0;padding:0;margin:0;cursor:pointer;display:grid;place-items:center;font:inherit}
 .sq.l{background:var(--lt)}.sq.d{background:var(--dk)}
 .sq:focus-visible{outline:3px solid var(--win);outline-offset:-3px;z-index:2}
-.sq.last::before{content:"";position:absolute;inset:0;background:rgba(255,210,63,.42)}
-.sq.sel::before{content:"";position:absolute;inset:0;background:rgba(255,90,60,.55)}
+.sq.last::before{content:"";position:absolute;inset:0;background:color-mix(in srgb,var(--win) 42%,transparent)}
+.sq.sel::before{content:"";position:absolute;inset:0;background:color-mix(in srgb,var(--acc) 55%,transparent)}
 .sq.hint::before{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 5px var(--win)}
 .sq.chk::before{content:"";position:absolute;inset:0;background:radial-gradient(circle,rgba(255,40,40,.85) 0,rgba(255,40,40,0) 70%)}
 .sq.tgt::after{content:"";position:absolute;inset:18%;border-radius:50%;border:5px dashed var(--win)}
@@ -56,6 +63,8 @@ h1{font-size:44px;line-height:1;margin:0;font-weight:700;letter-spacing:-.5px}
 .co.f{left:4px;bottom:3px}.co.r{right:4px;top:3px}
 .w .b{fill:var(--pw);stroke:var(--pb)}.k .b{fill:var(--pb);stroke:var(--pw)}
 .w .x{stroke:var(--pb);fill:none}.k .x{stroke:var(--pw);fill:none}
+.w .y{fill:var(--pb);stroke:none}.k .y{fill:var(--pw);stroke:none}
+.w .t{fill:var(--pb)}.k .t{fill:var(--pw)}.t{font:700 15px Rubik,system-ui,sans-serif;stroke:none}
 .ctl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:auto;padding-top:8px}
 .tool{min-height:64px;border-radius:14px;border:0;background:var(--pw);color:var(--pb);font:500 15px Rubik,system-ui,sans-serif;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;box-shadow:0 5px 0 rgba(0,0,0,.2)}
 .tool svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
@@ -64,9 +73,9 @@ h1{font-size:44px;line-height:1;margin:0;font-weight:700;letter-spacing:-.5px}
 .cnt{color:var(--soft);font-size:15px}
 .grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
 .tile{aspect-ratio:1;border-radius:12px;border:3px solid transparent;font:700 18px Rubik,system-ui,sans-serif;cursor:pointer;background:var(--pw);color:var(--pb)}
-.tile.done{border-color:var(--win);box-shadow:0 0 0 2px rgba(255,210,63,.35)}
-.tile.cur{border-color:var(--acc);box-shadow:0 0 0 3px rgba(255,90,60,.45);background:#fff}
-.tile.lock{background:rgba(255,255,255,.12);color:rgba(255,255,255,.45);cursor:default}
+.tile.done{border-color:var(--win);box-shadow:0 0 0 2px color-mix(in srgb,var(--win) 35%,transparent)}
+.tile.cur{border-color:var(--acc);box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 45%,transparent);background:#fff}
+.tile.lock{background:color-mix(in srgb,var(--ink) 12%,transparent);color:color-mix(in srgb,var(--ink) 45%,transparent);cursor:default}
 /* settings, rules */
 .card{background:var(--panel);border-radius:16px;padding:16px}
 .card h3{margin:0 0 4px;font-size:18px}
@@ -76,7 +85,18 @@ h1{font-size:44px;line-height:1;margin:0;font-weight:700;letter-spacing:-.5px}
 .seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
 .seg button{min-height:48px;border-radius:12px;border:2px solid var(--soft);background:transparent;color:var(--ink);font:500 16px Rubik,system-ui,sans-serif;cursor:pointer}
 .seg button[aria-checked=true]{background:var(--pw);color:var(--pb);border-color:var(--pw)}
-.soon{flex:1;display:grid;place-items:center;text-align:center;color:var(--soft)}
+/* customize */
+.pv{width:100%;max-width:300px;margin:0 auto;border-radius:12px;box-shadow:0 10px 0 rgba(0,0,0,.18)}
+.pv .sq{cursor:default}
+.opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+.opt{border:3px solid transparent;border-radius:14px;padding:8px 6px 6px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;font:500 14px Rubik,system-ui,sans-serif;line-height:1.2}
+.opt[aria-checked=true]{border-color:var(--win)}
+.sw{background:var(--bg);color:var(--ink)}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);width:54px;height:54px;border-radius:8px;overflow:hidden;box-shadow:0 3px 0 rgba(0,0,0,.2)}
+.mini i{background:var(--dk)}.mini i:nth-child(odd){background:var(--lt)}.mini i.a{background:var(--acc)}
+.ps{background:var(--panel);color:var(--ink)}
+.trio{display:flex;align-items:center;justify-content:center;background:var(--lt);border-radius:8px;width:100%;height:54px;padding:0 2px}
+.trio svg{width:33%;height:100%;filter:drop-shadow(0 2px 0 rgba(0,0,0,.18))}
 /* end of game */
 .ov{position:fixed;inset:0;background:rgba(10,14,40,.55);display:none;place-items:center;padding:20px;z-index:10}
 .ov.on{display:grid}
@@ -147,7 +167,9 @@ h1{font-size:44px;line-height:1;margin:0;font-weight:700;letter-spacing:-.5px}
 
 <section class="scr" id="s-custom">
 <div class="top"><button class="ico" data-back aria-label="Back"><svg><use href="#i-back"/></svg></button><h2>Customize</h2></div>
-<div class="soon"><div><h3 style="margin:0 0 6px;color:var(--ink)">Coming soon</h3><p style="margin:0">Colour themes and piece sets will live here.</p></div></div>
+<div class="board pv" id="pv" aria-label="Preview of your board"></div>
+<div class="card"><h3>Colours</h3><p>Pick a calm palette for the whole game.</p><div class="opts" id="themes" role="radiogroup" aria-label="Colour theme"></div></div>
+<div class="card"><h3>Pieces</h3><p>Pick how the pieces look. Choices are saved on this device.</p><div class="opts" id="sets" role="radiogroup" aria-label="Piece set"></div></div>
 </section>
 
 <div class="ov" id="ov"><div class="pop" role="dialog" aria-modal="true" aria-labelledby="ovT"><h3 id="ovT"></h3><p id="ovP"></p><div class="row"><button id="ovA"></button><button class="go" id="ovB"></button></div></div></div>
@@ -270,13 +292,26 @@ N:'<path class="b" d="M13 31l2-10-4-3 3-7 5-5h4c6 3 6 14 4 25z"/><circle class="
 Q:'<path class="b" d="M11 31 8 11l6 8 6-13 6 13 6-8-3 20z"/><circle class="b" cx="8" cy="10" r="2"/><circle class="b" cx="20" cy="5.5" r="2"/><circle class="b" cx="32" cy="10" r="2"/>',
 K:'<path class="b" d="M11 31l1-16h16l1 16z"/><path class="b" d="M18 2h4v4h4v4h-4v5h-4v-5h-4V6h4z"/>'};
 const base='<rect class="b" x="8" y="31" width="24" height="5" rx="2"/>';
+// Piece sets, all drawn for this game. Classic: shapes on a plinth. Pebble: soft rounded shapes. Letters: round tokens with the piece letter.
+const SETS={
+classic:{name:'Classic',sw:1.8,get:t=>SVG[t]+base},
+pebble:{name:'Pebble',sw:1.8,get:t=>({
+P:'<circle class="b" cx="20" cy="22.5" r="9"/>',
+R:'<rect class="b" x="10.5" y="10" width="19" height="23" rx="5.5"/><path class="x" d="M15 16.5h10"/>',
+B:'<path class="b" d="M20 5c6.5 6.5 10.5 12.5 10.5 18a10.5 10.5 0 0 1-21 0C9.5 17.5 13.5 11.5 20 5z"/><path class="x" d="M17 25.5l6-6"/>',
+N:'<path class="b" d="M11.5 33.5V22A14 14 0 0 1 25.5 8h3v25.5z"/><circle class="y" cx="21.5" cy="15.5" r="2"/>',
+Q:'<circle class="b" cx="20" cy="23.5" r="10"/><circle class="b" cx="11" cy="11" r="3"/><circle class="b" cx="20" cy="7.5" r="3"/><circle class="b" cx="29" cy="11" r="3"/>',
+K:'<rect class="b" x="10" y="15" width="20" height="19" rx="6.5"/><path class="b" d="M18 3.5h4v4h4v4h-4v3.5h-4V11.5h-4v-4h4z"/>'})[t]},
+letters:{name:'Letters',sw:1.6,get:t=>`<circle class="b" cx="20" cy="20" r="15.5"/><circle class="x" cx="20" cy="20" r="12" stroke-width="1"/><text class="t" x="20" y="25.4" text-anchor="middle">${t}</text>`}};
 const NAME={K:'king',Q:'queen',R:'rook',B:'bishop',N:'knight',P:'pawn'};
-const pieceSvg=p=>{const W=p===p.toUpperCase(),t=p.toUpperCase();return `<svg viewBox="0 0 40 40" class="${W?'w':'k'}" aria-hidden="true"><g stroke-width="1.8" stroke-linejoin="round">${SVG[t]}${base}</g></svg>`};
+let pset='classic';
+const pieceSvg=(p,set=pset)=>{const W=p===p.toUpperCase(),t=p.toUpperCase(),S=SETS[set]||SETS.classic;return `<svg viewBox="0 0 40 40" class="${W?'w':'k'}" aria-hidden="true"><g stroke-width="${S.sw}" stroke-linejoin="round">${S.get(t)}</g></svg>`};
 const $=id=>document.getElementById(id);
 const LV=[{d:2,n:150,name:'Easy'},{d:3,n:25,name:'Normal'},{d:5,n:0,name:'Hard'}];
 const store=(k,v)=>{try{v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}};
-let solved=new Set(),lvl=1,idx=0,saved=null;
-try{solved=new Set(JSON.parse(localStorage.getItem('fxf2-won')||'[]'));lvl=+(localStorage.getItem('fxf-lvl')??1)||0;saved=JSON.parse(localStorage.getItem('fxf3-save')||'null')}catch(e){}
+let solved=new Set(),lvl=1,idx=0,saved=null,theme='cobalt';
+try{solved=new Set(JSON.parse(localStorage.getItem('fxf2-won')||'[]'));lvl=+(localStorage.getItem('fxf-lvl')??1)||0;saved=JSON.parse(localStorage.getItem('fxf3-save')||'null');theme=localStorage.getItem('fxf-theme')||'cobalt';pset=localStorage.getItem('fxf-pieces')||'classic'}catch(e){}
+if(!SETS[pset])pset='classic';
 // Levels unlock in order: the current level is the first one not yet beaten.
 const cur=()=>{let i=0;while(i<PUZ.length&&solved.has(i))i++;return Math.min(i,PUZ.length-1)};
 const allDone=()=>solved.size>=PUZ.length&&cur()===PUZ.length-1&&solved.has(PUZ.length-1);
@@ -292,7 +327,7 @@ function show(name,push=true){
   if(name!=='game'){closeOv();fxStop=true;}
   document.querySelectorAll('.scr').forEach(s=>s.classList.toggle('on',s.id==='s-'+name));
   screen=name;if(push==='replace')history.replaceState({s:name},'');else if(push)history.pushState({s:name},'');
-  if(name==='home')renderHome();if(name==='levels')renderLevels();if(name==='settings')renderSettings();
+  if(name==='home')renderHome();if(name==='levels')renderLevels();if(name==='settings')renderSettings();if(name==='custom')renderCustom();
   window.scrollTo(0,0);
 }
 addEventListener('popstate',e=>show((e.state&&e.state.s)||'home',false));
@@ -321,6 +356,23 @@ $('grid').addEventListener('click',e=>{const t=e.target.closest('.tile');if(!t||
 /* ---------- settings ---------- */
 function renderSettings(){document.querySelectorAll('#diff button').forEach(c=>c.setAttribute('aria-checked',+c.dataset.l===lvl))}
 $('diff').addEventListener('click',e=>{const t=e.target.closest('button');if(t){lvl=+t.dataset.l;store('fxf-lvl',lvl);renderSettings();}});
+
+/* ---------- customize ---------- */
+const THEMES=[['cobalt','Cobalt'],['sage','Sage'],['lagoon','Lagoon'],['dusk','Dusk'],['paper','Paper'],['night','Night']];
+if(!THEMES.some(t=>t[0]===theme))theme='cobalt';
+function applyTheme(){document.documentElement.dataset.theme=theme;
+  const m=document.querySelector('meta[name=theme-color]');if(m)m.content=getComputedStyle(document.body).backgroundColor||'#2a44c9';}
+function renderCustom(){
+  $('themes').innerHTML=THEMES.map(([k,n])=>`<button class="opt sw" data-theme="${k}" data-t="${k}" role="radio" aria-checked="${k===theme}"><span class="mini" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="a"></i><i></i><i></i><i></i><i></i></span>${n}</button>`).join('');
+  $('sets').innerHTML=Object.entries(SETS).map(([k,S])=>`<button class="opt ps" data-p="${k}" role="radio" aria-checked="${k===pset}"><span class="trio" aria-hidden="true">${pieceSvg('K',k)}${pieceSvg('n',k)}${pieceSvg('P',k)}</span>${S.name}</button>`).join('');
+  // preview: the current level's start position
+  const [pw,pb=pw.toLowerCase()]=PUZ[cur()].split('/'),v=Array(25).fill('');for(let f=0;f<5;f++){v[f]=pw[f];v[5+f]='P';v[15+f]='p';v[20+f]=pb[f];}
+  let h='';for(let r=4;r>=0;r--)for(let f=0;f<5;f++){const s=r*5+f,p=v[s];h+=`<div class="sq ${(r+f)%2?'l':'d'}">${p?pieceSvg(p):''}</div>`;}
+  $('pv').innerHTML=h;
+}
+$('themes').addEventListener('click',e=>{const t=e.target.closest('[data-t]');if(!t)return;theme=t.dataset.t;store('fxf-theme',theme);applyTheme();renderCustom();});
+$('sets').addEventListener('click',e=>{const t=e.target.closest('[data-p]');if(!t)return;pset=t.dataset.p;store('fxf-pieces',pset);renderCustom();render();});
+applyTheme();
 
 /* ---------- game ---------- */
 function save(){saved=state==='play'&&hist.length?{idx,b,hist,last,reps}:null;store('fxf3-save',saved?JSON.stringify(saved):null);}

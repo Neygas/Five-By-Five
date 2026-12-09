@@ -5,7 +5,7 @@ king, queen, rook, bishop and knight shuffled on ranks 1 and 5 (each side shuffl
 You play White and move first.
 
 ## Screens
-- Home: Play (shows Continue when a level was left mid game), Level select, Customize (placeholder),
+- Home: Play (shows Continue when a level was left mid game), Level select, Customize (colour themes and piece sets, saved on the device),
   how to play (top left) and settings with difficulty (top right).
 - Level select: beaten levels have a gold outline, the current level a red one, later levels are locked.
 - Game: only the board with Hint, Undo and Restart, plus a home button. A win shows confetti and
