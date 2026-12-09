@@ -48,7 +48,7 @@ button.btn{min-height:48px;border-radius:10px;border:0;background:var(--pw);colo
 button.btn:disabled{opacity:.45;cursor:default}
 button.btn:focus-visible,.chip:focus-visible{outline:3px solid var(--win);outline-offset:2px}
 .strip{display:flex;flex-wrap:wrap;gap:6px}
-.chip{width:44px;height:44px;border-radius:10px;border:2px solid var(--soft);background:transparent;color:var(--ink);font:500 15px Rubik,system-ui,sans-serif;cursor:pointer}
+.strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}.chip{width:auto;height:44px;border-radius:10px;border:2px solid var(--soft);background:transparent;color:var(--ink);font:500 15px Rubik,system-ui,sans-serif;cursor:pointer}
 .chip.on{background:var(--pw);color:var(--pb);border-color:var(--pw)}
 .chip.ok{border-color:var(--win);box-shadow:inset 0 -5px 0 var(--win)}
 h2{font-size:17px;margin:4px 0 0;font-weight:500}
@@ -66,9 +66,9 @@ h2{font-size:17px;margin:4px 0 0;font-weight:500}
 <button class="btn" id="undo">Undo</button><button class="btn" id="next" aria-label="Next level">Next</button>
 </div>
 <div class="lvl" role="radiogroup" aria-label="Computer strength"><button class="chip2" data-l="0">Easy</button><button class="chip2" data-l="1">Normal</button><button class="chip2" data-l="2">Hard</button></div>
-<h2>Levels <span id="cnt" class="tag"></span></h2>
+<h2><span id="rng">Levels</span> <span id="cnt" class="tag"></span></h2>
 <div class="strip" id="strip"></div>
-<p class="note">Prototype. You play white (light pieces, moving up) and move first. Each level keeps pawns on ranks 2 and 4 and shuffles the pieces on ranks 1 and 5, separately for each side. Hint shows a strong move for you (yellow outline on the piece, dashed circle on the target). Rules used here: pawns move one square, no castling or en passant, pawns promote to a queen. You win by checkmate, or when black has no legal move at all (stalemate). You lose if you are checkmated, if you have no legal move, when the same position appears three times, or when you can no longer checkmate (only your king left, or a lone bishop or knight against a bare king). A yellow bar under a level number means you beat the computer on that level.</p>
+<p class="note">Prototype. You play white (light pieces, moving up) and move first. Each level keeps pawns on ranks 2 and 4 and shuffles the pieces on ranks 1 and 5, separately for each side. Hint shows a strong move for you (yellow outline on the piece, dashed circle on the target). Every level has been beaten in a recorded test game against the Hard computer. Rules used here: pawns move one square, no castling or en passant, pawns promote to a queen. You win by checkmate, or when black has no legal move at all (stalemate). You lose if you are checkmated, if you have no legal move, when the same position appears three times, or when you can no longer checkmate (only your king left, or a lone bishop or knight against a bare king). A yellow bar under a level number means you beat the computer on that level.</p>
 </main>
 <script>
 {
@@ -179,7 +179,7 @@ const E = (() => {
 })();
 
 
-const PUZ=["RNBQK/rnbqk","KRBNQ/rkqbn","NKQBR/qnbrk","KBNQR/knrbq","KRNBQ/brkqn","QNBKR/bkqrn","QKRNB/qkrnb","RKBNQ/brnqk","KBQRN/kqbrn","QRNKB/qnkbr","NBKQR/bnrkq","NRQBK/knbrq","RBKNQ/nrqkb","NRBQK/qrknb","QRNKB/bnrkq","QNRKB/nbkqr","QBKNR/krqnb","KBRNQ/qnbrk","RQNKB/nqrkb","BKRQN/nbrkq"];
+const PUZ=["KRBQN/nbkrq","KBRNQ/nrqkb","BKQRN/nrkbq","RQKNB/qbnkr","BNKQR/rqbkn","BRQNK/knqbr","BRQNK/rbqkn","RQNBK/qrnbk","BRKNQ/kbnqr","KRBNQ/bnkrq","QNRBK/nqrkb","KRNQB/qbkrn","NQKRB/kbnrq","NKRBQ/qnbkr","QNBKR/qrnbk","KRQNB/kbrqn","QNKRB/kqrbn","NKQRB/qrkbn","RNBKQ/nbkrq","BQKRN/nbrkq","BNQRK/nqrbk","BRKQN/qrkbn","QBNRK/bqknr","RBNQK/nkrbq","BNQKR/nrqbk","KNQRB/krbqn","NKBRQ/nqkbr","BRQNK/nrqkb","NRKQB/qbkrn","BQRNK/rqbnk","BKQNR/qnbrk","RNKQB/nqkbr","KNRQB/rbkqn","KBRNQ/rnqkb","NBQRK/nbqkr","RNBKQ/bnkqr","RQKNB/nrqkb","QBKRN/brqkn","NKQRB/qknbr","BKQNR/bqrnk","KNBQR/rbqnk","KBQNR/qbrkn","NQKRB/qkbnr","KRNQB/rnqkb","KNRBQ/qkrbn","NBQKR/bqrkn","QNRKB/qnkbr","NQKRB/qbknr","NRQKB/brkqn","RQKBN/bkqrn","BNKQR/qrbkn","RKBQN/nrkbq","KRQNB/bkqrn","NRBQK/qbkrn","BNRQK/bnkqr","NQRKB/knrbq","KBQRN/bkrnq","QRKBN/rqkbn","BRKNQ/krbnq","QRNKB/rqbnk","RBQNK/bnkrq","QRKNB/knqbr","QRNKB/qknbr","QRBNK/rbkqn","KBQRN/nqrkb","NKBQR/nqbkr","BRQKN/brqkn","BRKNQ/rbkqn","QRKBN/bqknr","KRNQB/qkbnr","RKBQN/kqbrn","QBRKN/kqbrn","QKBNR/nbkrq","KNRQB/nrbkq","BQRKN/rbqkn","QRBNK/kqbnr","KNBRQ/rnbqk","KNRBQ/knrqb","RKBNQ/bkrnq","RKBQN/rnkbq","RKBQN/qbrnk","KRQNB/nrqbk","QNRKB/knqrb","QRBNK/rbknq","QBNRK/rnbkq","KNRQB/rnqbk","BRKQN/rkbqn","BKQNR/bkqrn","BQKRN/bknrq","BKNRQ/nrbkq","NQBRK/rbkqn","BRQNK/qnrkb","NKBRQ/rbqnk","RBQKN/nkqbr","QRNBK/rnbkq","BNKRQ/qrbkn","BNKQR/bqknr","KQBRN/bnrkq","NQBRK/nbrqk","NQBRK/rnkbq","KRNQB/bnkqr","NBQRK/nqbrk","BNKRQ/rkbqn","KBRNQ/nkbqr","RKNQB/qrbnk","KRBNQ/rnkqb","NBRKQ/knrqb","KRQNB/krbnq","KNRBQ/rqknb","KRBNQ/kbnrq","BQRKN/rqknb","QKBRN/brnkq","KNRQB/bknrq","BKQNR/rbqnk","QKNRB/qknrb","NBKRQ/qbrnk","RKQNB/nrbqk","BNQKR/rbkqn","QKNBR/nqrbk","KNRQB/bqnkr","KRQNB/bnrkq","BRKQN/rqbnk","RQNBK/qrnkb","QRBKN/nqrbk","KQNRB/brnqk","NQKBR/rbnkq","NKRQB/nbqrk","BQKNR/nkbrq","RBKNQ/kbrnq","BRKQN/qrbkn","NRQKB/nqbkr","BNKQR/qrknb","QNRBK/brkqn","KNQBR/rbnqk","KNQRB/brqkn","QNRKB/bqnkr","QRBNK/bnqkr","NKBRQ/nbqkr","QBRNK/nqrkb","NKRQB/rqnkb","RKNBQ/qkbrn","RBQNK/rkbnq","NQKBR/brqnk","BKNQR/qbrkn","NBKRQ/krbqn","QNRBK/rnbkq","NBRKQ/kbqrn","KRNQB/qrbnk","QBNRK/brnqk","QNBRK/nrbkq","NQBRK/kqbrn","NRQBK/qrbkn","QBNRK/kbqrn","QNKRB/qnrbk","KRNQB/rbkqn","BNQKR/qrbnk","RKBNQ/nkbrq","KNBRQ/qbnrk","NBQKR/kqbrn","QRKBN/rqbnk","QKNRB/nbqrk","KQBNR/qkbrn","KBRNQ/nkqrb","QKNRB/rknqb","RKQBN/bnrqk","NBKRQ/rnkbq","NBQRK/brnqk","BQNKR/bqnrk","NRQBK/nkqbr","KQRBN/qnrbk","QNKBR/bnqkr","QBRNK/kqrnb","QKBRN/rqbkn","QRKBN/qknbr","BRNQK/qrkbn","QKRBN/rkbqn","NQRKB/rbnkq","BQRNK/qrknb","NRKBQ/qbnrk","KRNBQ/nkbqr","RQBKN/brkqn","NKQBR/bknqr","KRBNQ/rnbkq","KBQRN/kqnrb","KRQNB/bkrnq","NKQRB/qnbrk","QRNBK/kbqrn","KBNQR/nkbqr","KQBRN/brknq","QBKRN/rnkbq","BQKNR/qkrbn","RQNKB/bnkqr","QBRKN/rnbkq","RNQKB/rqnkb","NBQRK/nkrbq","RNQBK/nbkrq","NBRKQ/qrnkb","BRKQN/brknq","KBQRN/krnbq","NKBRQ/bqrkn","KRQNB/rbkqn","KQBNR/qbknr","QNRBK/rnqbk","BKNRQ/bnrqk","BKQRN/nqrkb","KQNBR/qbkrn","QKRBN/rnbkq","RKQNB/brkqn","BQRKN/nqbkr","KBQRN/bqnrk","BRQNK/kbrnq","BNRQK/nbkrq","QRKBN/rknbq","NBRKQ/nqrbk","NBQRK/qrbkn","QKRBN/nqbrk","KNQBR/rqkbn","KNQRB/bnkrq","BKNQR/brkqn","BQRNK/rbqkn","RQKBN/nqkbr","KQBNR/brqnk","NRQKB/bnkqr","KBQRN/rqbkn","NQBRK/kqnrb","QBRKN/nrkqb","RKQBN/brnqk","NBQKR/krqnb","KQNBR/brnqk","KRBQN/bqnkr","NKQBR/nrqkb","NQBKR/kbrqn","KBNQR/qbnkr","BRKQN/brqnk","KQNBR/nkrqb","KBQRN/bnqkr","QBRKN/rqnkb","KQNRB/nrqbk","QBNRK/nbkrq","RNKQB/rbknq","NQRKB/knrqb","QBNKR/bkqnr","KRNBQ/knqrb","NQKBR/knqbr","QNKRB/nqrkb","BKNRQ/qrbkn","RBKNQ/brnqk","RNKBQ/nbqrk","KQRNB/nqkbr","KBNRQ/rnqkb","QRKNB/rkqbn","QBRKN/bkqrn","KNBQR/bkrqn","QNRKB/qknbr","QKNBR/bknqr","RNQBK/rnkbq","KRNBQ/rbnkq","NQBRK/qbrkn","NQKRB/rqbnk","KNQBR/qrkbn","QBRNK/qnrbk","KBQRN/nkbqr","KRBQN/kqbnr","RBKNQ/brnkq","BNRQK/nqbrk","QBRKN/rkbqn","KRBQN/bkrqn","BKNRQ/rnbkq","NBRQK/krqnb","KQBRN/qnbkr","BNQRK/krqnb","NQBRK/qbnkr","NKQBR/knbqr","BQNRK/brqnk","QNKBR/krbqn","NRKQB/bknrq","RNBKQ/qrbnk","KQNBR/bkqrn","KNBRQ/qrknb","KQNBR/nqrkb","NBKQR/bqnrk","RQKNB/qbrnk","RNKQB/nrbqk","RBKQN/qbrkn","BKQNR/bkqnr","BNKQR/brnkq","QKBNR/qnbkr","BRKNQ/bnkrq","NQRBK/nbqkr","NBRQK/kbqnr","RKNBQ/nkrbq","QNBRK/rnqbk","NRBKQ/brqkn","NKBQR/nrqkb","BNRQK/qbkrn","RKBNQ/rkqbn","BQNKR/rbqnk","QRBNK/rnbkq","BNKQR/kqnrb","KBNQR/krnqb","NKQRB/bknqr","BNKRQ/bnkqr","RKQNB/bknqr","KQNBR/rbnqk","NBKRQ/qnrbk","KNRQB/rkqnb","NKRBQ/brnqk","BNKQR/nbkqr","RKBQN/kbqnr","QKRBN/qbkrn","RBNQK/nqkbr","RBKNQ/nkqbr","QRNKB/qnbrk","RKQNB/bknrq","RBNQK/rbknq","KQNBR/bqnrk","QKBRN/qnkbr","RQKNB/nbqrk","QBNKR/kbnqr","NRBKQ/qbrkn","KBQRN/nrqbk","NBQKR/qrknb","RKQBN/nrbkq","KNRQB/brqnk","BRNKQ/kqbrn","KQBNR/bkqrn","QBKRN/knqbr","NBKQR/qknrb","BNQKR/rnkbq","KQRBN/krnqb","QNBRK/qkbrn","KBRQN/knbqr","KQBRN/rbqkn","BNRKQ/kbrnq","BQKRN/nrqkb","RKBQN/rkbnq","NBRQK/qbkrn","RKQBN/rnqbk","NRKBQ/nqbrk","RKQBN/qkbnr","NQKBR/nqrkb","QNBKR/qrkbn","NBKRQ/nrkbq","RNKBQ/nrkbq","KBNQR/rqbnk","KBQNR/qbknr","BQKRN/kqnrb","NBKQR/brknq","NKBQR/kqnrb","NKBRQ/qbnkr","QKNBR/rqnkb","KBNRQ/qrnbk","KRQNB/rknqb","RNQBK/bqknr","RNBKQ/nqbkr","RBNQK/qbnkr","RKNBQ/rnkbq","NRBKQ/nqkrb","RQBKN/nbqkr","RQKNB/rbnqk","KQBNR/qrnkb","BRNQK/nqrkb","RQKBN/bnkrq","KQNRB/nkbqr","RQBNK/nqrkb"];
 const SVG={
 P:'<circle class="b" cx="20" cy="13" r="6"/><path class="b" d="M14 31 17 20h6l3 11z"/>',
 R:'<path class="b" d="M13 31l1-17h12l1 17z"/><path class="b" d="M11 14V7h4v3h3V7h4v3h3V7h4v7z"/>',
@@ -193,21 +193,21 @@ const pieceSvg=p=>{const W=p===p.toUpperCase(),t=p.toUpperCase();return `<svg vi
 const $=id=>document.getElementById(id);
 const LV=[{d:2,n:150,name:'Easy'},{d:3,n:25,name:'Normal'},{d:5,n:0,name:'Hard'}];
 let solved=new Set(),lvl=1,idx=0;
-try{solved=new Set(JSON.parse(localStorage.getItem('fxf-won')||'[]'));lvl=+(localStorage.getItem('fxf-lvl')??1)||0;idx=Math.min(PUZ.length-1,+localStorage.getItem('fxf-idx')||0)}catch(e){}
+try{solved=new Set(JSON.parse(localStorage.getItem('fxf2-won')||'[]'));lvl=+(localStorage.getItem('fxf-lvl')??1)||0;idx=Math.min(PUZ.length-1,+localStorage.getItem('fxf2-idx')||0)}catch(e){}
 const store=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
 let b,hint=null,sel=null,last=null,busy=false,state='play',msg=['',''],hist=[],reps={};
 const sqName=s=>'abcde'[s%5]+(((s/5)|0)+1);
 const NM=p=>NAME[p.toUpperCase()];
 const key=(bd,c)=>bd.join()+c;
-function load(i){idx=(i+PUZ.length)%PUZ.length;store('fxf-idx',idx);
+function load(i){idx=(i+PUZ.length)%PUZ.length;store('fxf2-idx',idx);
   const [pw,pb=pw.toLowerCase()]=PUZ[idx].split('/');b=Array(25).fill('');for(let f=0;f<5;f++){b[f]=pw[f];b[5+f]='P';b[15+f]='p';b[20+f]=pb[f];}
   sel=null;last=null;hint=null;busy=false;state='play';hist=[];reps={};reps[key(b,'w')]=1;
   msg=[`Level ${idx+1}: your move`,'Checkmate the black king before the computer mates yours.'];render();}
 function over(c){ // check game end with side c to move; returns true if ended
   const st=E.status(b,c);
-  if(st==='mate'){state=c==='b'?'won':'lost';if(c==='b'){solved.add(idx);store('fxf-won',JSON.stringify([...solved]));}
+  if(st==='mate'){state=c==='b'?'won':'lost';if(c==='b'){solved.add(idx);store('fxf2-won',JSON.stringify([...solved]));}
     msg=c==='b'?['Checkmate, you win',`Solved on ${LV[lvl].name}. Tap Next for the next level.`]:['Checkmate, computer wins','Tap Restart to try this level again, or Undo.'];return true;}
-  if(st==='stalemate'){if(c==='b'){state='won';solved.add(idx);store('fxf-won',JSON.stringify([...solved]));msg=['Stalemate, you win',`Black has no legal move left. Solved on ${LV[lvl].name}. Tap Next for the next level.`];}else{state='lost';msg=['Stalemate, you lose','You have no legal move left. Tap Restart or Undo.'];}return true;}
+  if(st==='stalemate'){if(c==='b'){state='won';solved.add(idx);store('fxf2-won',JSON.stringify([...solved]));msg=['Stalemate, you win',`Black has no legal move left. Solved on ${LV[lvl].name}. Tap Next for the next level.`];}else{state='lost';msg=['Stalemate, you lose','You have no legal move left. Tap Restart or Undo.'];}return true;}
   if((reps[key(b,c)]||0)>=3){state='lost';msg=['Repetition, you lose','The same position appeared three times. Tap Restart or Undo.'];return true;}
   const wm=b.filter(p=>p&&p!=='K'&&p===p.toUpperCase()),bm=b.filter(p=>p&&p!=='k'&&p===p.toLowerCase());
   if(!wm.length||(wm.length===1&&'BN'.includes(wm[0])&&!bm.length)){state='lost';msg=['Mate is impossible, you lose',(wm.length?'A lone '+NAME[wm[0]]+' cannot checkmate a bare king.':'You have only your king left, so you can never checkmate.')+' Tap Restart or Undo.'];return true;}
@@ -221,9 +221,10 @@ function render(){
     h+=`<button class="${cls}" data-s="${s}" role="gridcell" aria-label="${lab}">${p?pieceSvg(p):''}${tgt?(p?'<i class="ring"></i>':'<i class="dot"></i>'):''}${f===4?`<span class="co r" style="left:auto;right:4px">${r+1}</span>`:''}${r===0?`<span class="co f" style="right:auto;left:4px">${'abcde'[f]}</span>`:''}</button>`;}
   $('bd').innerHTML=h;
   const st=$('st');st.className='status'+({won:' won',lost:' lost',draw:''}[state]||'');st.querySelector('b').textContent=msg[0];st.querySelector('span').textContent=msg[1];
-  $('strip').innerHTML=PUZ.map((p,i)=>`<button class="chip${i===idx?' on':''}${solved.has(i)?' ok':''}" data-i="${i}" aria-label="Level ${i+1}, white ${p.split('/')[0].split('').map(x=>NAME[x]).join(' ')}${solved.has(i)?', won':''}">${i+1}</button>`).join('');
+  const pg=Math.floor(idx/10)*10;
+  $('strip').innerHTML=PUZ.slice(pg,pg+10).map((p,j)=>{const i=pg+j;return `<button class="chip${i===idx?' on':''}${solved.has(i)?' ok':''}" data-i="${i}" aria-label="Level ${i+1}, white ${p.split('/')[0].split('').map(x=>NAME[x]).join(' ')}${solved.has(i)?', won':''}">${i+1}</button>`}).join('');
   document.querySelectorAll('.chip2').forEach(c=>{const on=+c.dataset.l===lvl;c.classList.toggle('on',on);c.setAttribute('aria-checked',on)});
-  $('undo').disabled=busy||!hist.length;$('hint').disabled=busy||state!=='play';$('cnt').textContent=`${solved.size} of ${PUZ.length} won`;
+  $('undo').disabled=busy||!hist.length;$('hint').disabled=busy||state!=='play';$('cnt').textContent=`${solved.size} of ${PUZ.length} won`;$('rng').textContent=`Levels ${pg+1} to ${Math.min(pg+10,PUZ.length)}`;
 }
 function tap(s){
   if(busy||state!=='play')return;
@@ -255,5 +256,5 @@ $('undo').onclick=()=>{if(busy||!hist.length)return;const h=hist.pop();b=h.b;las
 load(idx);
 }
 </script>
-<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('sw.js').catch(()=>{})}</script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(()=>{})}</script>
 </body></html>

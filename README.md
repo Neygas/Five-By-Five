@@ -15,6 +15,9 @@ You play White and move first.
 - `index.html`: the whole game (rules engine, computer opponent, levels, interface) in one file.
 - `manifest.webmanifest`, `sw.js`, `icons/`: make it installable to a phone home screen and
   playable offline. Needs to be served over https.
+- `tools/levels/`: the 365 levels, the recorded winning game for each against the Hard
+  computer, and the scripts that made and verify them (`node tools/levels/verify.js tools/levels/levels_detail.json`).
+  If the engine or end rules change, rerun the batch and verify.
 - `tools/engine.js`: the same rules engine and computer opponent as a Node module, for level
   generation and testing.
 
@@ -24,3 +27,7 @@ Open `index.html` in a browser, or serve the folder: `python3 -m http.server 800
 ## Computer strength
 Alpha beta search: Easy 2 plies with randomness, Normal 3 plies with a little randomness,
 Hard 5 plies, no randomness.
+
+## Updates
+The installed app checks GitHub for a new version each time it opens with internet, and uses
+the saved copy when offline. Keep `tools/engine.js` identical to the engine inside `index.html`.

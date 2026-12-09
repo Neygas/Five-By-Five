@@ -1,0 +1,3652 @@
+[
+ {
+  "code": "KRBQN/nbkrq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 11,
+  "winning_line": "c2c3 b4c3 b2c3 a5b3 a2b3 c4b3 c1a3 c5c4 d2d3 c4c3 b1c1",
+  "level": 1
+ },
+ {
+  "code": "KBRNQ/nrqkb",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 11,
+  "winning_line": "d2d3 c4d3 e2d3 e4d3 c2d3 a5b3 a2b3 c5c1 e1e4 d5c5 e4e5",
+  "level": 2
+ },
+ {
+  "code": "BKQRN/nrkbq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 11,
+  "winning_line": "e2e3 d4e3 b2b3 e3d2 c1d2 a5b3 a2b3 e5a1 b1a1 a4b3 d2d5",
+  "level": 3
+ },
+ {
+  "code": "RQKNB/qbnkr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 13,
+  "winning_line": "e2e3 d4d3 c2c3 a4a3 c3b4 a3b2 b1b2 c5b3 a2b3 a5a1 b2a1 c4b3 a1d4",
+  "level": 4
+ },
+ {
+  "code": "BNKQR/rqbkn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 13,
+  "winning_line": "a2a3 b4a3 b2a3 c4c3 d2c3 d4d3 e2d3 e4d3 c3c4 d5c4 b1d2 c4d5 e1e5",
+  "level": 5
+ },
+ {
+  "code": "BRQNK/knqbr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 13,
+  "winning_line": "e2e3 a4a3 b2a3 b4a3 e3d4 b5d4 a1d4 c5b4 d4c3 b4c3 d1c3 e4e3 c1a3",
+  "level": 6
+ },
+ {
+  "code": "BRQNK/rbqkn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 13,
+  "winning_line": "e2e3 d4d3 c2c3 a4a3 c3b4 c5b4 b2a3 b4b1 c1b1 c4c3 d1c3 d5c4 b1b4",
+  "level": 7
+ },
+ {
+  "code": "RQNBK/qrnbk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 13,
+  "winning_line": "b2b3 a4a3 e2e3 d4e3 d2e3 c5d3 c2d3 c4d3 c1d3 e4d3 b1d3 d5b3 d3d4",
+  "level": 8
+ },
+ {
+  "code": "BRKNQ/kbnqr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 13,
+  "winning_line": "a2a3 b4a3 b2a3 c5d3 e2d3 e4d3 d1e3 d3c2 d2d3 c4c3 a1c3 d4c3 e1c3",
+  "level": 9
+ },
+ {
+  "code": "KRBNQ/bnkrq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 13,
+  "winning_line": "c2c3 b4c3 d2c3 d4c3 c1e3 d5d4 b2c3 b5c3 e1c3 a5c3 d1c3 a4a3 b1b5",
+  "level": 10
+ },
+ {
+  "code": "QNRBK/nqrkb",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 13,
+  "winning_line": "a2a3 b4b3 c2c3 e4e3 c3d4 e3d2 b1d2 d5d4 a1b1 c5d5 e2e3 d4e3 b1e4",
+  "level": 11
+ },
+ {
+  "code": "KRNQB/qbkrn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 13,
+  "winning_line": "a2a3 b4b3 d2d3 c4c3 d3e4 c3b2 b1b2 b3c2 e1b4 a5b4 a3b4 c5c4 d1c2",
+  "level": 12
+ },
+ {
+  "code": "NQKRB/kbnrq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 13,
+  "winning_line": "a2a3 d4d3 a3b4 a5b4 b1a2 d3e2 d2d3 c4c3 b2c3 e5c3 e1c3 b4c3 a2b2",
+  "level": 13
+ },
+ {
+  "code": "NKRBQ/qnbkr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 13,
+  "winning_line": "e2e3 a4a3 b2b3 d4e3 e1e2 c4b3 c2b3 b5c3 d2c3 a5b5 e2b5 b4c3 b5c4",
+  "level": 14
+ },
+ {
+  "code": "QNBKR/qrnbk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 13,
+  "winning_line": "e2e3 c4c3 b2c3 b4c3 d2c3 d4c3 b1c3 c5b3 c3b5 b3a1 c1b2 a5c3 b2c3",
+  "level": 15
+ },
+ {
+  "code": "KRQNB/kbrqn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 15,
+  "winning_line": "a2a3 b4a3 b2a3 c4c3 d2c3 d4c3 c1b2 d5b3 c2b3 a4b3 e1c3 c5c3 b2c3 a5a4 c3b4",
+  "level": 16
+ },
+ {
+  "code": "QNKRB/kqrbn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 15,
+  "winning_line": "a2a3 e4e3 d2e3 c4c3 e3d4 c3b2 a1b2 c5c2 b2c2 e5d3 e2d3 b5d3 d1d3 a5b5 c2c5",
+  "level": 17
+ },
+ {
+  "code": "NKQRB/qrkbn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 15,
+  "winning_line": "c2c3 b4c3 d2c3 b5b2 c1b2 d4c3 e1c3 a5c3 b2c3 e5d3 e2d3 e4d3 d1d3 a4a3 c3a5",
+  "level": 18
+ },
+ {
+  "code": "RNBKQ/nbkrq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 15,
+  "winning_line": "b2b3 d4d3 e2d3 e5a1 d3e4 d5e5 c2c3 a1c3 d2c3 e5d5 e4d5 c5d5 e1d2 d5e4 d2d4",
+  "level": 19
+ },
+ {
+  "code": "BQKRN/nbrkq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 15,
+  "winning_line": "e2e3 d4d3 c2c3 a4a3 c3b4 a3b2 a1b2 c4c3 b4c5 d5c5 b2a3 c5c4 b1b4 c4d5 b4b5",
+  "level": 20
+ },
+ {
+  "code": "BNQRK/nqrbk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 15,
+  "winning_line": "e2e3 d4e3 d2e3 c4c3 b2c3 b4c3 c1d2 b5d3 c2d3 e4d3 a1c3 c5c3 d2c3 e5e4 c3d4",
+  "level": 21
+ },
+ {
+  "code": "BRKQN/qrkbn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 15,
+  "winning_line": "e2e3 b4b3 e3d4 c5d4 c2c3 d4c5 a2b3 c4b3 d1e2 e5d3 e1d3 e4d3 e2e3 c5c4 e3d4",
+  "level": 22
+ },
+ {
+  "code": "QBNRK/bqknr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 15,
+  "winning_line": "b2b3 c4b3 a2b3 a4a3 e2e3 d5e3 d2e3 b5e2 c1e2 e5d5 d1d4 d5d4 a1d4 c5b5 b1a2",
+  "level": 23
+ },
+ {
+  "code": "RBNQK/nkrbq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 15,
+  "winning_line": "a2a3 b4b3 e2e3 d4e3 c1e2 b3c2 d1c2 a5b3 e2c3 e5c3 c2c3 e3d2 e1d1 b3a1 c3b4",
+  "level": 24
+ },
+ {
+  "code": "BNQKR/nrqbk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 15,
+  "winning_line": "e2e3 c4c3 b2c3 b4c3 d2c3 a5b3 c3d4 b3d4 e3d4 c5d4 a1d4 e5d4 c1e3 d4e5 e3c3",
+  "level": 25
+ },
+ {
+  "code": "KNQRB/krbqn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 15,
+  "winning_line": "d2d3 c4d3 c2d3 e4d3 e2d3 e5d3 d1d3 d5e4 c1d1 e4d5 b1d2 d5a2 a1a2 a4a3 b2b3",
+  "level": 26
+ },
+ {
+  "code": "NKBRQ/nqkbr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 15,
+  "winning_line": "c2c3 b4c3 d2c3 a5b3 a2b3 b5b3 a1b3 a4b3 c3d4 c5b5 d4e5 c4c3 d1d5 b5c4 e1c3",
+  "level": 27
+ },
+ {
+  "code": "BRQNK/nrqkb",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 15,
+  "winning_line": "e2e3 d4d3 c2c3 b4c3 d1c3 e5c3 c1c3 a4a3 b2b3 c4b3 c3e5 d5c4 e5e4 c5d4 e4d4",
+  "level": 28
+ },
+ {
+  "code": "NRKQB/qbkrn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 15,
+  "winning_line": "a2a3 b4b3 d2d3 c4c3 d3e4 c3b2 b1b2 b5e2 e1b4 c5c4 c2b3 a4b3 d1b3 c4b5 e4d5",
+  "level": 29
+ },
+ {
+  "code": "BQRNK/rqbnk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 17,
+  "winning_line": "e2e3 d4e3 d2e3 d5e3 b2b3 c4c3 d1c3 b4c3 a1c3 e5d5 c1d1 c5d4 d1d4 d5c5 b3b4 b5b4 b1b4",
+  "level": 30
+ },
+ {
+  "code": "BKQNR/qnbrk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 17,
+  "winning_line": "d2d3 b4b3 d3c4 b3c2 c1c2 c5b4 a2a3 b4e1 c4c5 e1b4 a3b4 b5a3 b2a3 d5c5 b4c5 a5c5 c2c5",
+  "level": 31
+ },
+ {
+  "code": "RNKQB/nqkbr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 17,
+  "winning_line": "a2a3 b4a3 b2a3 e4e3 d2e3 a5b3 c2b3 b5b3 e3d4 c5b5 d4e5 b3e3 e5e3 d5e4 e3e4 c4c3 d1d5",
+  "level": 32
+ },
+ {
+  "code": "KNRQB/rbkqn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 17,
+  "winning_line": "a2a3 c4c3 d2c3 b4c3 b2c3 e5c4 c3d4 d5d4 d1d4 c5d4 e1b4 d4e3 c1d1 c4a3 b4c5 e3e2 b1c3",
+  "level": 33
+ },
+ {
+  "code": "KBRNQ/rnqkb",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 17,
+  "winning_line": "d2d3 c4d3 a2a3 d3e2 a3b4 e2d1 c1d1 b5c3 e1c3 c5c3 b2c3 e4e3 b4a5 d5e4 c3d4 e5d4 c2c3",
+  "level": 34
+ },
+ {
+  "code": "NBQRK/nbqkr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 17,
+  "winning_line": "a2a3 b4b3 c2c3 e4e3 c3d4 c5d4 d2e3 d4d3 e2d3 c4d3 b1d3 e5e3 c1e3 b5d3 e3d3 d5e5 d3e2",
+  "level": 35
+ },
+ {
+  "code": "RNBKQ/bnkqr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 17,
+  "winning_line": "b2b3 c4b3 a2b3 b5c3 b1c3 d4c3 a1a4 c5b5 e2e3 c3d2 c1d2 d5d2 e1d2 e5c5 d2e2 c5c4 e2c4",
+  "level": 36
+ },
+ {
+  "code": "RQKNB/nrqkb",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 17,
+  "winning_line": "a2a3 b4a3 a1a3 c4c3 d2c3 d4c3 a3c3 a5b3 c2b3 c5b4 d1e3 d5d4 b1c2 b4c4 c3c4 d4e3 c4e4",
+  "level": 37
+ },
+ {
+  "code": "QBKRN/brqkn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 17,
+  "winning_line": "e2e3 d4d3 b2b3 a4b3 a2b3 c4b3 a1b2 b3c2 b1a2 e5c4 a2b3 c2d1 c1d1 c5e3 d2e3 d3d2 b2d4",
+  "level": 38
+ },
+ {
+  "code": "NKQRB/qknbr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 17,
+  "winning_line": "a2a3 b4b3 d2d3 c4c3 b2c3 d4c3 d3d4 b3b2 d4e5 b2c1 b1c1 b5c4 d1d5 e4e3 e5d4 c4b5 d5c5",
+  "level": 39
+ },
+ {
+  "code": "BKQNR/bqrnk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 17,
+  "winning_line": "e2e3 d4e3 d1e3 c4c3 d2d3 e4d3 c2d3 b5d3 e3c2 d3e4 e1e4 e5e4 c1e1 e4d3 e1d1 d3e4 d1d4",
+  "level": 40
+ },
+ {
+  "code": "KNBQR/rbqnk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 17,
+  "winning_line": "a2a3 b4b3 c2c3 e4e3 c3d4 c5d4 d2e3 d5e3 c1e3 d4e3 b1c3 e3d4 d1d4 e5d4 a1b1 d4e5 e1d1",
+  "level": 41
+ },
+ {
+  "code": "KBQNR/qbrkn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 17,
+  "winning_line": "e2e3 e5d3 e3d4 d3c1 e1e4 c1d3 c2d3 c4d3 d1e3 d5e4 d4c5 b5c4 c5c4 e4e5 b1d3 a4a3 c4e4",
+  "level": 42
+ },
+ {
+  "code": "NQKRB/qkbnr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 17,
+  "winning_line": "a2a3 b4b3 c2b3 a4b3 d2d3 c4c3 d3e4 d5e3 a1b3 c3b2 b1b2 e3d1 b3d4 b5c4 b2b3 c4d4 b3d3",
+  "level": 43
+ },
+ {
+  "code": "KRNQB/rnqkb",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 17,
+  "winning_line": "c2c3 a4a3 b2b3 e4e3 d2d3 c4d3 c3b4 c5c3 e1c3 d3e2 d1e2 a5a4 e2b5 d5e4 b5d3 e4d5 b4b5",
+  "level": 44
+ },
+ {
+  "code": "KNRBQ/qkrbn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 17,
+  "winning_line": "d2d3 c4d3 e2d3 e5d3 d1e2 d5a2 c2d3 a2b1 d3e4 d4d3 e4e5 a4a3 b2b3 c5e5 e2d3 b1d3 e1e5",
+  "level": 45
+ },
+ {
+  "code": "NBQKR/bqrkn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 17,
+  "winning_line": "a2a3 b4a3 b2a3 e4e3 c2c3 e3d2 d1d2 a5c3 d2d1 c3a1 e2e3 d4e3 b1e4 d5e4 c1e3 e4d5 e3e4",
+  "level": 46
+ },
+ {
+  "code": "QNRKB/qnkbr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 17,
+  "winning_line": "a2a3 b4b3 c2b3 a4b3 a3a4 c4c3 b2c3 d4c3 a4b5 a5b5 a1c3 d5c4 c3e5 c5b4 d2d3 b4a4 e5a1",
+  "level": 47
+ },
+ {
+  "code": "NQKRB/qbknr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 17,
+  "winning_line": "a2a3 b4b3 c2c3 d4c3 d2c3 d5e3 d1d4 e3d5 d4e4 e5e4 b1e4 d5c3 b2c3 a5c3 e1c3 b3b2 c1b2",
+  "level": 48
+ },
+ {
+  "code": "NRQKB/brkqn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 17,
+  "winning_line": "b2b3 a4a3 b3c4 c5c4 d2d3 c4c5 a1b3 d5b3 c2b3 c5d5 c1c4 e5c4 b3c4 d5c5 b1b3 e4d3 e2d3",
+  "level": 49
+ },
+ {
+  "code": "RQKBN/bkqrn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 17,
+  "winning_line": "c2c3 e4e3 d2d3 d4c3 b2b3 a4b3 d3c4 c5c4 a2b3 c4d4 e1d3 c3c2 a1a5 b5a5 b1a2 a5b5 a2a4",
+  "level": 50
+ },
+ {
+  "code": "BNKQR/qrbkn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 19,
+  "winning_line": "a2a3 e4e3 d2e3 c4c3 e3d4 c5d4 b2c3 e5d3 d1d3 b4c3 b1c3 a5c3 a1c3 b5b1 c1b1 d5c5 c3d4 c5d5 b1a2",
+  "level": 51
+ },
+ {
+  "code": "RKBQN/nrkbq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 19,
+  "winning_line": "c2c3 b4c3 d1a4 c3c2 e1c2 c4c3 d2c3 d5a2 a1a2 a5b3 c2d4 b3d4 c1e3 b5b2 b1b2 c5d5 c3d4 e5d4 a4d4",
+  "level": 52
+ },
+ {
+  "code": "KRQNB/bkqrn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 19,
+  "winning_line": "c2c3 e4e3 d2e3 d4c3 d1c3 b4c3 b2c3 a5b4 c3b4 c5d4 e3d4 d5d4 c1e3 d4d5 e3e4 a4a3 e4d5 b5a4 b4b5",
+  "level": 53
+ },
+ {
+  "code": "NRBQK/qbkrn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 19,
+  "winning_line": "c2c3 d4c3 b2c3 e5d3 e2d3 b4c3 d3e4 c3d2 c1d2 d5d2 d1d2 a5d2 e1d2 c5d4 e4e5 d4e5 d2e3 a4a3 b1b5",
+  "level": 54
+ },
+ {
+  "code": "BNRQK/bnkqr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 19,
+  "winning_line": "b2b3 a4b3 c2b3 b5a3 b3c4 d5c4 a1d4 c5d4 c1c4 d4c4 d1b3 c4d4 b3b2 d4d5 b1a3 b4a3 b2b5 d5d4 e2e3",
+  "level": 55
+ },
+ {
+  "code": "NQRKB/knrbq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 19,
+  "winning_line": "c2c3 b4c3 b2c3 b5c3 d2c3 d4c3 c1c3 e5d4 c3d3 c4c3 d3d4 d5b3 a2b3 a4a3 a1c2 a3a2 b1a2 a5b5 a2a4",
+  "level": 56
+ },
+ {
+  "code": "KBQRN/bkrnq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 19,
+  "winning_line": "c2c3 e4e3 c3d4 e5d4 e1c2 d4e5 d2e3 a4a3 c2d4 e5d4 e3d4 c4c3 b1d3 c5c4 b2b3 d5e3 d3c4 e3c4 d4d5",
+  "level": 57
+ },
+ {
+  "code": "QRKBN/rqkbn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 19,
+  "winning_line": "e2e3 d4e3 d2e3 b4b3 a2a3 b3c2 d1c2 e5d3 c1d2 d3b4 b2b3 b4c2 e1c2 c4c3 a1c3 b5c4 b3c4 d5c4 c3d4",
+  "level": 58
+ },
+ {
+  "code": "BRKNQ/krbnq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 19,
+  "winning_line": "e2e3 d4d3 c2d3 c4c3 b2c3 b4c3 b1b5 a5b5 d2c3 c5a3 c1b1 b5a5 c3c4 d5c3 a1c3 e5c3 e1c3 a3b4 c4c5",
+  "level": 59
+ },
+ {
+  "code": "QRNKB/rqbnk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 21,
+  "winning_line": "a2a3 b4a3 b2a3 d5b4 a3b4 c5b4 c1a2 e4e3 d2e3 c4c3 e3d4 e5e4 b1b4 b5b4 a2b4 e4d4 a1c3 d4e4 e1d2 a4a3 c3e3",
+  "level": 60
+ },
+ {
+  "code": "RBQNK/bnkrq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 21,
+  "winning_line": "e2e3 d4d3 c2c3 b4c3 d1c3 a5c3 b2c3 a4a3 e1d1 b5c3 d2c3 e5c3 c1c3 c5b5 c3a3 d5c5 b1d3 c4d3 a1b1 b5c4 a3b3",
+  "level": 61
+ },
+ {
+  "code": "QRKNB/knqbr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 21,
+  "winning_line": "e2e3 a4a3 b2a3 b4a3 b1b5 c5b5 d2d3 c4c3 e3d4 d5a2 a1c3 a5a4 d4e5 b5b1 c1d2 b1b4 c3b4 a4b4 d2e3 b4a4 e5a5",
+  "level": 62
+ },
+ {
+  "code": "QRNKB/qknbr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 21,
+  "winning_line": "a2a3 b4b3 c2c3 d4c3 b2c3 e4e3 d2d3 c5e4 d3d4 e4c3 e1c3 e5e4 c3a5 c4c3 a1c3 e4d4 c3d4 d5c4 d4e5 c4d5 e5d5",
+  "level": 63
+ },
+ {
+  "code": "QRBNK/rbkqn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 21,
+  "winning_line": "e2e3 d4e3 d2e3 e5d3 c2d3 d5d3 a2a3 b4b3 d1c3 d3c2 c1d2 c2d3 b1c1 d3d4 e3d4 c5d4 a1b1 e4e3 d2e3 d4e3 b1e4",
+  "level": 64
+ },
+ {
+  "code": "KBQRN/nqrkb",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 21,
+  "winning_line": "c2c3 a4a3 b2a3 b4b3 c1b2 b5a4 d2d3 e4d3 e2d3 b3a2 b1c2 d4c3 d3c4 d5c4 c2d3 c4d5 d3e4 d5c4 b2e2 c4b3 e2a2",
+  "level": 65
+ },
+ {
+  "code": "NKBQR/nqbkr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 21,
+  "winning_line": "c2c3 a4a3 c3d4 c5d4 b2b3 c4b3 a2b3 d4a1 b1a1 b5c5 e2e3 c5c1 d1c1 a5b3 a1a2 b3c1 e1c1 b4b3 a2b3 a3a2 b3a2",
+  "level": 66
+ },
+ {
+  "code": "BRQKN/brqkn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 21,
+  "winning_line": "e2e3 d4e3 d2e3 b4b3 c2c3 b3a2 c1d2 e5d3 b1c1 b5b2 a1b2 c5e3 d2e3 d3b2 d1c2 a5c3 c2c3 b2d1 c1d1 d5e5 e3d4",
+  "level": 67
+ },
+ {
+  "code": "BRKNQ/rbkqn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 21,
+  "winning_line": "a2a3 b4a3 b2a3 d4d3 d1e3 d3c2 c1c2 e5d3 e1d1 d5e5 a1c3 d3e1 d1e1 e5d5 e3d5 c5d5 e2e3 d5c5 c3d4 c5d5 c2c3",
+  "level": 68
+ },
+ {
+  "code": "QRKBN/bqknr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 21,
+  "winning_line": "b2b3 c4b3 c2b3 a4b3 a2b3 d5c3 d2c3 b4c3 e1c2 e4e3 b3b4 a5b4 c2b4 b5b4 b1b4 c5b4 a1a4 b4c5 d1b3 c3c2 a4c4",
+  "level": 69
+ },
+ {
+  "code": "KRNQB/qkbnr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 21,
+  "winning_line": "a2a3 b4b3 d2d3 c4c3 d3e4 d5e3 d1d3 e3c4 b2c3 c5a3 c3d4 b3b2 a1a2 a5e1 d4e5 a3c5 b1b2 e1b4 e5c5 b5c5 d3d5",
+  "level": 70
+ },
+ {
+  "code": "RKBQN/kqbrn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 21,
+  "winning_line": "b2b3 a4a3 d2d3 e4d3 c2d3 c4d3 e2d3 e5d3 e1d3 d5e5 d3e5 d4d3 e5c4 b5c4 b3c4 d3d2 c1d2 c5d4 d1b3 d4a1 b1a1",
+  "level": 71
+ },
+ {
+  "code": "QBRKN/kqbrn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 21,
+  "winning_line": "b2b3 a4a3 d2d3 e4d3 c2d3 c4d3 e2d3 e5d3 b1d3 d5e5 d3b5 a5b5 e1d3 e5d5 c1c5 d5c5 a1d4 c5c4 d4c4 b5a5 d3b4",
+  "level": 72
+ },
+ {
+  "code": "QKBNR/nbkrq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 21,
+  "winning_line": "b2b3 c4b3 a2b3 a4a3 a1a3 a5c4 b3c4 c5c4 d1b2 c4c5 a3a5 d4d3 e2d3 e5b2 b1b2 e4d3 b2b3 c5d4 a5b4 b5c4 b4c4",
+  "level": 73
+ },
+ {
+  "code": "KNRQB/nrbkq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 21,
+  "winning_line": "c2c3 b4c3 d2c3 d4d3 d1a4 a5b3 a2b3 b5b3 b1d2 b3c3 b2c3 e5d4 c3d4 c5d4 a1b1 c4c3 c1c3 d4c3 a4e4 d5c5 e4c4",
+  "level": 74
+ },
+ {
+  "code": "BQRKN/rbqkn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 21,
+  "winning_line": "c2c3 a4a3 b2a3 b4a3 c3d4 b5a4 e1c2 c5d4 a1d4 a4c2 b1c2 e4e3 d2e3 a5b5 d4e5 b5b4 e5c3 b4a4 e3e4 d5c5 c2a4",
+  "level": 75
+ },
+ {
+  "code": "QRBNK/kqbnr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 21,
+  "winning_line": "e2e3 d4d3 c2c3 c5e3 d2e3 b4c3 b2c3 b5c5 a2a3 d3d2 c1d2 d5e3 d2e3 c5d5 a1b2 d5b5 b2b4 b5b4 c3b4 a5b5 d1c3",
+  "level": 76
+ },
+ {
+  "code": "KNBRQ/rnbqk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 21,
+  "winning_line": "a2a3 b4b3 c2c3 c5a3 b2a3 d4c3 d2c3 d5c5 e2e3 b3b2 c1b2 b5a3 b2a3 c5b5 e1d2 b5d5 d2d4 d5d4 c3d4 e5d5 b1c3",
+  "level": 77
+ },
+ {
+  "code": "KNRBQ/knrqb",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 21,
+  "winning_line": "d2d3 c4d3 a2a3 c5c4 c2d3 e4d3 c1c4 d5c4 e2d3 c4c5 a3b4 c5b4 e1e5 b4b3 d1b3 a5b4 b3c4 b5c3 b2c3 d4c3 e5b5",
+  "level": 78
+ },
+ {
+  "code": "RKBNQ/bkrnq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 21,
+  "winning_line": "b2b3 c4b3 a2b3 a4b3 c2b3 e4e3 d2d3 d5c3 b1b2 e5d5 d1e3 d4e3 c1e3 c3d1 e1d1 c5c3 a1a5 b5a5 d1a1 a5b5 a1a4",
+  "level": 79
+ },
+ {
+  "code": "RKBQN/rnkbq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 21,
+  "winning_line": "a2a3 b4a3 b2a3 c4c3 e2e3 d4e3 d2d3 e5d4 d1e2 e4d3 e1d3 c5c4 c1e3 b5a3 a1a3 d4e4 a3c3 c4c3 e2d2 c3c4 d2b4",
+  "level": 80
+ },
+ {
+  "code": "RKBQN/qbrnk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 21,
+  "winning_line": "a2a3 b4a3 a1a3 a5b4 e2e3 d4e3 c2c3 e3e2 c3b4 e2d1 b4c5 d1e1 c5b5 c4c3 b2c3 e1d1 c3c4 d1c1 b1c1 e4e3 c4d5",
+  "level": 81
+ },
+ {
+  "code": "KRQNB/nrqbk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 23,
+  "winning_line": "e2e3 d4d3 c2c3 a4a3 c3b4 c5b4 d1c3 a3b2 b1b2 b4a3 c3b5 a5b3 a1b1 b3c1 b5a3 c1b3 a2b3 c4c3 a3c4 d5c4 b3c4 c3b2 b1b2",
+  "level": 82
+ },
+ {
+  "code": "QNRKB/knqrb",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 23,
+  "winning_line": "a2a3 b4a3 d2d3 b5c3 b2c3 d4c3 b1c3 e4d3 c3d5 c4c3 d5c3 d3c2 c1c2 c5d4 e1d2 d4b4 c3a2 b4d2 d1d2 e5d4 a1d4 a5b5 c2c5",
+  "level": 83
+ },
+ {
+  "code": "QRBNK/rbknq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 23,
+  "winning_line": "c2c3 b4c3 b2c3 d4c3 d1c3 d5c3 a2a3 e4e3 d2c3 c5d5 a1b2 d5e4 b2b4 e4d5 b4a5 d5e4 b1b5 e5d4 c3d4 e4d4 a5a4 d4c3 c1e3",
+  "level": 84
+ },
+ {
+  "code": "QBNRK/rnbkq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 23,
+  "winning_line": "e2e3 d4d3 c2c3 b4c3 d2c3 c5e3 a2a3 d3d2 e1e2 e3d4 d1d2 b5c3 b2c3 e4e3 c3d4 e5e4 b1e4 d5e4 a1c3 e3d2 c3e3 e4d5 e3e5",
+  "level": 85
+ },
+ {
+  "code": "KNRQB/rnqbk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 23,
+  "winning_line": "a2a3 b4b3 c2c3 e4e3 c3d4 b5d4 d2e3 d4c2 c1c2 b3c2 d1c2 d5e4 e1c3 e5d5 c2d2 e4d3 e2d3 c5a3 b2a3 c4d3 d2d3 d5c5 c3a5",
+  "level": 86
+ },
+ {
+  "code": "BRKQN/rkbqn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 23,
+  "winning_line": "a2a3 b4b3 c2c3 d4c3 b2c3 e4e3 e1c2 e3d2 d1d2 d5e4 c2d4 c5d4 c3d4 e5d3 e2d3 c4c3 a1c3 e4d5 d2e3 d5d4 c3d4 b3b2 c1b2",
+  "level": 87
+ },
+ {
+  "code": "BKQNR/bkqrn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 23,
+  "winning_line": "a2a3 e4e3 d2e3 b4a3 e3e4 a5e1 b2a3 c4c3 a1b2 c3b2 c1b2 b5a5 c2c3 e1c3 d1c3 d4c3 b2c3 a5b5 e4d5 e5d3 d5c5 d3c5 c3b4",
+  "level": 88
+ },
+ {
+  "code": "BQKRN/bknrq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 23,
+  "winning_line": "c2c3 d4c3 b2c3 b4b3 e1c2 a4a3 c2a3 b5a4 a3c4 b3b2 c4b2 a4b5 c3c4 b5b4 b2d3 b4a3 a1b2 e5b2 b1b2 a3a4 d3c5 d5c5 b2b3",
+  "level": 89
+ },
+ {
+  "code": "BKNRQ/nrbkq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 23,
+  "winning_line": "e2e3 d4d3 c2d3 e4d3 b2b3 c4c3 a1c3 b4c3 d2c3 e5e4 b3b4 c5e3 d1d3 d5c4 b1a1 b5e5 e1e2 a5b3 a2b3 a4b3 d3e3 c4d5 b4b5",
+  "level": 90
+ },
+ {
+  "code": "NQBRK/rbkqn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 23,
+  "winning_line": "c2c3 b4c3 b2c3 e5d3 e2d3 d5e5 c1a3 c5d5 c3d4 e5d4 a1c2 d4d3 c2b4 d5e5 b4d3 c4d3 b1b4 b5c4 b4a5 c4b5 a5b5 e5d4 a3b2",
+  "level": 91
+ },
+ {
+  "code": "BRQNK/qnrkb",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 25,
+  "winning_line": "c2c3 a4a3 c3b4 a5b4 b2a3 b4a5 c1b2 c4c3 b2b3 c5c4 b3b5 a5b5 b1b5 c4c5 b5c5 d5c5 d2c3 d4d3 a3a4 d3d2 e1d2 e5c3 d2c3 e4e3 a4a5",
+  "level": 92
+ },
+ {
+  "code": "NKBRQ/rbqnk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 25,
+  "winning_line": "a2a3 b4b3 c2c3 e4e3 d2d3 c4d3 c3d4 c5d4 e1a5 d3d2 a5b5 d4e4 b5d3 d5c3 b2c3 d2c1 d1c1 e4d3 e2d3 e5d5 a1b3 a4b3 a3a4 b3b2 a4a5",
+  "level": 93
+ },
+ {
+  "code": "RBQKN/nkqbr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 25,
+  "winning_line": "e2e3 d4d3 c2d3 c4d3 e1d3 e4d3 b1d3 a5c4 b2b3 a4a3 b3c4 d5c4 d3c2 b4b3 a2b3 c4e2 d1e2 a3a2 a1a2 e5d5 c2d3 d5d3 a2a5 b5a5 c1c5",
+  "level": 94
+ },
+ {
+  "code": "QRNBK/rnbkq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 25,
+  "winning_line": "a2a3 b4a3 b2a3 b5a3 b1b2 d4d3 c2d3 e4d3 c1d3 c4d3 a1a2 d5e4 e2e3 c5d4 b2b4 a3c2 d1c2 d3c2 a2c2 e4d5 c2d3 e5e3 d2e3 a4a3 d3d4",
+  "level": 95
+ },
+ {
+  "code": "BNKRQ/qrbkn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 25,
+  "winning_line": "d2d3 c4d3 c2d3 e4e3 a2a3 b4b3 b1d2 e5d3 e2d3 c5a3 b2a3 e3d2 d1d2 b3b2 a1b2 b5c5 c1b1 c5c1 b1c1 a5c5 d2c2 c5c2 c1c2 d5c5 e1a5",
+  "level": 96
+ },
+ {
+  "code": "BNKQR/bqknr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 25,
+  "winning_line": "a2a3 b4b3 c2c3 d4c3 d2c3 a5c3 b2c3 d5c3 a1c3 b3b2 c3b2 c4c3 b1c3 b5c4 d1c2 e4e3 e1d1 e5e4 c3e4 c5b5 c2c4 b5c4 d1d4 c4b5 b2c3",
+  "level": 97
+ },
+ {
+  "code": "KQBRN/bnrkq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 25,
+  "winning_line": "c2c3 b4c3 b2c3 a5c3 d2c3 d4d3 e1c2 e5c3 c1b2 a4a3 c2e3 d5e5 b2c3 b5c3 b1b4 c3a4 e3c4 e5d5 e2d3 e4d3 d1d3 d5e4 b4d2 c5c4 d2e3",
+  "level": 98
+ },
+ {
+  "code": "NQBRK/nbrqk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 25,
+  "winning_line": "c2c3 b4c3 b2c3 e4e3 d2e3 d4d3 c1a3 d5e4 a3c5 d3d2 e1d2 a5b3 a2b3 a4b3 c5d4 e5d5 b1b2 b5a4 b2a3 e4d4 e3d4 b3b2 d2e3 a4d1 a3c5",
+  "level": 99
+ },
+ {
+  "code": "NQBRK/rnkbq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 25,
+  "winning_line": "a2a3 b4b3 c2c3 e4e3 c3d4 c5d4 d2e3 d4c5 e3e4 d5e4 c1e3 b5d4 e3d4 e5d4 b1c1 d4e5 c1e3 c5b5 d1d4 e5c5 e3c3 e4d5 d4d5 c5d5 c3b4",
+  "level": 100
+ },
+ {
+  "code": "KRNQB/bnkqr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 25,
+  "winning_line": "c2c3 d4c3 e2e3 a4a3 b2a3 b4b3 a2b3 b5a3 b3c4 d5c4 d2d3 a3c2 d1c2 e4d3 c1d3 c5d5 b1d1 c4b5 d3b4 d5c5 c2c3 b5c4 c3e5 c4d5 e5d5",
+  "level": 101
+ },
+ {
+  "code": "NBQRK/nqbrk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 25,
+  "winning_line": "a2a3 b4a3 b2a3 d4d3 c2d3 c4d3 e2e3 c5e3 d2e3 d3d2 d1d2 d5c5 d2d5 e5d5 c1d2 b5d3 b1d3 a5b3 a1b3 c5c1 b3c1 e4d3 d2d3 d5e5 c1e2",
+  "level": 102
+ },
+ {
+  "code": "BNKRQ/rkbqn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 25,
+  "winning_line": "a2a3 b4b3 c2c3 e4e3 d2d3 c4d3 e2d3 e5d3 d1d3 d5c4 e1e2 c5b4 a3b4 a4a3 b4a5 b5a5 b1a3 c4d5 d3d4 d5c5 e2e3 c5a3 e3e5 a3c5 e5c5",
+  "level": 103
+ },
+ {
+  "code": "KBRNQ/nkbqr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 25,
+  "winning_line": "e2e3 d4e3 d2e3 c5d4 e3d4 d5d4 c2c3 d4c5 c3b4 a5b3 a2b3 c5b4 b3c4 b4c4 c1c4 b5c4 e1c3 c4b5 c3e5 b5c4 b1e4 a4a3 b2b3 c4b3 e5b5",
+  "level": 104
+ },
+ {
+  "code": "RKNQB/qrbnk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 25,
+  "winning_line": "b2b3 a4b3 a2b3 a5a1 b1a1 c4c3 a1b1 b5a5 e2e3 d4e3 d2d3 a5a3 c1e2 e4d3 d1d3 a3a5 d3c4 a5b5 c4b5 c5d4 b1a2 d4c5 b5c5 e5e4 c5d4",
+  "level": 105
+ },
+ {
+  "code": "KRBNQ/rnkqb",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 25,
+  "winning_line": "d2d3 c4d3 e2d3 e4d3 c2d3 a4a3 b2a3 b5c3 a3b4 c5b5 b4a5 b5a5 b1b3 a5a4 d1b2 a4a5 c1d2 d5c5 e1d1 c5b4 b3b4 a5b4 d1b3 b4c5 b3c4",
+  "level": 106
+ },
+ {
+  "code": "NBRKQ/knrqb",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 27,
+  "winning_line": "d2d3 c4d3 e2d3 e4d3 a2a3 b5a3 b2a3 c5c3 a3b4 a5b4 c2d3 b4b5 b1c2 a4a3 c1b1 b5c5 a1b3 d5b3 b1b3 c3b3 c2b3 c5b5 e1e5 b5b4 b3a2 b4c3 e5b5",
+  "level": 107
+ },
+ {
+  "code": "KRQNB/krbnq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 27,
+  "winning_line": "a2a3 b4a3 d2d3 c4c3 b2c3 b5b1 a1b1 d4c3 e2e3 e4d3 c2d3 d5b4 e1c3 a3a2 b1a1 c5e3 d1e3 e5c5 d3d4 c5d4 c3d4 a4a3 c1c4 b4d3 e3d5 d3e5 d4e5",
+  "level": 108
+ },
+ {
+  "code": "KNRBQ/rqknb",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 27,
+  "winning_line": "d2d3 e4d3 e2d3 d5e3 b1d2 c4d3 c2d3 c5d5 d2c4 a4a3 b2a3 a5a3 c4a3 b5d3 d1b3 d3b3 a2b3 b4a3 b3b4 e3c2 c1c2 d4d3 e1e5 d5e5 c2c4 a3a2 b4b5",
+  "level": 109
+ },
+ {
+  "code": "KRBNQ/kbnrq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 27,
+  "winning_line": "c2c3 b4c3 d2c3 d4d3 d1e3 d3d2 c1d2 c5d3 e2d3 d5d3 e1e2 e5c5 a2a3 c5e5 d2c1 e5c5 e3c2 e4e3 c2e3 d3e3 e2e3 c5d5 c1d2 d5d3 e3d3 c4d3 c3c4",
+  "level": 110
+ },
+ {
+  "code": "BQRKN/rqknb",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 27,
+  "winning_line": "c2c3 d4c3 b1e4 a4a3 e4e5 a3b2 a1b2 b5a4 e1c2 a4a2 e5d4 c5b5 c1a1 d5e3 d2e3 a2a1 b2a1 a5a2 e3e4 a2a1 c2a1 b5a4 d4c4 c3c2 d1c2 a4a5 c2b3",
+  "level": 111
+ },
+ {
+  "code": "QKBRN/brnkq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 27,
+  "winning_line": "e2e3 d4d3 a2a3 d3c2 e1c2 c5b3 a1a2 b3c1 c2b4 d5c5 d1c1 e5d5 b4d5 b5b3 d2d3 e4d3 e3e4 d3d2 e4e5 d2c1 b1c1 a5d2 c1d1 b3a3 b2a3 d2e3 d5e3",
+  "level": 112
+ },
+ {
+  "code": "KNRQB/bknrq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 27,
+  "winning_line": "a2a3 b4b3 c2c3 e4e3 d2d3 d4c3 b1c3 a5c3 e1c3 d5d4 c3d4 e5d4 d3c4 d4c4 c1c4 b5c4 d1c1 c4d4 c1c3 d4d5 c3e3 c5e4 e3d3 d5e5 e2e3 e4c5 d3d4",
+  "level": 113
+ },
+ {
+  "code": "BKQNR/rbqnk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 27,
+  "winning_line": "e2e3 d4e3 d2e3 c4c3 b2b3 a4b3 a2b3 a5a3 a1b2 c3b2 c1b2 d5c3 d1c3 b4c3 b3b4 c5d5 b2a3 d5d2 e1c1 d2e3 c1d1 b5c4 a3a5 e3c5 b4c5 c4d5 d1d5",
+  "level": 114
+ },
+ {
+  "code": "QKNRB/qknrb",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 27,
+  "winning_line": "a2a3 b4a3 d2d3 c4c3 a1a2 a5b4 d3e4 b4b2 a2b2 a3b2 e4d5 b2c1 b1c1 a4a3 d5e5 a3a2 e1c3 d4c3 e5c3 a2a1 c3a1 b5c4 a1b2 c5d3 d1d3 c4c5 b2b3",
+  "level": 115
+ },
+ {
+  "code": "NBKRQ/qbrnk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 27,
+  "winning_line": "c2c3 b4c3 d2c3 d4c3 b2c3 d5c3 c1c2 c5d5 d1d5 e5d5 e1d2 d5c5 a2a3 e4e3 d2e3 c5d5 e3d2 d5e4 e2e3 c3e2 c2d1 e4e5 d2a5 e2d4 a5c3 e5d5 e3d4",
+  "level": 116
+ },
+ {
+  "code": "RKQNB/nrbqk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 27,
+  "winning_line": "d2d3 e4e3 b2b3 a4b3 c2b3 c4b3 d1b2 b3a2 a1a2 d5b3 b1a1 b3d5 b2c4 d5c4 d3c4 a5b3 a1b2 b3c1 c4b5 c1a2 b5c5 e5e4 b2b3 a2c3 b3c4 c3e2 c5d5",
+  "level": 117
+ },
+ {
+  "code": "BNQKR/rbkqn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 27,
+  "winning_line": "a2a3 b4b3 c2c3 e4e3 c3d4 d5d4 c1c3 e3d2 c3b4 c5d5 b4a5 d2e1 d1e1 d4c5 b1c3 d5d4 c3b5 d4e4 b5c3 e4d4 e2e3 d4d3 a5c5 d3c2 c5e5 c2d3 e1d1",
+  "level": 118
+ },
+ {
+  "code": "QKNBR/nqrbk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 27,
+  "winning_line": "b2b3 c4b3 c2b3 a4b3 a2b3 a5c4 b3c4 b5c4 c1b3 c5b5 a1a4 e4e3 d1c2 d5e4 d2d3 c4d5 d3e4 d5c4 c2d3 b5c5 d3c4 c5c4 a4b5 e5e4 b5c4 e4e5 c4d4",
+  "level": 119
+ },
+ {
+  "code": "KNRQB/bqnkr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 29,
+  "winning_line": "a2a3 b4a3 b1a3 b5b4 e2e3 d4d3 a1b1 d3c2 c1c2 c5d3 a3c4 d3b2 c4b2 a4a3 d2d3 b4e1 c2c5 d5c5 d3d4 c5b4 d1e1 b4b3 e1d1 b3b4 d4e5 a3b2 e5a5 b4a5 d1b3",
+  "level": 120
+ },
+ {
+  "code": "KRQNB/bnrkq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 29,
+  "winning_line": "c2c3 e4e3 d2e3 b4c3 e3d4 e5d4 b2c3 b5c3 d1c3 d5e5 e2e3 d4d3 c3a4 a5e1 c1e1 c5d5 a4b2 d3c2 b1c1 c2c1 e1c1 c4c3 c1c3 e5e4 a1b1 d5d3 c3d3 e4e5 b1c2",
+  "level": 121
+ },
+ {
+  "code": "BRKQN/rqbnk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 29,
+  "winning_line": "c2c3 b4c3 b2c3 c5a3 a1b2 d4c3 b2a3 c3d2 d1d2 c4c3 d2d1 b5c4 e1c2 d5e3 c2e3 c4a2 e3c2 a2c4 b1b4 c4d5 b4d4 a5b5 a3b4 a4a3 d4d5 b5d5 b4c3 d5d4 d1d4",
+  "level": 122
+ },
+ {
+  "code": "RQNBK/qrnkb",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 29,
+  "winning_line": "b2b3 a4b3 a2b3 c4b3 a1a5 b5a5 c1b3 a5a3 b3d4 e5d4 b1b4 a3a4 b4b5 e4e3 c2c3 e3d2 e1d2 a4a2 d1c2 d4e3 d2e3 a2c2 b5b4 c2d2 e3d2 c5e4 d2e3 e4c3 b4c3",
+  "level": 123
+ },
+ {
+  "code": "QRBKN/nqrbk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 29,
+  "winning_line": "b2b3 c4b3 a2b3 a4b3 e2e3 b5c4 e3d4 c4d4 c1b2 c5c3 a1a5 b3c2 e1c2 d4d3 b1c1 d3c4 d2c3 c4d3 d1e1 e4e3 c3c4 e5e4 c4d5 d3d5 a5d5 e4d5 c2b4 d5e4 c1c4",
+  "level": 124
+ },
+ {
+  "code": "KQNRB/brnqk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 29,
+  "winning_line": "c2c3 b4c3 d2c3 d4d3 e2d3 e4d3 e1d2 a4a3 d1e1 c5e4 b2b3 a5b4 b3c4 d5c4 c1d3 e5d5 d3b4 b5b4 b1b4 e4d2 e1d1 c4d3 c3c4 d5e4 c4c5 d2c4 d1e1 d3e2 b4c4",
+  "level": 125
+ },
+ {
+  "code": "NQKBR/rbnkq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 29,
+  "winning_line": "a2a3 b4a3 b2a3 e4e3 d2d3 c4d3 e2d3 e3e2 e1e2 e5e2 d1e2 d5e5 b1b4 c5e4 b4a5 e4c3 c1d2 c3b1 d2e1 b1c3 e2d1 e5d5 a5b4 b5d3 c2d3 c3e4 a1c2 e4c5 b4d4",
+  "level": 126
+ },
+ {
+  "code": "NKRQB/nbqrk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 29,
+  "winning_line": "d2d3 c4d3 c2d3 a5c4 d3c4 b5c4 b2b3 a4b3 a2b3 c4b3 d1b3 c5a5 e1b4 a5b5 c1e1 e4e3 a1c2 d5c5 c2a3 c5c3 b3c3 b5a4 c3c4 a4b4 c4b4 d4d3 e2d3 e3e2 b4c5",
+  "level": 127
+ },
+ {
+  "code": "BQKNR/nkbrq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 29,
+  "winning_line": "e2e3 d4e3 d2e3 c5d4 e3d4 e5d4 d1c3 b4c3 b2c3 a5b3 b1b3 a4b3 c3d4 b3a2 e1e4 b5b4 e4e5 c4c3 e5d5 b4c4 d5a5 c4d4 a5a2 d4c5 a1c3 c5d5 a2a5 d5e4 c1d2",
+  "level": 128
+ },
+ {
+  "code": "RBKNQ/kbrnq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 31,
+  "winning_line": "a2a3 b4a3 a1a3 d5b4 e2e3 b4d3 c2d3 c4d3 d1c3 d4c3 d2c3 b5c4 e1d1 d3d2 d1d2 c5d5 d2c2 c4b5 c2b3 d5d1 c1d1 e5c5 b1a2 b5e2 d1e1 e2b5 e1d2 c5a3 b3a3 b5c4 a2c4",
+  "level": 129
+ },
+ {
+  "code": "BRKQN/qrbkn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 31,
+  "winning_line": "e2e3 d4d3 c2d3 e4d3 b2b3 a4b3 a2b3 c4c3 e3e4 d5e4 e1c2 d3c2 d1c2 e5d3 c1d1 c3d2 d1e2 d2d1 b1d1 a5a2 c2a2 d3c1 d1c1 c5d4 a2d2 d4c3 a1c3 b4c3 d2e3 e4d5 c1d1",
+  "level": 130
+ },
+ {
+  "code": "NRQKB/nqbkr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 31,
+  "winning_line": "a2a3 b4b3 d2d3 e4d3 e2d3 c4c3 b2c3 d4c3 e1c3 c5e3 c1b2 e3d4 c3d4 b3c2 b2c2 d5d4 b1b5 e5b5 c2a4 d4d3 a4b5 a5c4 a3a4 d3c3 b5b3 c3d4 a1c2 d4e4 b3c4 e4e5 a4a5",
+  "level": 131
+ },
+ {
+  "code": "BNKQR/qrknb",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 31,
+  "winning_line": "a2a3 b4a3 b2a3 e4e3 c2c3 d4c3 d2c3 b5b3 d1c2 a5b5 e1d1 d5c3 a1c3 b3b1 c2b1 b5b1 c1b1 e5c3 d1c1 c3d4 b1c2 c5b5 c1b1 b5a5 b1d1 d4c5 d1d5 a5b5 c2c3 b5a5 d5c5",
+  "level": 132
+ },
+ {
+  "code": "QNRBK/brkqn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 31,
+  "winning_line": "b2b3 a4a3 d2d3 c4c3 e2e3 d4e3 d3e4 d5d2 b1d2 e3d2 e1e2 c5d4 a1b1 e5c4 b3c4 b5e5 c4c5 d4c5 e2e3 b4b3 c2b3 d2c1 b1c1 c5b4 e3d4 e5c5 e4e5 c5e5 c1c3 b4b5 c3c4",
+  "level": 133
+ },
+ {
+  "code": "KNQBR/rbnqk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 31,
+  "winning_line": "a2a3 b4b3 c2c3 e4e3 d2e3 d4e3 c1e3 c5e4 e3c1 d5c5 e2e3 c5d5 d1e2 e4c5 e3e4 c5e4 e2d1 d5c5 b1d2 c5d5 c1b1 d5d3 e1e4 e5d5 e4e2 d3c2 d1c2 b3c2 b1c2 d5c5 c2e4",
+  "level": 134
+ },
+ {
+  "code": "KNQRB/brqkn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 31,
+  "winning_line": "c2c3 b4c3 d2c3 d4d3 b1a3 e4e3 a3b5 c5b5 c1e3 b5c5 e3d4 c5d4 c3d4 d3e2 d4e5 d5e5 d1c1 a4a3 e1a5 a3b2 a1b2 e5d4 c1e1 d4d3 a2a3 d3e3 b2c3 e3e4 e1e2 e4d5 a5b4",
+  "level": 135
+ },
+ {
+  "code": "QNRKB/bqnkr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 31,
+  "winning_line": "b2b3 a4a3 e2e3 d4e3 b3c4 b5c4 d2e3 b4b3 e1a5 b3b2 b1c3 c4c3 a5c3 c5a4 c3e5 d5e5 a1b1 a4c3 d1e1 c3a2 b1a2 b2c1 e1e2 c1b2 a2c4 b2c2 c4c2 e5d5 c2c3 a3a2 c3d4",
+  "level": 136
+ },
+ {
+  "code": "QRBNK/bnqkr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 31,
+  "winning_line": "e2e3 d4d3 c2c3 a4a3 c3b4 a5b4 b2a3 b4a5 b1b5 c4c3 d1c3 d5c4 b5b1 c5e3 e1d1 e3d4 a1b2 d4c5 b2b3 c4d4 c1b2 c5c4 c3e4 a5c3 b2c3 d4d5 b3c4 d5c4 b1b4 c4d5 b4d4",
+  "level": 137
+ },
+ {
+  "code": "NKBRQ/nbqkr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 31,
+  "winning_line": "a2a3 d4d3 a3b4 c5b4 c2c3 b4c5 b1a2 a5b3 e2e3 b3c1 d1c1 a4a3 e1d1 a3b2 a2b2 c5e3 d2e3 d5c5 c1b1 e5d5 d1d2 b5a4 b2a3 a4b3 a1b3 c5b5 d2b2 c4b3 b2b3 b5c5 b3b4",
+  "level": 138
+ },
+ {
+  "code": "QBRNK/nqrkb",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 33,
+  "winning_line": "e2e3 a4a3 b2a3 b4a3 e3d4 e5d4 c2c3 e4e3 d2e3 d4e3 d1e3 d5e5 b1c2 b5b2 a1b2 a3b2 c1b1 c5b5 e1d1 a5b3 e3c4 e5d5 a2b3 b5c5 c2d3 c5b5 b3b4 b5b4 c3b4 d5d4 d1c2 d4d5 c2c3",
+  "level": 139
+ },
+ {
+  "code": "NKRQB/rqnkb",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 33,
+  "winning_line": "e2e3 d4d3 c2c3 b4c3 d2c3 a4a3 b2b3 c5a4 b3b4 a4c3 c1c3 e5c3 e1c3 a5a4 a1c2 a4b4 c2b4 d5c5 b1c1 b5b4 c3b4 c5b4 c1b1 b4c3 d1a4 c3d2 a4c4 d2e2 b1c1 e2e3 c1d1 d3d2 c4d5",
+  "level": 140
+ },
+ {
+  "code": "RKNBQ/qkbrn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 33,
+  "winning_line": "a2a3 b4a3 b2a3 c5a3 a1a3 a5b4 b1a2 c4c3 d2c3 b4c4 a2b1 d4c3 c1a2 b5c5 a3c3 a4a3 c3c4 e5c4 e1b4 c5d4 e2e3 d4e3 b4c3 d5d3 c2d3 e4d3 c3c4 e3d2 b1a1 d2d1 c4d3 d1e1 a1b1",
+  "level": 141
+ },
+ {
+  "code": "RBQNK/rkbnq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 33,
+  "winning_line": "e2e3 a4a3 b2a3 b4a3 e3d4 c5d4 c2c3 d4c5 b1c2 e4e3 a1b1 d5b4 d2e3 e5d5 c3b4 c5b4 d1c3 b5c5 b1b4 d5e5 c1d2 e5e3 d2e3 c5b4 e3d4 a5c5 e1d2 c5b5 c3b5 b4b5 d2c3 b5a5 c3c4",
+  "level": 142
+ },
+ {
+  "code": "NQKBR/brqnk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 33,
+  "winning_line": "e2e3 d4e3 d2e3 d5e3 b2b3 a4b3 a1b3 c4b3 b1b2 e5d5 b2b3 e3c4 d1e2 d5d4 e2c4 d4e5 e1d1 e4e3 c4b5 e5e4 b5e2 e4e5 d1d3 e5e4 c1d1 c5d4 d3d4 e4d4 b3c4 d4e5 c4c5 e5e4 e2d3",
+  "level": 143
+ },
+ {
+  "code": "BKNQR/qbrkn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 35,
+  "winning_line": "a2a3 b4a3 b2a3 d4d3 a1c3 d3c2 d1c2 e5d3 e2d3 c4d3 c2a2 b5c4 a2c4 d5c4 c3a5 c5a5 e1e4 c4d5 e4b4 a5c5 b4a4 c5c4 a4c4 d5c4 b1a2 c4c5 a2b3 c5d4 a3a4 d4c5 a4a5 c5d4 c1a2 d4e4 b3c4",
+  "level": 144
+ },
+ {
+  "code": "NBKRQ/krbqn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 35,
+  "winning_line": "e2e3 d4e3 d2e3 e5d3 c2d3 c4d3 b2b3 a4a3 a1c2 c5e3 c2e3 b5c5 b1c2 c5c2 e3c2 d5c5 e1b4 c5b4 c2b4 a5b4 c1d2 b4c5 d2e3 c5d5 d1d3 e4d3 e3d3 d5c5 d3c3 c5d5 b3b4 d5e4 b4b5 e4e3 b5c4",
+  "level": 145
+ },
+ {
+  "code": "QNRBK/rnbkq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 35,
+  "winning_line": "a2a3 e4e3 d2d3 b4a3 b2a3 b5a3 b1a3 c5b4 c2c3 b4c3 c1c3 d4c3 a3c4 e5d4 c4a5 d4b4 a1a4 b4a4 d1a4 d5e5 a4b3 e5d4 a5c4 d4c5 c4e3 c5b4 d3d4 b4b3 d4d5 b3a3 e3c2 a3b2 e1d1 b2b1 d5b3",
+  "level": 146
+ },
+ {
+  "code": "NBRKQ/kbqrn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 35,
+  "winning_line": "c2c3 e4e3 b1e4 e3d2 e1d2 d4c3 d2d5 c5d5 e4d5 c3b2 c1b1 a4a3 a1b3 c4b3 d5b3 e5c4 d1e1 b5a4 b3c4 a4c2 c4d3 c2b3 a2b3 a3a2 b1d1 a2a1 d3b1 a1b1 d1b1 a5b5 b1b2 b5c5 b2d2 c5b5 d2d5",
+  "level": 147
+ },
+ {
+  "code": "KRNQB/qrbnk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 35,
+  "winning_line": "c2c3 b4c3 d2c3 d4c3 a2a3 c3c2 d1c2 a5e1 c2a4 d5c3 a4c4 c3b1 a1b1 b5a5 b1c2 c5e3 c1b3 a5c5 b3c5 e1c1 c2b3 c1d1 b3a2 d1d4 c4d4 e5d4 c5b3 d4e5 a3a4 e5d5 a4a5 d5c4 a2a3 e3d4 b3d2",
+  "level": 148
+ },
+ {
+  "code": "QBNRK/brnqk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 35,
+  "winning_line": "c2c3 b4c3 d2c3 b5b2 a1b2 a4a3 b2a3 a5c3 d1d2 c3d2 e1d2 c4c3 d2e1 d5c4 b1c2 d4d3 e2d3 e4d3 a3c5 c4c5 c1d3 e5d4 d3c5 d4c5 e1e2 c5d4 a2a3 d4c4 e2e3 c4c5 e3d3 c5d5 a3a4 d5e5 a4a5",
+  "level": 149
+ },
+ {
+  "code": "QNBRK/nrbkq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 37,
+  "winning_line": "c2c3 d4d3 c3b4 c5b4 b1c3 b4c3 d2c3 b5c5 e2e3 c5b5 d1d2 d5c5 e1d1 c5d5 d1e1 d5c5 e1d1 c5d5 b2b3 c4b3 a2b3 a4b3 a1a4 b5c5 c1b2 a5c4 a4b3 c5a5 b2a3 a5c5 a3c5 e5c3 b3c3 d5c5 d2b2 d3d2 c3d4",
+  "level": 150
+ },
+ {
+  "code": "NQBRK/kqbrn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 37,
+  "winning_line": "c2c3 d4c3 b1e4 c5d4 a2a3 b4b3 b2c3 d4c3 d2c3 d5d1 e1d1 b5c5 c1b2 a5b5 e4d4 e5d3 e2d3 c4d3 c3c4 c5c4 d4c4 b5c4 d1d2 c4d5 d2d3 d5c5 a1b3 a4b3 d3c3 c5b5 c3b3 b5c5 a3a4 c5d5 a4a5 d5e4 a5d2",
+  "level": 151
+ },
+ {
+  "code": "NRQBK/qrbkn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 37,
+  "winning_line": "b2b3 a4b3 c2b3 a5a2 b3c4 a2c4 d1b3 b5a5 b3c4 e5c4 a1b3 a5a3 b3c5 d5c5 e2e3 d4e3 e1d1 e3d2 c1c2 a3e3 c2a4 e3e1 d1c2 e1c1 b1c1 e4e3 c1b1 c4a3 c2d3 d2d1 b1d1 e3e2 d1e1 a3b5 e1c1 b5c3 a4a5",
+  "level": 152
+ },
+ {
+  "code": "QBNRK/kbqrn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 37,
+  "winning_line": "a2a3 b4b3 c2b3 c4b3 b1e4 c5c4 d2d3 c4c5 d1d2 e5d3 c1d3 b5d3 e4d5 d3c2 d5c4 c5c4 a1c1 c4c5 d2d3 a5b5 d3d2 d4d3 c1a1 c5e5 a1c1 b5c4 d2d3 c4b5 c1d2 e5c5 d3d4 c2b1 d4b4 b5a5 b4b3 c5b4 d2b4",
+  "level": 153
+ },
+ {
+  "code": "QNKRB/qnrbk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 37,
+  "winning_line": "a2a3 b4b3 c2c3 e4e3 d2d3 c4d3 e2d3 d4c3 b2c3 b5d4 c3c4 e3e2 e1a5 c5c4 d3c4 e2d1 c1d1 d5c4 a1c3 e5d5 c3d2 c4e2 d1e1 d5c4 b1c3 e2d3 c3a4 d4c2 e1d1 c4b5 a4b2 d3e4 d2c3 c2e3 d1c1 e3d5 a3a4",
+  "level": 154
+ },
+ {
+  "code": "KRNQB/rbkqn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 39,
+  "winning_line": "a2a3 b4a3 b2a3 c4c3 d2c3 d4c3 d1d5 c5d5 e1c3 e5c4 c3a5 c4a3 b1b2 b5c4 e2e3 a3b5 b2b4 b5c3 a1b2 c3d1 b2b1 a4a3 c1a2 d1e3 a2c3 d5e5 b4a4 e5d4 b1c1 d4e5 c1d2 e3d5 a4c4 e4e3 d2d3 d5c3 c4c5 c3d5 a5c3",
+  "level": 155
+ },
+ {
+  "code": "BNQKR/qrbnk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 39,
+  "winning_line": "e2e3 d4e3 b2b3 c4c3 d2e3 a4b3 c2b3 a5a2 b1d2 d5e3 e1e3 e5d5 e3c3 c5d4 c3d3 a2a1 c1a1 e4d3 a1a4 b5c5 a4b4 d5e5 d2c4 e5e4 b4a4 c5d5 c4d2 e4e3 b3b4 d5e5 d2c4 e3e4 c4e5 d4c3 b4b5 c3b4 a4b4 e4e3 e5d3",
+  "level": 156
+ },
+ {
+  "code": "RKBNQ/nkbrq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 39,
+  "winning_line": "b2b3 a4a3 e2e3 d4e3 d2e3 c4b3 a2b3 a5b3 c2b3 d5d3 e1e2 e5d5 a1a3 c5d4 e3d4 d5d4 a3a2 d4d5 a2b2 e4e3 d1e3 d5d4 b2c2 d4e4 b1a2 e4d4 a2b1 d4e4 b1a2 e4d4 c1d2 b5a5 e2d3 d4e5 d2b4 a5b4 d3c4 b4a5 c4a4",
+  "level": 157
+ },
+ {
+  "code": "KNBRQ/qbnrk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 39,
+  "winning_line": "d2d3 c4d3 e2d3 b4b3 e1a5 b3c2 d1d2 b5d3 b1c3 c5b3 a2b3 d5a5 b3b4 a5d5 c3d5 a4a3 b2a3 d3b5 d2c2 e4e3 c2c5 e5e4 d5e3 d4e3 a3a4 b5a4 c1e3 e4e3 c5a5 e3d4 a5a4 d4c4 a1b2 c4d3 b4b5 d3d2 a4d4 d2e3 b2c3",
+  "level": 158
+ },
+ {
+  "code": "NBQKR/kqbrn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 39,
+  "winning_line": "a2a3 b4a3 b2b3 c4c3 b1a2 b5b4 b3a4 c3d2 a1b3 b4b3 c1d2 c5b4 c2b3 b4d2 d1d2 a5b4 e1d1 e4e3 d2e1 b4c3 b3b4 d4d3 d1d3 e5d3 e2d3 c3b4 a2d5 b4a4 d3d4 e3e2 e1e2 a4b5 d5b3 b5a5 d4d5 a5b4 b3a2 b4c3 d5d2",
+  "level": 159
+ },
+ {
+  "code": "QRKBN/rqbnk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 39,
+  "winning_line": "a2a3 b4a3 b2a3 d5b4 a3b4 c5b4 c2c3 d4c3 d2c3 b4a3 a1a3 b5d5 a3b4 e4e3 b1b2 a4a3 b2a2 a5b5 d1a4 d5d2 a2d2 b5b4 d2d5 e5e4 c3b4 a3a2 a4c2 e4d5 b4b5 d5d4 c1b2 a2a1 b2a1 d4c3 a1b1 c3d4 b1c1 c4c3 c1d1",
+  "level": 160
+ },
+ {
+  "code": "QKNRB/nbqrk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 41,
+  "winning_line": "a2a3 b4b3 c2c3 d4c3 b2c3 e4e3 d2d3 b3b2 d3d4 d5d4 c3d4 c5d4 a1b2 d4b2 b1b2 a5b3 c1a2 c4c3 a2c3 b5c4 c3a4 c4e2 e1c3 e5e4 d1b1 b3d2 c3d2 e3d2 a4c3 e4d3 a3a4 d2d1 c3d1 e2d1 a4a5 d1a4 a5a4 d3e3 b1d1 e3e2 a4b3",
+  "level": 161
+ },
+ {
+  "code": "KQBNR/qkbrn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 41,
+  "winning_line": "e2e3 d4e3 d2e3 e5d3 c2d3 d5d3 d1c3 b4c3 b2c3 c5b4 c1a3 d3c3 e1d1 b5c5 b1e4 b4a3 d1d5 c5b4 e4b1 c3b3 b1e1 c4c3 d5a5 b4a5 e3e4 a3b2 a1b1 b3b5 e4e5 b5e5 e1e5 a5b4 e5d5 a4a3 d5e4 b4c5 b1c2 b2c1 c2b3 c1d2 e4c4",
+  "level": 162
+ },
+ {
+  "code": "KBRNQ/nkqrb",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 41,
+  "winning_line": "d2d3 c4d3 e2d3 e4d3 e1e4 d3d2 d1c3 b4c3 e4d3 c5c4 c1d1 a5b3 a2b3 c3b2 a1b2 a4b3 c2b3 c4d3 b1d3 b5b4 d1d2 d5c5 d2e2 c5c3 d3c4 d4d3 e2e5 c3c2 b2b1 b4c3 e5d5 d3d2 d5d3 c3b4 b1c2 d2d1 d3d1 b4a3 d1d5 a3b4 c2b2",
+  "level": 163
+ },
+ {
+  "code": "QKNRB/rknqb",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 41,
+  "winning_line": "a2a3 b4b3 c2c3 d4c3 b2c3 e4e3 d2d3 c4d3 e2d3 c5d3 c1d3 d5e4 a1b2 e3e2 c3c4 b5c4 d1c1 c4d5 b2e5 e4e5 d3e5 b3b2 c1c2 a5b5 c2e2 d5d4 e1d2 b5e5 d2c3 d4c3 e2e5 c3c4 b1b2 c4d3 e5a5 d3e2 b2c3 e2d1 a5e5 d1c1 e5e1",
+  "level": 164
+ },
+ {
+  "code": "RKQBN/bnrqk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 43,
+  "winning_line": "a2a3 b4a3 b2a3 c4c3 d2d3 e4e3 a1a2 b5a3 c1a3 c5b5 b1c1 b5b2 a2a1 a5b4 a3a4 b4a5 a4a5 b2b5 a5a4 b5b2 a4a5 b2b5 a5a4 b5b2 a1b1 b2a2 a4a2 d5a2 b1b5 a2d5 b5d5 e5d5 c1b1 d5e5 b1a2 e5d5 a2b3 d5c5 b3a4 c5d5 a4b5 d5e5 b5c4",
+  "level": 165
+ },
+ {
+  "code": "NBKRQ/rnkbq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 43,
+  "winning_line": "e2e3 d4d3 c2c3 b4c3 d2c3 a4a3 e1d2 a3b2 c1b2 b5c3 d2c3 a5b5 a1b3 b5b3 a2b3 e5c3 b2c3 c4b3 d1c1 c5b5 c3d4 d3d2 c1d1 d5c4 d1d2 b5b4 b1e4 b4b5 e4b1 c4d5 d4d5 b5b4 e3e4 b4c3 d2e2 c3b4 e4e5 b4b5 b1d3 b5a4 e2e4 a4a5 e5c3",
+  "level": 166
+ },
+ {
+  "code": "NBQRK/brnqk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 43,
+  "winning_line": "c2c3 b4c3 b2c3 e4e3 d2e3 a5c3 c1c3 c5d3 e2d3 b5b1 e3d4 d5d4 c3a5 d4d5 d3d4 e5e4 a5c5 b1d1 e1d1 d5d4 c5d4 e4d4 a1c2 d4e5 d1d2 e5d5 a2a3 d5e4 d2c3 e4d5 c2e3 d5e4 e3c4 e4d5 c3b4 d5d4 c4b2 d4e5 b4c4 e5e4 b2d1 e4e5 d1c3",
+  "level": 167
+ },
+ {
+  "code": "BQNKR/bqnrk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 43,
+  "winning_line": "e2e3 d4e3 e1e3 b4b3 c2c3 a4a3 b2a3 b5a4 a2b3 c4b3 a1b2 a4c4 d1e1 c5a4 c1b3 a4b2 b1b2 d5b5 b2a2 b5b3 a3a4 e5d5 a2a1 d5e5 e1d1 e5d5 d1e1 d5e5 e1d1 e5d5 d1c2 b3b4 d2d3 e4d3 e3d3 d5c5 a1a3 c4b3 a3b3 b4b3 c2b3 a5c3 b3c3",
+  "level": 168
+ },
+ {
+  "code": "NRQBK/nkqbr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 43,
+  "winning_line": "a2a3 b4b3 c2c3 e4e3 c3d4 c5d4 d2e3 e5e3 c1d2 d4c5 b1c1 e3e4 d2c3 e4d4 e2e3 d4e4 e1d2 e4e3 c3e3 c4c3 e3c3 a5c4 d2e2 d5e4 a1b3 e4d3 e2d3 c5e3 d3c2 e3e4 c3d3 a4b3 c2c3 e4d3 c3d3 c4b2 d3c3 b2d1 c1d1 b3b2 d1d5 b5a4 c3b2",
+  "level": 169
+ },
+ {
+  "code": "KQRBN/qnrbk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 45,
+  "winning_line": "e2e3 d4e3 d2e3 a4a3 c2c3 b4c3 b2b3 c3c2 c1c2 b5c3 b3b4 c3b1 b4a5 c5a5 a1b1 a5b5 b1a1 b5b4 d1e2 b4b5 c2d2 c4c3 d2c2 b5b2 c2b2 a3b2 a1b1 d5a2 b1a2 e5d5 e2d1 d5c4 d1c2 c4d5 a2b3 b2b1 c2b1 c3c2 b1c2 d5c5 c2e4 c5b5 e1c2 b5c5 c2d4",
+  "level": 170
+ },
+ {
+  "code": "QNKBR/bnqkr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 47,
+  "winning_line": "e2e3 d4e3 e1e3 c5d4 c2c3 b4c3 b2c3 b5c3 b1c3 a5c3 a1c3 d4c3 d2c3 a4a3 c1b1 d5c5 d1a4 c5d5 a4d1 d5c5 d1a4 c5d5 a4c2 d5c5 c2d1 e5d5 b1c2 d5d3 e3e4 c5d5 e4e2 d5c5 e2e1 d3d5 e1e3 c5b5 d1e2 b5a5 e2c4 d5c5 c2b3 c5d5 c4d5 a5b5 c3c4 b5c5 b3c3",
+  "level": 171
+ },
+ {
+  "code": "QBRNK/kqrnb",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 47,
+  "winning_line": "e2e3 d4d3 c2d3 c4d3 c1c5 b5c5 b1d3 e4d3 e3e4 c5d4 e4d5 d4d5 a1b1 d5e4 d1e3 e5d4 b1c1 e4e5 a2a3 b4a3 b2a3 d4b2 c1b2 e5b2 e3c4 a5b5 c4b2 b5c5 b2a4 c5d4 a4c3 d4c5 e1d1 c5c4 d1e1 c4b3 a3a4 b3b4 e1d1 b4a5 d1c1 a5b4 c1b2 b4c5 b2b3 c5d4 a4a5",
+  "level": 172
+ },
+ {
+  "code": "QKBRN/rqbkn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 47,
+  "winning_line": "e2e3 a4a3 b2b3 c4b3 c2b3 b5e2 e1c2 d4e3 d1e1 e3d2 e1e2 d2d1 e2d2 d1d2 c1d2 e5d3 c2e3 c5e3 d2e3 d3b2 b1c2 a5b5 a1b1 b2d3 b1d1 d5e5 d1d2 b5d5 d2e2 d3b2 e2e1 b2d1 e3d2 d5c5 c2d1 c5d5 e1e3 d5d3 e3c5 d3d5 c5b4 d5d3 b4c5 d3d5 b3b4 d5c5 b4c5",
+  "level": 173
+ },
+ {
+  "code": "QRKBN/qknbr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 47,
+  "winning_line": "e2e3 d4e3 d2e3 b4b3 c2c3 a4a3 b2a3 a5a3 a1b2 a3b2 b1b2 c5a4 b2d2 a4c3 c1b2 c3a4 b2a3 a4c3 a3b2 c3a4 b2a3 a4c3 d2d4 b3a2 a3b2 c3d1 d4d1 c4c3 b2c3 b5a4 e1c2 d5b3 d1d4 b3c4 d4c4 a4a5 c2a1 e5b5 a1b3 b5b3 c3b3 a5b5 c4a4 a2a1 a4a1 b5c5 a1a5",
+  "level": 174
+ },
+ {
+  "code": "BRNQK/qrkbn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 47,
+  "winning_line": "c2c3 b4c3 b2c3 d4c3 d2c3 e5d3 c1d3 e4d3 b1b5 a5b5 a2a3 d3d2 e1d2 b5b3 d1c1 d5e4 c1b2 e4c2 b2c2 b3a3 c2e4 c5b5 e4d5 a3c5 d5e4 a4a3 d2e1 a3a2 a1b2 b5a5 e2e3 c5b5 e4c2 b5e5 e3e4 e5c5 b2a1 c5e3 e1d1 e3c5 c2b2 c5d4 c3d4 c4c3 d4d5 a5a4 b2c3",
+  "level": 175
+ },
+ {
+  "code": "QKRBN/rkbqn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 49,
+  "winning_line": "a2a3 e4e3 d2e3 d4e3 a1a2 d5d2 a3b4 c5b4 c2c3 d2e1 c3b4 e1b4 c1c3 b4c5 b1c1 c5d4 c3c2 d4d5 a2a1 d5e4 c2c3 e4d4 d1c2 d4d2 c1b1 a4a3 b2a3 d2e1 b1a2 e1e2 a1b2 b5c5 b2b4 c5d4 b4a5 e2d2 a3a4 e5d3 c3d3 c4d3 a5d2 e3d2 c2d1 d4e5 a4a5 e5d4 a2b3 d4e3 a5b4",
+  "level": 176
+ },
+ {
+  "code": "NQRKB/rbnkq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 49,
+  "winning_line": "a2a3 b4a3 b2a3 e4e3 b1b4 e3d2 e1d2 c4c3 e2e3 d4e3 d2c3 e3e2 d1e1 e5e3 c3d2 e3e5 b4a5 e5b2 d2e3 d5e5 a5d2 c5e4 d2b4 b2c3 b4c3 e4c3 e3c5 e5e4 e1d2 e4d5 d2c3 d5c5 c1e1 b5c4 c3d2 c4b5 c2c3 b5c4 a1c2 c4b5 c2e3 b5c4 e3c4 c5c4 e1e2 c4d5 d2d3 d5c5 e2e5",
+  "level": 177
+ },
+ {
+  "code": "BQRNK/qrknb",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 49,
+  "winning_line": "b2b3 c4c3 d2c3 b4c3 e2e3 d4e3 e1e2 a4b3 a2b3 a5a3 d1e3 d5e3 e2e3 e5d4 e3e4 a3b4 c1d1 b5a5 b1c1 b4b5 d1d4 b5e2 c1e3 e2c2 e4e5 c2b3 d4d5 c5b4 e3d4 b3c4 a1c3 b4b3 d4d1 b3c3 d1d2 c3b3 d5a5 c4b4 d2a2 b3c3 a5a3 b4a3 a2a3 c3d2 a3b2 d2d3 b2c1 d3e2 e5d4",
+  "level": 178
+ },
+ {
+  "code": "NRKBQ/qbnrk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 51,
+  "winning_line": "a2a3 b4a3 b2a3 e4e3 b1b4 e3d2 c1d2 c5e4 d2c1 e4c3 c1b2 c3d1 e1d1 c4c3 b2c1 e5e4 d1e1 e4e3 c1d1 e3e4 e1c3 e4e5 c3d2 b5c4 b4c4 a5c3 d2c3 d4c3 d1c1 d5d2 e2e3 d2e2 c4c3 e2e1 c1b2 e1d1 a1b3 a4b3 a3a4 d1d5 c2b3 d5a5 b3b4 a5d5 b4b5 e5e4 b5d5 e4d5 a4a5 d5e4 b2c1",
+  "level": 179
+ },
+ {
+  "code": "KRNBQ/nkbqr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 51,
+  "winning_line": "a2a3 e4e3 d2e3 d4e3 c1a2 c4c3 a3b4 c5b4 b2c3 b5c4 b1b4 c4c5 b4a4 a5c4 a2c1 c4d2 c1d3 c5b5 c3c4 b5a4 c4d5 e5d5 c2c3 a4a3 c3c4 d5a5 c4c5 a5c5 d3c5 a3b4 c5d3 b4c3 d3b2 c3d4 d1c2 d4c3 e1c1 c3d4 a1a2 d4e5 c1d1 e5d4 a2a3 d4e5 a3b4 e5d5 b2c4 d5d4 d1a1 d4d5 c4e3",
+  "level": 180
+ },
+ {
+  "code": "RQBKN/brkqn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 55,
+  "winning_line": "a2a3 b4b3 c2b3 c4b3 e1c2 d5c4 c2e1 c5d5 d2d3 e4d3 e2d3 c4c5 d1e2 e5c4 d3c4 c5c4 b1d3 b5c5 a1b1 c4d3 e1d3 c5c2 e2d1 d5e4 d3b4 c2c5 c1d2 c5e5 b1c1 e5b5 c1c4 e4e5 b4d3 e5e4 c4a4 a5d2 d1d2 e4d5 a4b4 b5b4 d3b4 d5c4 b4d3 c4b5 d3c1 d4d3 c1b3 b5c4 a3a4 c4b3 a4a5 b3b2 a5a4 b2b1 a4a3",
+  "level": 181
+ },
+ {
+  "code": "NKQBR/bknqr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 55,
+  "winning_line": "a2a3 e4e3 d2e3 b4a3 e3d4 d5d4 c2c3 d4e4 d1c2 c5d3 e2d3 e4e1 d3c4 b5c5 c2a4 a3a2 b1a2 e1c1 a1b3 c5c4 b3c1 e5e4 a4c2 e4e3 a2a3 c4b5 c2a4 b5c4 a4c2 c4b5 c2a4 b5c4 a3a2 c4d5 a4c2 d5e5 c3c4 e5d4 b2b3 a5c3 c1d3 c3b4 d3b4 e3c3 a2b2 c3e3 b4d3 e3d3 c2d3 d4d3 c4c5 d3e2 b2c1 e2d3 c5e5",
+  "level": 182
+ },
+ {
+  "code": "KRBNQ/rnbkq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 57,
+  "winning_line": "c2c3 b4c3 d2c3 d4c3 b2c3 e4e3 b1b2 a4a3 b2c2 a5a4 d1e3 c5e3 c1e3 e5e3 e1d1 d5e5 d1e1 a4a5 e1d1 b5c3 d1e1 e5d4 c2d2 d4e4 d2c2 a5b5 c2c3 e3d4 e1c1 e4d5 e2e3 d4e5 c1a3 e5e4 a3c1 d5e5 a2a3 e5d5 a3a4 b5a5 c1a3 e4e5 a1b2 d5e4 a3b4 a5c5 a4a5 e5d5 b4c5 d5d2 c3c2 c4c3 a5c3 d2d5 c5d5 e4d5 c3d4",
+  "level": 183
+ },
+ {
+  "code": "KBQRN/kqnrb",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 57,
+  "winning_line": "d2d3 e4e3 b2b3 a4b3 c2b3 c4b3 c1b2 b5a4 d1c1 a5b5 c1c4 b3a2 b1c2 a4a5 c2b3 c5b3 b2b3 a5a3 c4b4 a3b4 b3d5 b5a4 d5a2 a4b5 e1c2 b4c3 a2b2 c3b2 a1b2 b5a4 c2a3 a4b4 a3c4 b4c5 c4e5 c5b4 b2c1 b4c5 c1b2 c5b4 b2c1 b4c5 c1d1 c5b4 d1c2 b4c5 c2d1 c5b4 d1c2 b4c5 c2b3 c5b5 e5c4 b5c5 b3a4 c5d5 a4b5",
+  "level": 184
+ },
+ {
+  "code": "KRQNB/bkrnq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 57,
+  "winning_line": "c2c3 e4e3 d2e3 d4e3 d1e3 e5e3 c3b4 a5b4 c1c2 e3e5 e1b4 d5b4 c2d2 c5d5 d2c3 a4a3 b1c1 b4c2 c3c2 d5c5 c1b1 e5d4 e2e3 d4e5 c2c3 e5c3 b2c3 b5a5 b1e1 c5d5 e3e4 d5e5 e1e2 a5b5 a1b1 b5a4 b1c2 a4b5 c2d1 b5a4 d1c2 a4b5 c2d1 b5a4 d1e1 a4b5 e1d2 b5a4 d2e3 a4b5 e3d4 e5e4 e2e4 b5a5 d4c4 a5a4 e4e5",
+  "level": 185
+ },
+ {
+  "code": "NKQRB/qnbrk",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 59,
+  "winning_line": "a2a3 b4a3 d2d3 a3b2 c1b2 c4c3 d3e4 b5a3 b1a2 c3b2 e4d5 e5d5 e1a5 a3c4 a5c3 a4a3 a1b3 c4e3 d1d3 e3c2 a2b1 a3a2 b1b2 a2a1 b3a1 c5b4 c3b4 c2b4 d3b3 d5c4 b2a3 b4d5 a1c2 c4c5 b3d3 d5c3 c2d4 c5c4 d4b3 c3e2 d3e3 e2c3 b3a5 c4d4 e3e1 c3b5 a3b3 d4d5 b3b4 b5d4 e1d1 d5e5 d1d2 e5e4 b4c5 d4b5 a5c4 b5c3 d2d4",
+  "level": 186
+ },
+ {
+  "code": "QRNBK/kbqrn",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 61,
+  "winning_line": "a2a3 b4b3 c2c3 e4e3 d2d3 c4d3 e2d3 e5d3 c1d3 b5d3 b1c1 c5c4 c3d4 c4d4 d1b3 a4b3 c1d1 e3e2 d1d2 d4e3 a1c1 d3b5 a3a4 d5d2 a4b5 a5b5 c1d2 e3c5 d2e2 b5a4 e2d2 c5c2 d2d4 a4b5 d4e5 b5c4 e5e2 c4c5 e2c2 b3c2 e1d2 c2c1 d2c1 c5d4 c1d2 d4c5 b2b3 c5d4 d2c2 d4c5 c2c3 c5b5 b3b4 b5a4 c3c4 a4a3 b4b5 a3a2 c4c3 a2a3 b5c4",
+  "level": 187
+ },
+ {
+  "code": "KBNQR/nkbqr",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 63,
+  "winning_line": "c2c3 d4c3 d2c3 c5e3 c3b4 b5b4 d1c2 b4b5 e1d1 d5c5 c2c3 a5b3 a2b3 c4b3 c1a2 b3a2 a1a2 c5c3 b2c3 b5a5 c3c4 e5c5 a2a3 c5c4 d1d5 e3c5 a3a2 e4e3 a2b2 a4a3 b2a2 c4c3 b1d3 a5b4 d5e5 b4a4 e5e4 a4a5 a2b1 c3b3 b1a1 a3a2 e4c4 c5b4 a1a2 b3d3 e2d3 e3e2 d3d4 e2e1 d4d5 a5a4 d5d3 a4a5 a2b3 e1e5 c4b4 e5b2 b3b2 a5b4 d3c3 b4a4 c3c5",
+  "level": 188
+ },
+ {
+  "code": "KQBRN/brknq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 65,
+  "winning_line": "c2c3 b4c3 a2a3 b5b3 b1c2 d4d3 e2d3 c3b2 c1b2 c4c3 d2c3 a5c3 d3d4 e5d4 d1d4 c5d4 b2c3 d5c3 c2d2 d4c4 d2c1 e4e3 e1c2 e3e2 c2e3 c4b5 e3c2 b3b1 c1b1 c3b1 a1b1 b5c4 b1a2 c4d3 a2b1 d3d2 c2e1 d2d1 b1b2 d1d2 b2b1 d2d1 b1b2 d1d2 e1c2 e2e1 c2e1 d2e1 b2c3 e1d1 c3b4 d1e2 b4a4 e2d3 a4b5 d3e4 a3a4 e4d5 a4a5 d5d4 a5d2 d4e4 d2c3 e4d5 c3e3",
+  "level": 189
+ },
+ {
+  "code": "QBKRN/rnkbq",
+  "beatable_vs_hard": true,
+  "try_index": 0,
+  "white_depth": 5,
+  "white_noise": 0,
+  "plies": 95,
+  "winning_line": "e2e3 d4e3 d2e3 c4c3 b2c3 b5c3 c1d2 a4a3 d1c1 d5c4 c1d1 e5d5 e1d3 e4d3 c2d3 c3d1 d3d4 c5b5 e3e4 d5e4 b1e4 d1c3 e4c2 c3a2 c2d3 a2c3 d3c2 a3a2 d2e1 b4b3 e1d2 b3c2 a1b2 b5a4 b2c3 c4b3 d2c1 a5b5 c1b2 a2a1 b2a1 a4a3 c3c5 a3a4 c5c3 a4a3 c3c5 a3a4 a1b2 b3c4 b2c2 c4b3 c2c1 b3d5 c5c2 d5b3 c2c5 b3d5 c5c2 d5b3 d4d5 b5d5 c2c3 a4a3 c3b2 a3b4 b2e2 d5c5 c1b1 b3c2 b1a1 b4a5 e2d2 a5b5 d2e3 b5c4 a1b2 c4b4 e3d2 b4a4 d2d4 a4b5 b2a3 c5c4 d4b2 c2b3 b2e5 c4c5 e5e2 b5a5 e2d2 c5c3 d2c3 a5b5 a3b3",
+  "level": 190
+ },
+ {
+  "code": "BQKNR/qkrbn",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 7,
+  "winning_line": "c2c3 d4c3 d1c3 b4c3 b2c3 a5b4 b1b4",
+  "level": 191
+ },
+ {
+  "code": "RQNKB/bnkqr",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 9,
+  "winning_line": "d2d3 c4c3 d3e4 e5e4 c1d3 c5c4 b2b3 a4b3 a2b3",
+  "level": 192
+ },
+ {
+  "code": "QBRKN/rnbkq",
+  "beatable_vs_hard": true,
+  "try_index": 5,
+  "white_depth": 5,
+  "white_noise": 40,
+  "plies": 13,
+  "winning_line": "a2a3 b4a3 a1a2 a3b2 a2b2 c5a3 b2a2 e4e3 a2c4 d5c4 b1a2 c4b4 e1d3",
+  "level": 193
+ },
+ {
+  "code": "RNQKB/rqnkb",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 13,
+  "winning_line": "a2a3 b4b3 c2c3 e4e3 c3d4 e5d4 d2e3 d4e5 b1c3 e5c3 c1c3 b5b4 c3d4",
+  "level": 194
+ },
+ {
+  "code": "NBQRK/nkrbq",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 13,
+  "winning_line": "e2e3 d4d3 c2c3 b4c3 b2c3 a5b3 c1a3 e5c3 d2c3 d3d2 d1d2 b3d2 a3b4",
+  "level": 195
+ },
+ {
+  "code": "RNQBK/nbkrq",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 13,
+  "winning_line": "a2a3 b4b3 c2b3 a5b3 d1b3 a4b3 a3a4 b5a4 a1a4 c4c3 b1a3 c3c2 a4c4",
+  "level": 196
+ },
+ {
+  "code": "NBRKQ/qrnkb",
+  "beatable_vs_hard": true,
+  "try_index": 3,
+  "white_depth": 5,
+  "white_noise": 40,
+  "plies": 13,
+  "winning_line": "d2d3 c4d3 c2d3 a4a3 c1c5 d5c5 a1b3 c5d5 d3e4 d5c4 d1d2 a3b2 b1d3",
+  "level": 197
+ },
+ {
+  "code": "BRKQN/brknq",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 13,
+  "winning_line": "b2b3 a4a3 b3c4 c5c4 e2e3 b4b3 c2b3 c4b4 e1c2 b4c5 e3d4 e5d4 a1d4",
+  "level": 198
+ },
+ {
+  "code": "KBQRN/krnbq",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 15,
+  "winning_line": "e2e3 a4a3 c2c3 b4c3 b2c3 d4e3 c1a3 c5a4 b1c2 e5c3 d2c3 b5b3 a2b3 c4b3 d1d5",
+  "level": 199
+ },
+ {
+  "code": "NKBRQ/bqrkn",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 15,
+  "winning_line": "c2c3 d4d3 c3b4 a5b4 a2a3 b4a3 b1a2 d3e2 e1e2 a3b4 d1e1 e4e3 e2e3 b4d2 e3e5",
+  "level": 200
+ },
+ {
+  "code": "KRQNB/rbkqn",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 15,
+  "winning_line": "a2a3 b4a3 b2a3 d4d3 d1e3 d3c2 e3d5 c2b1 a1b1 c5d5 c1c3 e4e3 d2e3 d5e4 c3d4",
+  "level": 201
+ },
+ {
+  "code": "KQBNR/qbknr",
+  "beatable_vs_hard": true,
+  "try_index": 5,
+  "white_depth": 5,
+  "white_noise": 40,
+  "plies": 15,
+  "winning_line": "c2c3 b4c3 b2c3 d4c3 c1a3 c5d4 e2e3 d5e3 d2e3 d4d5 a3b4 a5b4 b1b4 c3c2 d1c3",
+  "level": 202
+ },
+ {
+  "code": "QNRBK/rnqbk",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 15,
+  "winning_line": "a2a3 b4b3 c2b3 c4c3 b3b4 c3b2 a1b2 b5a3 c1c5 a5b5 b1a3 b5c5 b4c5 e4e3 b2d4",
+  "level": 203
+ },
+ {
+  "code": "BKNRQ/bnrqk",
+  "beatable_vs_hard": true,
+  "try_index": 3,
+  "white_depth": 5,
+  "white_noise": 40,
+  "plies": 15,
+  "winning_line": "d2d3 b4b3 c2c3 d4c3 b2c3 c4d3 c3c4 b3b2 a1b2 d5d4 c1d3 e4d3 e2d3 a5e1 d1e1",
+  "level": 204
+ },
+ {
+  "code": "BKQRN/nqrkb",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 17,
+  "winning_line": "c2c3 a4a3 c3b4 b5b4 e1c2 b4a4 c2e3 d4e3 d2e3 e5d4 d1d4 d5e5 c1c3 a4b3 d4e4 e5e4 c3d4",
+  "level": 205
+ },
+ {
+  "code": "KQNBR/qbkrn",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 17,
+  "winning_line": "d2d3 e4d3 e2d3 b4b3 e1e2 c4d3 c1d3 e5d3 c2d3 b3a2 b1c2 c5b4 c2d2 b4c5 d2a5 a4a3 a5a3",
+  "level": 206
+ },
+ {
+  "code": "QKRBN/rnbkq",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 17,
+  "winning_line": "d2d3 e4d3 c2d3 c4c3 e1c2 c3b2 a1b2 b5c3 b1a1 b4b3 c2a3 c5a3 d1b3 a4b3 b2b3 d5c5 b3c4",
+  "level": 207
+ },
+ {
+  "code": "RKQNB/brkqn",
+  "beatable_vs_hard": true,
+  "try_index": 1,
+  "white_depth": 4,
+  "white_noise": 0,
+  "plies": 17,
+  "winning_line": "b2b3 a4a3 d2d3 e4d3 c2d3 c4c3 c1c2 e5d3 c2d3 d5b3 a2b3 a3a2 b1a2 c5d5 e2e3 c3c2 d3d4",
+  "level": 208
+ },
+ {
+  "code": "BQRKN/nqbkr",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 17,
+  "winning_line": "a2a3 b4a3 b2a3 b5b1 c1b1 e4e3 d2d3 c4d3 e1d3 e5e4 b1b5 a5b3 c2b3 e4e5 b5c5 d5e4 c5e5",
+  "level": 209
+ },
+ {
+  "code": "KBQRN/bqnrk",
+  "beatable_vs_hard": true,
+  "try_index": 3,
+  "white_depth": 5,
+  "white_noise": 40,
+  "plies": 17,
+  "winning_line": "d2d3 e4d3 c2d3 c4d3 e1d3 c5d3 e2d3 d5c5 c1d2 e5d5 d2e2 b5d3 b1d3 c5b5 e2e4 d5c5 d1c1",
+  "level": 210
+ },
+ {
+  "code": "BRQNK/kbrnq",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 17,
+  "winning_line": "b2b3 c4b3 a2b3 a4b3 b1b3 b5a4 c1b2 a4b3 c2b3 a5b5 b2a2 d5c3 d2c3 c5c3 a2a4 b5c5 a4a5",
+  "level": 211
+ },
+ {
+  "code": "BNRQK/nbkrq",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 17,
+  "winning_line": "b2b3 c4c3 a2a3 a4b3 c2b3 e4e3 d2d3 b4a3 b1a3 c5b4 a3c2 b4b3 c1b1 b3a2 d1c1 b5d3 c2b4",
+  "level": 212
+ },
+ {
+  "code": "QRKBN/rknbq",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 19,
+  "winning_line": "c2c3 c5b3 d1b3 a4b3 a2a3 b4a3 b2a3 d4d3 b1b3 b5c5 a3a4 e5c3 a1c3 a5a4 e2e3 a4a1 c1b2 a1e1 c3d4",
+  "level": 213
+ },
+ {
+  "code": "NBRKQ/nqrbk",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 19,
+  "winning_line": "e2e3 d4d3 c2d3 e4d3 e3e4 d5e4 e1e3 a4a3 b1d3 c4d3 c1c5 b5c5 e3c5 e4d5 b2b3 a5b3 a1b3 e5e4 c5d4",
+  "level": 214
+ },
+ {
+  "code": "NBQRK/qrbkn",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 19,
+  "winning_line": "b2b3 a4a3 b3c4 e5c4 a1b3 a5a4 b3c5 d5c5 d2d3 c4e3 d3e4 c5c4 c1d2 b5d5 e4d5 e3d5 d2d4 c4b5 d4d5",
+  "level": 215
+ },
+ {
+  "code": "QKRBN/nqbrk",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 19,
+  "winning_line": "b2b3 a4b3 c2b3 c4c3 d2d3 e4d3 e2d3 a5b3 d1b3 c3c2 c1c2 b5d3 e1d3 e5e4 a1b2 e4d3 c2e2 d5e5 e2e5",
+  "level": 216
+ },
+ {
+  "code": "KNQBR/rqkbn",
+  "beatable_vs_hard": true,
+  "try_index": 1,
+  "white_depth": 4,
+  "white_noise": 0,
+  "plies": 19,
+  "winning_line": "e2e3 d4d3 c2c3 a4a3 b2b3 c4b3 a2b3 b4c3 b1c3 a3a2 c3b5 c5b5 c1b2 e5c4 b3c4 b5c4 d1a4 a5a4 e1c1",
+  "level": 217
+ },
+ {
+  "code": "KNQRB/bnkrq",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 19,
+  "winning_line": "d2d3 c4c3 b2c3 b4c3 e2e3 e4d3 d1d3 c5c4 b1a3 b5a3 c1a3 c4b5 d3d1 d4e3 d1b1 b5c4 a3a4 c4c5 b1b5",
+  "level": 218
+ },
+ {
+  "code": "BKNQR/brkqn",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 19,
+  "winning_line": "e2e3 a4a3 b2b3 d4e3 d2e3 d5d1 e1d1 c4c3 d1d4 e5c4 b3c4 b4b3 a2b3 a3a2 b1a2 b5b3 a2b3 a5b4 d4d5",
+  "level": 219
+ },
+ {
+  "code": "BQRNK/rbqkn",
+  "beatable_vs_hard": true,
+  "try_index": 4,
+  "white_depth": 4,
+  "white_noise": 40,
+  "plies": 21,
+  "winning_line": "e2e3 d4d3 c2c3 a4a3 b2b3 c4b3 a2b3 a3a2 c3c4 e5c4 b3c4 c5c4 b1b2 c4c3 d2c3 b4b3 c3c4 d5c5 c4b5 c5b5 b2b3",
+  "level": 220
+ },
+ {
+  "code": "RQKBN/nqkbr",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 21,
+  "winning_line": "a2a3 b4b3 e2e3 d4e3 d2e3 b3c2 d1c2 a5b3 c2b3 a4b3 a3a4 b5a5 c1d1 c5b4 b1c1 b4c5 c1c3 a5c3 b2c3 b3b2 a4a5",
+  "level": 221
+ },
+ {
+  "code": "KQBNR/brqnk",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 21,
+  "winning_line": "b2b3 a4a3 b3c4 c5c4 d2d3 c4c5 d3e4 d5c3 b1b3 e5e4 e2e3 e4e5 e3d4 e5d4 c1e3 d4e5 e3c5 c3e4 b3c4 b5c5 c4c5",
+  "level": 222
+ },
+ {
+  "code": "NRQKB/bnkqr",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 21,
+  "winning_line": "d2d3 c4c3 b2c3 b4c3 a2a3 e4e3 b1b3 a4b3 a1b3 d5b3 c2b3 c5d5 b3b4 c3c2 c1c2 b5c3 e1c3 d4c3 b4a5 d5d4 c2c3",
+  "level": 223
+ },
+ {
+  "code": "KBQRN/rqbkn",
+  "beatable_vs_hard": true,
+  "try_index": 6,
+  "white_depth": 6,
+  "white_noise": 40,
+  "plies": 21,
+  "winning_line": "c2c3 a4a3 b2a3 b4c3 d2c3 a5a3 d1d4 c5d4 c1a3 d4e3 e1c2 e3c5 c2b4 c5b4 a3b4 b5c5 b1e4 d5e4 b4c5 e5d3 c5d4",
+  "level": 224
+ },
+ {
+  "code": "NQBRK/kqnrb",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 21,
+  "winning_line": "d2d3 e4e3 b2b3 c4c3 b3a4 b5a4 a2a3 b4a3 b1a2 a4b5 c1a3 b5a4 a2d5 a4a3 a1b3 a3b3 d5c5 a5a4 d1a1 b3a2 a1a2",
+  "level": 225
+ },
+ {
+  "code": "QBRKN/nrkqb",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 21,
+  "winning_line": "d2d3 c4c3 d3e4 d5e4 a2a3 b4a3 a1a3 c5d5 a3a4 b5c5 e1d3 e4e3 b1a2 a5c4 a2c4 c5c4 a4b5 c4c5 b5c5 d5e4 c5e5",
+  "level": 226
+ },
+ {
+  "code": "RKQBN/brnqk",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 21,
+  "winning_line": "b2b3 a4a3 d2d3 e4d3 e2d3 c5e4 d3e4 d5e4 b3c4 b5c5 e1d3 e4d3 c2d3 b4b3 c1a3 a5b4 a3b4 b3a2 b1a2 c5c4 b4c4",
+  "level": 227
+ },
+ {
+  "code": "NBQKR/krqnb",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 21,
+  "winning_line": "b2b3 a4b3 a2b3 d4d3 e2d3 c4d3 e1e4 d3c2 d1e2 d5c3 d2c3 e5d4 c1c2 c5c4 b3c4 b4b3 c4b5 a5b5 c2b3 b5c5 c3d4",
+  "level": 228
+ },
+ {
+  "code": "KQNBR/brnqk",
+  "beatable_vs_hard": true,
+  "try_index": 6,
+  "white_depth": 6,
+  "white_noise": 40,
+  "plies": 21,
+  "winning_line": "d2d3 b4b3 c2c3 d4c3 d3c4 d5c4 a2b3 c3c2 b3c4 c5b3 c1b3 c2b1 a1b1 b5c5 b3c5 a5e1 c5a4 e1b4 e2e3 b4c5 a4c5",
+  "level": 229
+ },
+ {
+  "code": "KRBQN/bqnkr",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 21,
+  "winning_line": "b2b3 a4b3 a2b3 c4c3 d2c3 b4c3 e2e3 d4d3 c1a3 d3d2 b3b4 a5b4 b1b4 c5b3 c2b3 b5c5 e1c2 c5e3 b4c4 e3d4 c4d4",
+  "level": 230
+ },
+ {
+  "code": "NKQBR/nrqkb",
+  "beatable_vs_hard": true,
+  "try_index": 5,
+  "white_depth": 5,
+  "white_noise": 40,
+  "plies": 21,
+  "winning_line": "d2d3 c4d3 e2d3 e4d3 c1d2 d3c2 d1c2 c5c4 c2d3 a4a3 d2e2 d5c5 e2e5 c4d5 b2b3 a5c4 b3c4 d5e5 e1e3 d4e3 a1b3",
+  "level": 231
+ },
+ {
+  "code": "NQBKR/kbrqn",
+  "beatable_vs_hard": true,
+  "try_index": 6,
+  "white_depth": 6,
+  "white_noise": 40,
+  "plies": 21,
+  "winning_line": "e2e3 d4e3 a2a3 b4b3 e1e3 b3c2 b1c2 c4c3 b2b3 b5e2 e3e2 a5b5 b3a4 b5a5 a1b3 a5a4 b3c5 a4b5 c2a4 b5c5 a4b4",
+  "level": 232
+ },
+ {
+  "code": "KBNQR/qbnkr",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 21,
+  "winning_line": "c2c3 c5b3 c1b3 a4b3 c3d4 d5d4 d1c1 b3a2 b1a2 d4d5 d2d3 e4d3 e2d3 b4b3 d3c4 d5d4 c4c5 e5c5 c1e3 d4c4 e3e4",
+  "level": 233
+ },
+ {
+  "code": "BRKQN/brqnk",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 21,
+  "winning_line": "b2b3 a4b3 a2b3 c4b3 b1b3 c5c4 e2e3 d5e3 d2e3 b5d5 e3d4 d5d4 a1b2 c4d5 b3d3 b4b3 d3d4 a5d2 d1d2 d5d4 d2d4",
+  "level": 234
+ },
+ {
+  "code": "KQNBR/nkrqb",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 23,
+  "winning_line": "c2c3 d4c3 b2c3 b4b3 b1b2 e4e3 b2a3 b3b2 a3b2 a5b3 a2b3 c4b3 c1b3 a4b3 d1b3 e5c3 d2c3 d5c4 b3c4 b5c4 b2b4 c4d5 b4d4",
+  "level": 235
+ },
+ {
+  "code": "KBQRN/bnqkr",
+  "beatable_vs_hard": true,
+  "try_index": 6,
+  "white_depth": 6,
+  "white_noise": 40,
+  "plies": 23,
+  "winning_line": "e2e3 d4d3 a2a3 b4a3 b1a2 a3b2 c1b2 d3c2 e1c2 a4a3 b2b1 a5d2 d1d2 b5d4 e3d4 c5d4 d2d4 d5c5 a2b3 c4b3 b1b3 a3a2 b3b4",
+  "level": 236
+ },
+ {
+  "code": "QBRKN/rqnkb",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 23,
+  "winning_line": "a2a3 b4b3 e2e3 b3c2 e1c2 c5b3 a1a2 b3c1 d1c1 d4d3 c2b4 d5c5 c1d1 e5d4 e3d4 c5d4 b2b3 c4b3 a2b2 d4c5 b2e5 c5c4 e5c3",
+  "level": 237
+ },
+ {
+  "code": "KQNRB/nrqbk",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 23,
+  "winning_line": "d2d3 e4e3 d3c4 c5c4 c1d3 e5e4 e1b4 b5b4 d3b4 c4e2 c2c3 d4d3 d1d3 a5b3 a2b3 e2b2 b1b2 d5c4 b3c4 a4a3 b2c1 a3a2 d3e3",
+  "level": 238
+ },
+ {
+  "code": "QBNRK/nbkrq",
+  "beatable_vs_hard": true,
+  "try_index": 1,
+  "white_depth": 4,
+  "white_noise": 0,
+  "plies": 23,
+  "winning_line": "a2a3 b4b3 c2b3 c4b3 d2d3 e4e3 c1a2 b3a2 d1c1 b5c4 a1a2 a5b3 c1c4 c5b5 b1c2 b3c5 c4b4 b5a5 a2c4 c5d3 e2d3 e3e2 b4a4",
+  "level": 239
+ },
+ {
+  "code": "RNKQB/rbknq",
+  "beatable_vs_hard": true,
+  "try_index": 5,
+  "white_depth": 5,
+  "white_noise": 40,
+  "plies": 23,
+  "winning_line": "c2c3 b4c3 d2c3 d4c3 b1c3 d5e3 d1d2 e5d4 a2a3 d4d2 e1d2 c5d4 c3a2 e3c2 c1c2 d4e5 d2c3 e5d5 a1e1 e4e3 e1b1 d5e4 a2b4",
+  "level": 240
+ },
+ {
+  "code": "NQRKB/knrqb",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 23,
+  "winning_line": "a2a3 b4a3 d2d3 c4c3 b2a3 b5a3 b1b2 e4d3 e2d3 a3b1 c1b1 c5b5 a1b3 b5b3 c2b3 a4b3 b2a3 a5b5 b1b3 d5b3 a3b3 b5c5 d1c2",
+  "level": 241
+ },
+ {
+  "code": "QBNKR/bkqnr",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 23,
+  "winning_line": "b2b3 c4b3 a2b3 a4a3 c1a2 e4e3 c2c3 d5c3 d2c3 c5c3 a2c3 b4c3 a1a3 a5b4 b1d3 b5c5 a3a4 c3c2 d1c2 c5d5 a4b4 e5e4 b4a5",
+  "level": 242
+ },
+ {
+  "code": "KRNBQ/knqrb",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 25,
+  "winning_line": "d2d3 c4d3 e2d3 e4d3 c1d3 c5c4 d3e5 c4c5 e5d3 c5c4 a2a3 b5a3 b2a3 c4c3 e1c3 b4c3 b1b4 d5b5 b4d4 b5b2 d3e5 b2a2 a1a2 a5b5 d4d5",
+  "level": 243
+ },
+ {
+  "code": "NQKBR/knqbr",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 25,
+  "winning_line": "e2e3 a4a3 b2a3 b4a3 e3d4 b5d4 c2c3 e4e3 d2e3 d4e2 e1e2 d5e4 a1b3 c4b3 b1b3 e4c2 d1c2 e5e4 c2e4 c5b5 e2d2 b5b3 a2b3 a3a2 d2d5",
+  "level": 244
+ },
+ {
+  "code": "QNKRB/nqrkb",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 25,
+  "winning_line": "e2e3 d4d3 a2a3 b4a3 b1c3 e5c3 d2c3 a3b2 a1b2 b5b2 c1b2 d5e5 b2a3 c5d5 c2d3 c4d3 a3b4 a5b3 c3c4 d5d4 e3d4 e5d4 e1c3 d4e3 d1e1",
+  "level": 245
+ },
+ {
+  "code": "BKNRQ/qrbkn",
+  "beatable_vs_hard": true,
+  "try_index": 1,
+  "white_depth": 4,
+  "white_noise": 0,
+  "plies": 25,
+  "winning_line": "e2e3 d4d3 c2d3 c4d3 b2b3 a4a3 a1d4 c5d4 e3d4 d5d4 b1a1 d4d5 e1e3 b5c5 d1e1 c5c1 e1c1 a5b5 c1e1 e5c4 e3e4 d5c5 e1c1 b5a4 e4c4",
+  "level": 246
+ },
+ {
+  "code": "RBKNQ/brnqk",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 25,
+  "winning_line": "e2e3 d4d3 a2a3 b4a3 a1a3 d3c2 b1c2 a5d2 e1d2 d5d2 c1d2 b5b4 d2c3 b4b5 c3c4 b5a5 c4b4 c5b3 c2b3 a5d5 b3d5 e5d5 a3a4 d5e5 d1c3",
+  "level": 247
+ },
+ {
+  "code": "RNKBQ/nbqrk",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 25,
+  "winning_line": "c2c3 e4e3 c3d4 c5d4 a2a3 e3d2 e1d2 d4c5 a3b4 a5b3 d1b3 c5d4 d2d4 d5d4 b3a4 b5a4 a1a4 d4d5 b1c3 d5b5 e2e3 b5d5 a4a5 d5a5 b4a5",
+  "level": 248
+ },
+ {
+  "code": "KQRNB/nqkbr",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 25,
+  "winning_line": "e2e3 c4c3 e3d4 c5d4 d2c3 d4c4 c3b4 b5b4 d1e3 c4b5 e1b4 b5b4 e3d5 e5d5 c2c3 b4c5 b1e4 a5c4 b2b3 a4b3 a2b3 d5d4 e4d4 c5b5 d4d5",
+  "level": 249
+ },
+ {
+  "code": "KBNRQ/rnqkb",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 25,
+  "winning_line": "d2d3 c4d3 e2d3 e4e3 a2a3 b5a3 b2a3 b4b3 e1b4 a5b5 b4c5 b5c5 a1b2 e3e2 d1e1 c5b5 c2b3 a4b3 c1b3 b5b3 b2b3 d5c5 e1e2 c5d5 e2c2",
+  "level": 250
+ },
+ {
+  "code": "QRKNB/rkqbn",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 25,
+  "winning_line": "a2a3 b4b3 c2c3 e4e3 c3d4 c5d4 d2e3 e5d3 c1d2 d4e5 e2d3 c4d3 d2c1 d5e4 d1c3 e5c3 b2c3 d3d2 e1d2 e4b1 c3c4 b5c4 a1c3 c4d5 c3d4",
+  "level": 251
+ },
+ {
+  "code": "QBRKN/bkqrn",
+  "beatable_vs_hard": true,
+  "try_index": 3,
+  "white_depth": 5,
+  "white_noise": 40,
+  "plies": 25,
+  "winning_line": "b2b3 a4a3 d2d3 e4d3 c2d3 c4c3 b1c2 c5c4 b3c4 e5c4 d3c4 b5c4 c2b3 c4b5 b3d5 b5c5 d5b3 d4d3 e2e3 c3c2 e1c2 d3c2 d1e1 c5b5 a1e5",
+  "level": 252
+ },
+ {
+  "code": "KNBQR/bkrqn",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 25,
+  "winning_line": "e2e3 d4d3 c2c3 a4a3 b1a3 b4a3 b2a3 a5c3 d2c3 d3d2 c1d2 b5a5 d1c2 e5d3 e1b1 d5e5 b1b4 d3b4 a3b4 a5b5 a2a3 e5c3 d2c3 c5d5 a3a4",
+  "level": 253
+ },
+ {
+  "code": "QNRKB/qknbr",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 25,
+  "winning_line": "d2d3 c5d3 c2d3 e4d3 b1a3 b5c5 e2d3 e5e1 d1e1 b4a3 e1d1 c4c3 b2c3 d4c3 c1c3 c5b5 c3c1 d5b3 d1e2 b3a2 a1e5 a2d5 e5d5 b5b4 d5c4",
+  "level": 254
+ },
+ {
+  "code": "QKNBR/bknqr",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 25,
+  "winning_line": "b2b3 a4a3 b3c4 d5c4 c1b3 e5d5 b1c1 c5b3 a2b3 c4c5 c1b1 e4e3 b1c1 d4d3 e2d3 e3e2 e1e2 d5d4 e2e4 d4e4 d3e4 c5c2 c1c2 a3a2 e4e5",
+  "level": 255
+ },
+ {
+  "code": "RNQBK/rnkbq",
+  "beatable_vs_hard": true,
+  "try_index": 4,
+  "white_depth": 4,
+  "white_noise": 40,
+  "plies": 27,
+  "winning_line": "a2a3 b4a3 b1a3 c4c3 d2c3 d4c3 c1e3 c5b4 b2c3 b5c3 a1b1 c3b1 a3b1 a4a3 e3d2 b4b5 b1c3 b5c4 c3a2 a5b5 e2e3 b5b2 d1e2 c4c5 d2a5 b2b5 a5b5",
+  "level": 256
+ },
+ {
+  "code": "KRNBQ/rbnkq",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 27,
+  "winning_line": "a2a3 b4a3 b2a3 e4e3 d2d3 c4c3 c1a2 c5d3 c2d3 d5c5 a2b4 b5c4 d3c4 c5c4 d1c2 d4d3 b4d3 e5d4 b1b4 c4d5 e1d1 d4b4 a3b4 a4a3 b4a5 d5e4 d3e5",
+  "level": 257
+ },
+ {
+  "code": "NQBRK/qbrkn",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 27,
+  "winning_line": "c2c3 d4d3 c3b4 a5b4 a2a3 b4a5 e2e3 c4c3 d2c3 e5c4 d1d3 d5e5 d3d4 c4d2 c1d2 b5d3 d4d3 e4d3 c3c4 a5d2 e1d2 c5c4 b1d3 c4b4 a3b4 a4a3 b2a3",
+  "level": 258
+ },
+ {
+  "code": "NQKRB/rqbnk",
+  "beatable_vs_hard": true,
+  "try_index": 3,
+  "white_depth": 5,
+  "white_noise": 40,
+  "plies": 27,
+  "winning_line": "c2c3 b4c3 d2c3 d4c3 e1c3 d5c3 b2c3 c5a3 c1d2 a3b2 d2e3 b5c5 d1d4 b2c1 b1c1 a4a3 c1b1 c5d4 c3d4 e5d5 b1b4 c4c3 a1b3 c3c2 b4c5 a5c5 d4c5",
+  "level": 259
+ },
+ {
+  "code": "KNQBR/qrkbn",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 27,
+  "winning_line": "e2e3 d4d3 a2a3 d3c2 c1c2 b4a3 b1c3 a3b2 a1b1 b5b3 c3e4 c5b4 e4c3 a4a3 c3a2 b4c5 e3e4 e5d3 e1e3 b3b5 d1e2 d3e5 e4d5 c5d5 c2e4 d5c5 e4e5",
+  "level": 260
+ },
+ {
+  "code": "QBRNK/qnrbk",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 27,
+  "winning_line": "e2e3 a4a3 b2a3 b4a3 e3d4 b5d4 c2c3 d4b5 b1c2 e4e3 d2e3 d5e4 c2e4 e5e4 a1b1 e4e5 e3e4 b5c3 d1c3 e5d4 b1c2 a5b4 c1d1 d4e5 d1d5 c5d5 e4d5",
+  "level": 261
+ },
+ {
+  "code": "KBQRN/nkbqr",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 27,
+  "winning_line": "a2a3 b4b3 c2c3 e4e3 d2e3 d4d3 e3e4 e5e4 e2d3 e4e5 d3c4 a5c4 d1d5 e5d5 b1d3 d5e5 a1b1 c5e3 c1d1 e5c5 d1e2 e3c1 d3c4 c5c4 b1c1 b5c5 e2e5",
+  "level": 262
+ },
+ {
+  "code": "KRBQN/kqbnr",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 27,
+  "winning_line": "c2c3 d4c3 d2c3 b4b3 c1d2 b3a2 a1a2 e4e3 d2c1 a4a3 b1a1 b5b3 d1b3 c4b3 a2b3 a5b5 c3c4 b5a5 e1d3 d5c3 b2c3 e5e4 d3c5 e4c4 b3c4 a3a2 c1e3",
+  "level": 263
+ },
+ {
+  "code": "RBKNQ/brnkq",
+  "beatable_vs_hard": true,
+  "try_index": 1,
+  "white_depth": 4,
+  "white_noise": 0,
+  "plies": 27,
+  "winning_line": "e2e3 d4d3 a2a3 b4a3 a1a3 d3c2 b1c2 c5b3 c2b3 a4b3 d1c3 a5c3 d2c3 d5c5 e1d2 e5d5 d2d4 d5d4 e3d4 c5d5 c1d2 e4e3 d2e3 b5c5 d4c5 d5c5 a3a5",
+  "level": 264
+ },
+ {
+  "code": "BNRQK/nqbrk",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 27,
+  "winning_line": "a2a3 b4a3 b2a3 c5a3 b1a3 b5b4 a1d4 d5d4 c2c3 b4a3 c3d4 e5d4 c1a1 a3b3 a1a4 b3d1 e1d1 a5b3 d1c2 b3c5 e2e3 d4e5 a4a5 e5d5 c2c3 d5e5 a5c5",
+  "level": 265
+ },
+ {
+  "code": "QBRKN/rkbqn",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 27,
+  "winning_line": "a2a3 e4e3 d2d3 b4a3 b2a3 c5a3 a1a3 c4c3 b1a2 d5a2 a3a2 b5c5 a2a3 c5d5 a3b4 a5c5 b4a4 e5c4 d3c4 c5c4 a4a2 d4d3 c2d3 c3c2 e1c2 d5e5 a2c4",
+  "level": 266
+ },
+ {
+  "code": "KRBQN/bkrqn",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 27,
+  "winning_line": "c2c3 e4e3 d2e3 d4e3 c1e3 a4a3 b2a3 b4b3 d1c1 d5e4 a2b3 c4b3 b1b3 b5c4 b3b4 c4d5 b4e4 a5c3 a1a2 c5c4 e4c4 e5c4 c1c3 c4e3 c3e3 d5c4 e3e5",
+  "level": 267
+ },
+ {
+  "code": "BKNRQ/rnbkq",
+  "beatable_vs_hard": true,
+  "try_index": 1,
+  "white_depth": 4,
+  "white_noise": 0,
+  "plies": 27,
+  "winning_line": "e2e3 d4d3 c2d3 c4d3 a2a3 b4b3 c1e2 d3e2 e1e2 b5a3 b2a3 b3b2 a1b2 c5a3 b2e5 d5e5 e2c4 a3b2 c4b4 e5d5 b4a5 d5c4 b1b2 a4a3 a5a3 c4d5 a3c3",
+  "level": 268
+ },
+ {
+  "code": "NBRQK/krqnb",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 29,
+  "winning_line": "b2b3 a4b3 c2b3 c4c3 b1e4 d4d3 e4d3 c3d2 d1d2 e5c3 c1c3 b4c3 d2c1 c3c2 a1c2 c5c3 c1d2 b5c5 d2c3 c5c3 e1d2 c3c5 a2a3 c5c3 b3b4 d5b4 a3b4 a5a4 d2c3",
+  "level": 269
+ },
+ {
+  "code": "KQBRN/qnbkr",
+  "beatable_vs_hard": true,
+  "try_index": 1,
+  "white_depth": 4,
+  "white_noise": 0,
+  "plies": 29,
+  "winning_line": "e2e3 d4d3 a2a3 b4a3 c2d3 e4d3 b2a3 c5a3 e1d3 c4d3 c1a3 d5e4 a3b4 b5a3 b4a3 e5b5 b1c1 e4d5 d1e1 b5b3 a1a2 a5b5 e3e4 d5e5 c1a1 b3b2 a3b2 b5b2 a1b2",
+  "level": 270
+ },
+ {
+  "code": "BNQRK/krqnb",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 29,
+  "winning_line": "a2a3 b4a3 b1a3 b5b4 d2d3 c4d3 c2d3 c5c1 d1c1 d5c3 b2c3 d4c3 c1c3 b4b5 a3b5 a5b5 d3e4 a4a3 c3c1 a3a2 a1e5 b5a4 e5c3 a4a3 e4e5 a2a1 e5a5 a3b3 c3a1",
+  "level": 271
+ },
+ {
+  "code": "NQBRK/qbnkr",
+  "beatable_vs_hard": true,
+  "try_index": 1,
+  "white_depth": 4,
+  "white_noise": 0,
+  "plies": 29,
+  "winning_line": "e2e3 d4d3 a2a3 d3c2 a1c2 c5d3 e1e2 d3c1 d1c1 c4c3 e2d1 c3d2 d1d2 b4a3 d2d1 b5c4 c2a3 c4b3 d1e2 a5b4 b1a1 b4a5 c1d1 d5c5 a1c1 b3c2 c1c2 a5c3 c2c3",
+  "level": 272
+ },
+ {
+  "code": "NKQBR/knbqr",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 29,
+  "winning_line": "e2e3 d4e3 d2e3 b4b3 a2a3 c5a3 b2a3 b5c3 b1b2 c3a2 c2b3 a2c1 b3b4 a5b5 b2c1 d5d3 a1c2 d3c3 d1e2 e5d5 e1d1 d5d1 e2d1 c3e5 c2d4 e5d4 e3d4 c4c3 d4d5",
+  "level": 273
+ },
+ {
+  "code": "BQNRK/brqnk",
+  "beatable_vs_hard": true,
+  "try_index": 1,
+  "white_depth": 4,
+  "white_noise": 0,
+  "plies": 31,
+  "winning_line": "e2e3 d4e3 b2b3 c4c3 b3a4 e3d2 d1d2 d5e3 a4b5 e3c2 b1c2 c5b5 c2b3 b5c5 e1d1 e4e3 c1d3 e5d4 d3c5 e3d2 b3a4 d4c5 a4a5 c5c4 d1c2 c4d4 a5b4 d4e5 a1c3 e5d5 c2d2",
+  "level": 274
+ },
+ {
+  "code": "QNKBR/krbqn",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 31,
+  "winning_line": "a2a3 b4a3 b2a3 e4e3 d2d3 c4d3 c2d3 e5c4 d3c4 d5c4 d1c2 b5b3 a1a2 b3c3 a2c4 c3c4 c1b2 c5a3 b1a3 c4c5 e1d1 c5d5 c2e4 d5c5 d1d4 c5b5 a3b5 a5b5 b2a3 b5c5 d4b4",
+  "level": 275
+ },
+ {
+  "code": "NRKQB/bknrq",
+  "beatable_vs_hard": true,
+  "try_index": 3,
+  "white_depth": 5,
+  "white_noise": 40,
+  "plies": 31,
+  "winning_line": "c2c3 d4c3 b2c3 e4e3 a1c2 e3d2 e1d2 c5b3 a2b3 a4b3 c3b4 a5b4 c2b4 c4c3 b4d5 b3b2 c1c2 e5d5 d2c3 d5c4 b1b2 b5c5 d1d3 c4a4 c2b1 a4d1 d3d1 c5c4 d1d2 c4c5 d2d3",
+  "level": 276
+ },
+ {
+  "code": "RNBKQ/qrbnk",
+  "beatable_vs_hard": true,
+  "try_index": 6,
+  "white_depth": 6,
+  "white_noise": 40,
+  "plies": 31,
+  "winning_line": "d2d3 c4c3 b2c3 d4c3 e2e3 e4d3 e3e4 d5e3 c1e3 d3c2 d1c2 b4b3 c2d3 b3b2 b1a3 a5b4 a3c4 b4c4 d3c4 b5b4 c4c5 b2a1 e1a1 b4b2 a1e1 b2d2 e3d4 d2d4 e1c3 e5e4 c3d4",
+  "level": 277
+ },
+ {
+  "code": "KQNBR/bkqrn",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 31,
+  "winning_line": "b2b3 a4a3 b3c4 c5c4 c2c3 c4c5 c1b3 c5c4 b3a5 b5a5 d1b3 b4c3 b3c4 e5c4 b1b3 d5c5 d2c3 d4c3 b3c3 a5b5 c3b3 b5a5 e1b1 c4b2 b3a3 a5b5 b1b2 b5c4 b2c2 c4d5 a3c5",
+  "level": 278
+ },
+ {
+  "code": "KNBRQ/qrknb",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 31,
+  "winning_line": "d2d3 d5e3 c1e3 d4e3 d3e4 e5d4 c2c3 b4c3 e1c3 a5c3 b2c3 b5b1 a1b1 d4c3 d1d5 c5b4 e4e5 c3e5 d5e5 a4a3 b1c2 c4c3 e5e3 b4c5 c2c3 c5d5 e3d3 d5e4 e2e3 e4e5 d3d4",
+  "level": 279
+ },
+ {
+  "code": "KQNBR/nqrkb",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 31,
+  "winning_line": "e2e3 a4a3 b2a3 d4e3 c2c3 b4c3 b1e4 d5e4 e1e3 e4d4 c1e2 d4d5 e2c3 e5c3 d2c3 a5b3 a2b3 c4b3 a1b2 b5c4 a3a4 c5b5 a4b5 c4b5 d1b3 b5c4 b2a3 c4b3 a3b3 d5c5 e3e5",
+  "level": 280
+ },
+ {
+  "code": "NBKQR/bqnrk",
+  "beatable_vs_hard": true,
+  "try_index": 4,
+  "white_depth": 4,
+  "white_noise": 40,
+  "plies": 31,
+  "winning_line": "b2b3 a4a3 d2d3 c4c3 e2e3 e4d3 e3d4 e5d4 c2d3 c5d3 d1d3 b5d3 b1d3 d4c5 d3c4 d5d2 e1e5 c5d4 e5a5 d2b2 a1c2 d4e4 c2b4 e4d4 c4d3 b2d2 a5d5 d4e3 b4c2 d2c2 c1c2",
+  "level": 281
+ },
+ {
+  "code": "RQKNB/qbrnk",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 31,
+  "winning_line": "e2e3 d4d3 a2a3 d3c2 b1c2 b4b3 c2b1 d5b4 a3b4 a5b4 d1c3 b4c3 b2c3 c5d5 a1a3 d5d3 b1a1 d3d5 a3a4 b5a4 a1a4 d5c5 c1b2 c5d5 a4c4 d5d3 c4d3 e4d3 c3c4 e5e4 c4c5",
+  "level": 282
+ },
+ {
+  "code": "RNKQB/nrbqk",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 33,
+  "winning_line": "a2a3 b4a3 b1a3 c5a3 a1a3 d4d3 a3a4 d3c2 d1c2 a5b3 c1d1 e4e3 c2c3 d5d4 c3d4 e5d4 d2d3 b5c5 e1b4 c5d5 b4c3 d4c5 a4c4 c5b5 c4b4 b5c5 b4b3 d5d3 e2d3 e3e2 d1e2 c5d5 b3b5",
+  "level": 283
+ },
+ {
+  "code": "RBKQN/qbrkn",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 33,
+  "winning_line": "c2c3 d4d3 e1c2 d3c2 d1c2 e5d3 e2d3 e4d3 c3b4 a5b4 c2c3 b4c3 d2c3 d5e4 c1d2 e4e5 a2a3 c5d5 b1a2 d5d4 c3d4 e5d4 a1e1 d4d5 d2c3 d3d2 e1d1 d5e5 d1d2 e5e4 a2b1 e4e5 b1c2",
+  "level": 284
+ },
+ {
+  "code": "BKQNR/bkqnr",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 33,
+  "winning_line": "e2e3 d4d3 a2a3 d3c2 b1c2 d5e3 d1e3 c5d4 c2d1 b4b3 e1e2 e5c5 d1e1 d4d3 c1d1 c5e5 d1c1 c4c3 b2c3 b3b2 c1b2 b5c5 e1d1 d3b5 b2b5 c5b5 c3c4 b5c5 a1c3 a5c3 d2c3 e5d5 c4d5",
+  "level": 285
+ },
+ {
+  "code": "BNKQR/brnkq",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 33,
+  "winning_line": "b2b3 a4b3 a2b3 c4c3 d2c3 b4c3 b1c3 a5c3 a1c3 e4e3 c3b2 c5e4 d1d3 b5b4 e1d1 e4d2 b2a3 d5c5 d1d2 e3d2 d3d2 c5d5 a3b4 e5e4 c2c3 e4e3 d2e3 d4e3 c3c4 d5e5 c4c5 e5e4 c1b2",
+  "level": 286
+ },
+ {
+  "code": "QKBNR/qnbkr",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 33,
+  "winning_line": "e2e3 d4d3 a2a3 b4a3 c2d3 e4d3 b2a3 b5a3 c1a3 a5b5 a1b2 b5b2 a3b2 c5b4 b2e5 d5e5 d1b2 a4a3 b2c4 e5e4 b1a2 b4c5 c4a3 c5b4 a3c4 b4c5 a2b3 c5a3 b3a3 e4d5 a3b4 d5e4 b4c5",
+  "level": 287
+ },
+ {
+  "code": "BRKNQ/bnkrq",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 33,
+  "winning_line": "b2b3 a4b3 a2b3 b5a3 b3c4 a3c4 e2e3 b4b3 e3d4 d5d4 a1d4 e5d4 c2c3 d4d5 d1b2 c5b5 e1e2 b5c5 d2d3 a5c3 d3c4 c3b2 c1b2 d5d4 b2b3 e4e3 b1d1 d4e4 d1d5 e4d5 c4d5 c5d5 e2e3",
+  "level": 288
+ },
+ {
+  "code": "NQRBK/nbqkr",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 33,
+  "winning_line": "c2c3 b4c3 b2c3 d4d3 b1b4 c5b4 c3b4 a5b3 a2b3 a4b3 a1b3 d3e2 d1e2 e4e3 c1d1 c4b3 e2b5 e3e2 b5e2 e5e2 e1e2 d5c4 d2d3 c4b4 d3d4 b3b2 d4d5 b4c3 d1d3 c3b4 d3b3 b4a4 d5b5",
+  "level": 289
+ },
+ {
+  "code": "NBRQK/kbqnr",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 33,
+  "winning_line": "b2b3 a4a3 b3c4 c5c4 a1b3 a5a4 c2c3 b4c3 b3d4 a4a5 d4b3 a5b4 b3a1 b5a4 b1c2 b4c5 c2a4 e4e3 d2d3 c3c2 d3d4 c5b4 d1c2 c4c3 c2c3 d5c3 d4e5 c3a4 e5e3 a4c5 c1c5 b4a4 a1c2",
+  "level": 290
+ },
+ {
+  "code": "RKNBQ/nkrbq",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 33,
+  "winning_line": "a2a3 b4b3 c2b3 a5b3 c1b3 a4b3 d1b3 d4d3 a3a4 b5a5 b3d1 a5b4 a1a2 c5a5 b1c1 e5d4 c1b1 d3e2 d2d3 c4c3 b2c3 d4c3 a2b2 d5b3 b2b3 b4a4 b3c3 a4b5 c3c5 b5c5 e1c3 c5d5 d1b3",
+  "level": 291
+ },
+ {
+  "code": "QNBRK/rnqbk",
+  "beatable_vs_hard": true,
+  "try_index": 1,
+  "white_depth": 4,
+  "white_noise": 0,
+  "plies": 33,
+  "winning_line": "e2e3 a4a3 b2a3 b4a3 e3d4 b5d4 b1a3 a5a3 c1a3 c5a3 d1b1 a3a4 b1c1 a4a3 c1b1 a3a4 b1c1 a4a3 a1b1 e4e3 c2c3 e3d2 e1d2 d5e4 c1e1 d4b3 a2b3 a3b2 b1b2 e5d5 b3b4 e4d3 b4b5",
+  "level": 292
+ },
+ {
+  "code": "NRBKQ/brqkn",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 33,
+  "winning_line": "b2b3 a4a3 e2e3 d4d3 c2c3 c4b3 a1b3 b4c3 d2c3 c5c3 e1c3 a5c3 c1d2 e5c4 d2c3 c4e3 d1c1 e3c2 c1d2 e4e3 d2d3 e3e2 d3c2 d5c4 b1e1 b5d5 e1e2 d5c5 b3c5 c4c5 c2b3 c5d5 e2e5",
+  "level": 293
+ },
+ {
+  "code": "NKBQR/nrqkb",
+  "beatable_vs_hard": true,
+  "try_index": 3,
+  "white_depth": 5,
+  "white_noise": 40,
+  "plies": 33,
+  "winning_line": "c2c3 a4a3 d1a4 b4c3 d2c3 d4c3 e1d1 e5d4 a1c2 c3b2 d1d4 d5e5 c1e3 a5b3 d4c4 c5d5 c4d4 d5c5 d4d1 c5c2 b1c2 b3a1 c2b1 a1b3 a4c4 b3d2 e3d2 b5d5 c4b4 d5d2 d1d2 e4e3 d2d3",
+  "level": 294
+ },
+ {
+  "code": "BNRQK/qbkrn",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 35,
+  "winning_line": "a2a3 e4e3 c2c3 d4c3 a3b4 a5b4 b2c3 b4b1 c1b1 e3d2 d1d2 d5d2 e1d2 a4a3 b1b4 a3a2 d2e3 e5d3 e2d3 c4d3 b4e4 d3d2 e4e5 c5c4 e3d2 b5a4 e5a5 a4b5 d2c2 c4c5 a5b5 c5b5 c2b3 b5c5 c3c4",
+  "level": 295
+ },
+ {
+  "code": "RKBNQ/rkqbn",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 35,
+  "winning_line": "a2a3 b4b3 c2c3 e4e3 c3d4 c5d4 d1c3 b5c5 e1d1 d5e4 d2d3 e4d3 e2d3 e5d3 d1e2 d3c1 b1c1 d4e5 e2d1 e3e2 d1e2 e5e2 c3e2 c5d5 c1d2 d5e4 d2c3 e4d5 c3b4 a5c5 a1d1 d5e4 e2c3 e4e5 b4c5",
+  "level": 296
+ },
+ {
+  "code": "BQNKR/rbqnk",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 35,
+  "winning_line": "e2e3 d4e3 c2c3 b4c3 b2c3 a4a3 d2e3 b5a4 d1d2 a5b5 c1b3 a4b3 a2b3 b5b3 b1a2 c5b5 d2e2 b5c5 a2d2 d5e3 d2e3 c5e3 e2e3 a3a2 e1e2 b3b1 e2a2 b1e1 e3d2 e1a1 a2a1 e4e3 d2e3 e5d5 a1a5",
+  "level": 297
+ },
+ {
+  "code": "QRBNK/rnbkq",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 35,
+  "winning_line": "b2b3 a4b3 c2b3 c4c3 d2c3 b5c3 d1c3 d4c3 e2e3 a5b5 e1e2 b5a5 a2a3 a5b5 a1a2 b5a5 a3a4 c5d4 a2c2 d4c5 c2d1 c5d4 e3d4 e5d4 c1e3 d4d3 d1d3 e4d3 e2d3 d5e5 b1e1 a5a4 b3a4 c3c2 a4a5",
+  "level": 298
+ },
+ {
+  "code": "BNKQR/kqnrb",
+  "beatable_vs_hard": true,
+  "try_index": 6,
+  "white_depth": 6,
+  "white_noise": 40,
+  "plies": 35,
+  "winning_line": "b2b3 a4b3 c2b3 c4c3 d2c3 d4c3 d1d5 c5d3 d5d3 e4d3 e2d3 c3c2 e1e5 b5e5 a1e5 c2b1 c1b1 a5b5 b1c2 b5c5 d3d4 c5d5 c2c1 d5e4 c1c2 e4e3 c2d1 e3d3 d4d5 d3e3 d5c5 e3d3 c5b5 d3e4 d1d2",
+  "level": 299
+ },
+ {
+  "code": "KBNQR/krnqb",
+  "beatable_vs_hard": true,
+  "try_index": 6,
+  "white_depth": 6,
+  "white_noise": 40,
+  "plies": 35,
+  "winning_line": "d2d3 e4e3 d3c4 d5c4 c1d3 c5d3 d1d3 c4d5 a2a3 b4a3 b2a3 d5c5 e1d1 c5d5 b1a2 d5c5 a2c4 b5b3 c2b3 c5a3 a1b1 a3c5 b3a4 a5a4 d3b3 a4a5 b1c2 d4d3 d1d3 e5d4 b3a2 a5b4 a2a3 b4c4 a3b3",
+  "level": 300
+ },
+ {
+  "code": "NKQRB/bknqr",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 35,
+  "winning_line": "e2e3 d4d3 c2c3 b4c3 b2c3 a4a3 c1a3 c5a4 d1c1 d5c5 a3c5 b5c5 a1b3 c4b3 a2b3 a4c3 d2c3 d3d2 e1d2 e5d5 b3b4 a5b4 c3b4 c5b5 c1c2 d5e5 c2a2 e5d5 a2a5 b5c4 a5d5 c4b3 b4b5 b3a3 b1a1",
+  "level": 301
+ },
+ {
+  "code": "BNKRQ/bnkqr",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 35,
+  "winning_line": "c2c3 d4d3 c3b4 c5b4 e2e3 b4c5 b2b3 c4b3 a1e5 d5e5 b1c3 b5c3 d2c3 b3a2 c1b2 a2a1 d1a1 d3d2 e1d2 a4a3 a1a3 a5b4 d2d4 e5d4 c3d4 c5c4 a3a4 c4d3 a4b4 d3e2 d4d5 e2e1 b2c3 e1e2 d5d2",
+  "level": 302
+ },
+ {
+  "code": "RKQNB/bknqr",
+  "beatable_vs_hard": true,
+  "try_index": 6,
+  "white_depth": 6,
+  "white_noise": 40,
+  "plies": 37,
+  "winning_line": "e2e3 d4e3 d1e3 d5d4 c1d1 a4a3 d1c1 c5a4 b2a3 b4a3 c1a3 a5d2 e3c4 d2e1 a3b3 e1b4 c4a3 b5c5 b3a4 d4c3 a3b5 c3e3 a2a3 b4d2 b1a2 d2e1 a1b1 c5d5 b1e1 e3d2 e1d1 d2d1 a4b3 d5c5 b3b4 c5d5 b5c3",
+  "level": 303
+ },
+ {
+  "code": "KQNBR/rbnqk",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 37,
+  "winning_line": "a2a3 b4b3 d2d3 e4e3 c2c3 c4d3 e2d3 d4c3 b2c3 b5d3 c1d3 d5d3 b1d3 b3b2 a1b1 c5d3 e1e3 e5d5 e3d3 d5c4 d3e3 a5d5 d1e2 c4c5 c3c4 d5d1 e2d1 c5c4 b1b2 c4d4 e3c3 d4e5 c3d3 e5e4 d1c2 e4e5 d3d2",
+  "level": 304
+ },
+ {
+  "code": "NBKRQ/qnrbk",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 37,
+  "winning_line": "e2e3 a4a3 e3d4 b5d4 b2b3 c4b3 a1b3 d5b3 d2d3 b3d5 d3e4 d5e4 c2c3 c5c3 c1d2 c3d3 b1d3 b4b3 d2c1 d4e2 e1e2 a5c3 c1b1 c3c2 d3c2 b3c2 b1c1 c2d1 e2d1 e4d5 c1c2 d5b3 c2b3 e5e4 d1d2 e4e5 d2d3",
+  "level": 305
+ },
+ {
+  "code": "KNRQB/rkqnb",
+  "beatable_vs_hard": true,
+  "try_index": 4,
+  "white_depth": 4,
+  "white_noise": 40,
+  "plies": 37,
+  "winning_line": "a2a3 b4b3 d2d3 d5e3 d3c4 c5c4 c2b3 a4b3 c1c4 e3d1 c4c1 d1c3 b2c3 d4c3 e1c3 b5a4 c3e5 a5e5 e2e3 b3b2 a1b2 e5b5 b2a1 b5b3 c1c4 a4b5 c4e4 b3d3 a1b2 b5a5 b2c2 d3e3 e4e3 a5b5 e3e4 b5c5 b1c3",
+  "level": 306
+ },
+ {
+  "code": "NKRBQ/brnqk",
+  "beatable_vs_hard": true,
+  "try_index": 6,
+  "white_depth": 6,
+  "white_noise": 40,
+  "plies": 37,
+  "winning_line": "d2d3 b4b3 c2c3 b3a2 b1a2 c4d3 c3c4 b5b2 a2b2 a5e1 b2a3 e1c3 c4d5 e5d5 e2e3 d3d2 c1c2 c3a1 c2d2 d4d3 a3b4 c5b3 d2a2 a1d4 d1b3 d5e5 a2a4 d4e3 a4a5 e3c5 b4c4 e4e3 c4d3 e3e2 b3a2 e2e1 a5c5",
+  "level": 307
+ },
+ {
+  "code": "BNKQR/nbkqr",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 39,
+  "winning_line": "a2a3 b4b3 c2c3 e4e3 d2d3 c4d3 e2d3 d4c3 d3d4 d5d4 d1d4 c5d4 b2c3 d4c5 c3c4 b3b2 a1b2 a5b3 c1c2 b3d4 b2d4 c5d4 c4b5 e5b5 e1d1 d4e5 b1c3 b5c5 c2d3 c5c3 d3c3 e3e2 d1e1 e5e4 e1e2 e4d5 e2e3 d5c5 e3e5",
+  "level": 308
+ },
+ {
+  "code": "RKBQN/kbqnr",
+  "beatable_vs_hard": true,
+  "try_index": 5,
+  "white_depth": 5,
+  "white_noise": 40,
+  "plies": 39,
+  "winning_line": "c2c3 b4c3 d2c3 d4c3 e1c2 c3b2 c1b2 c4c3 b2a3 c5c4 e2e3 c4d3 d1c1 b5c4 a3c5 d3d2 c5d4 c4d3 d4e5 d3c2 c1c2 d2e1 c2c1 c3c2 b1c2 e1e2 c1d2 e2d2 c2d2 a5b4 a1b1 b4a3 e5d4 a3a2 d2c1 d5e3 d4e3 a2a3 b1b2",
+  "level": 309
+ },
+ {
+  "code": "QKRBN/qbkrn",
+  "beatable_vs_hard": true,
+  "try_index": 6,
+  "white_depth": 6,
+  "white_noise": 40,
+  "plies": 39,
+  "winning_line": "a2a3 b4b3 c2b3 a4b3 d1b3 a5d2 a3a4 b5a4 a1a3 d2b4 b3a4 b4a3 b2a3 c4c3 b1a2 e5c4 e1c2 d4d3 c2a1 c4d2 a1b3 d2b3 a4b3 d3e2 b3d5 c5d5 a3a4 e4e3 a4a5 d5e4 c1c3 e2e1 a5b4 e4d5 b4b5 d5e4 b5d3 e4e5 c3c5",
+  "level": 310
+ },
+ {
+  "code": "RBNQK/nqkbr",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 39,
+  "winning_line": "e2e3 d4d3 b2b3 a4a3 c2c3 c4b3 a2b3 b4c3 d2c3 a5b3 b1d3 e4d3 c1d3 b5d3 d1d3 d5c4 d3d4 b3d4 c3d4 c5d5 d4e5 d5e5 a1a3 c4d5 e1d2 d5c4 d2e1 c4d5 e1d2 d5c4 d2c3 c4d5 a3a4 d5a2 a4a2 e5d5 a2a4 d5e5 e3e4",
+  "level": 311
+ },
+ {
+  "code": "RBKNQ/nkqbr",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 41,
+  "winning_line": "c2c3 b4c3 d2c3 a4a3 e2e3 a3b2 c1b2 d4d3 e1d2 b5a4 b2c1 c5a3 d2b2 a3b2 c1b2 a4b5 a2a3 a5b3 a3a4 b5a5 a1a3 b3c5 b2c1 c5b3 a3b3 c4b3 d1b2 d3d2 c1d2 d5c4 b2c4 a5a4 c4e5 b3b2 c3c4 a4b4 d2c2 b4a3 c4c5 a3a4 c2b2",
+  "level": 312
+ },
+ {
+  "code": "QRNKB/qnbrk",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 41,
+  "winning_line": "d2d3 c4c3 d3e4 e5e4 c1d3 c3b2 b1b2 a4a3 b2b3 a5a4 d1c1 b5c3 c1d2 a4b5 a1c1 b5c4 c1a1 d5e5 d2c1 c3e2 c1d1 e2c3 d1c1 e5d5 d3c5 c4c5 e1d2 c3a2 a1a2 e4e5 b3b4 d4d3 c2c3 c5a5 a2c4 a5b4 c3b4 a3a2 d2c3 d5d4 c4d4",
+  "level": 313
+ },
+ {
+  "code": "RKQNB/bknrq",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 41,
+  "winning_line": "e2e3 a4a3 b2a3 b4a3 e3d4 e5d4 c1a3 a5b4 a3b4 b5b4 c2c3 b4a5 c3d4 c5d3 d1b2 d3e1 b2c4 a5b5 b1b2 b5c4 a1e1 c4d4 e1c1 d4d3 c1c2 d3e2 b2c1 d5d4 a2a3 e2e1 c2c3 d4d2 c3e3 d2e2 a3a4 e2e3 a4a5 e3c3 a5c3 e1e2 c3d2",
+  "level": 314
+ },
+ {
+  "code": "RBNQK/rbknq",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 41,
+  "winning_line": "a2a3 b4b3 c2b3 c4b3 d2d3 e4d3 d1d2 d5c3 b2c3 d4c3 c1d3 b5d3 d2d3 c3c2 b1c2 e5a1 c2b1 a1e5 d3d2 a5b5 e2e3 b3b2 d2c2 c5d5 b1a2 b5b3 a2b3 a4b3 c2b3 d5e4 e1e2 e5c5 a3a4 e4e5 a4a5 c5a5 b3b2 a5c3 b2c3 e5d5 e2d3",
+  "level": 315
+ },
+ {
+  "code": "KQNBR/bqnrk",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 41,
+  "winning_line": "b2b3 a4a3 b3c4 b5c4 c1d3 c4d3 e2d3 b4b3 c2b3 a5d2 e1e4 c5e4 b1c2 d2c3 a1b1 e4d2 b1c1 d5c5 b3b4 c3b2 c1d2 b2c3 d2e2 c3b4 c2b3 b4c3 b3a3 c5d5 d1c2 d5b5 c2b3 b5a5 a3c1 c3b4 e2d1 a5a3 c1c4 a3b3 c4b5 b4c5 b5c5",
+  "level": 316
+ },
+ {
+  "code": "QKBRN/qnkbr",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 43,
+  "winning_line": "a2a3 b4b3 e2e3 b3c2 e1c2 d4d3 c2e1 c4c3 b2c3 d5b3 c3c4 c5c4 a1e5 b5a3 c1a3 a5e5 d1c1 b3c2 e1c2 c4b3 c2e1 b3a3 c1c3 a3b4 c3d3 b4a5 d3c3 e5b5 b1a2 b5d5 a2a3 a5b5 e1c2 b5a5 c2d4 d5e5 c3c4 e5b5 d4b5 a5b5 c4d4 b5c5 a3a4",
+  "level": 317
+ },
+ {
+  "code": "RQKNB/nbqrk",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 43,
+  "winning_line": "e2e3 d4e3 d1e3 d5d4 a2a3 b4b3 e3d1 b3c2 b1c2 c4c3 b2c3 d4d3 c1b1 a5c4 d1b2 c4b2 c2b2 b5c4 b2b4 c5b5 b1c1 b5b4 a3b4 e4e3 d2e3 d3e3 e1d2 e3d3 a1a4 e5d5 a4a5 d5e4 a5c5 d3d5 c5c4 e4d3 c4c5 d3e4 c5d5 e4d5 b4b5 d5e4 c1b2",
+  "level": 318
+ },
+ {
+  "code": "QBNKR/kbnqr",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 43,
+  "winning_line": "c2c3 b4c3 b2c3 a4a3 c3d4 b5a4 b1c2 a4c2 d1c2 c5d3 d4e5 d3e5 a1c3 a5a4 c2d1 e4e3 c3e3 d5b5 e3d4 b5b2 e2e3 b2b5 d1c2 a4b4 e1d1 b4a4 c1e2 a4a5 d4c3 a5a4 c3d4 a4a5 d4c3 a5a4 d1b1 b5c5 c3d4 e5d3 d4c5 d3c5 e2c3 a4a5 b1b5",
+  "level": 319
+ },
+ {
+  "code": "NRBKQ/qbrkn",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 43,
+  "winning_line": "e2e3 d4d3 c2c3 a4a3 b2b3 c4b3 a1b3 b5a4 c1a3 b4c3 d2c3 c5c3 a3b2 a4b3 a2b3 a5a2 e1c3 a2b1 d1d2 b1c2 c3c2 d3c2 d2c2 e5d3 b2c3 d5c5 c2d1 d3b4 c3b4 c5b4 d1c2 b4c5 c2c3 c5b5 b3b4 b5a4 c3c4 a4a3 b4b5 a3a2 c4c3 a2a3 b5c4",
+  "level": 320
+ },
+ {
+  "code": "KBQRN/nrqbk",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 43,
+  "winning_line": "e2e3 d4d3 c2d3 c4d3 b1d3 c5c1 d1c1 e4d3 e1d3 e5e4 c1c5 b5c5 d3c5 e4e5 d2d3 d5c4 d3c4 a5c4 a2a3 b4a3 b2a3 c4e3 c5d3 e5d4 d3b2 e3c2 a1a2 d4e5 b2a4 c2e3 a4c3 e3d5 c3d5 e5d5 a3a4 d5e4 a4a5 e4d3 a2b3 d3e4 b3c4 e4e3 a5e1",
+  "level": 321
+ },
+ {
+  "code": "NBQKR/qrknb",
+  "beatable_vs_hard": true,
+  "try_index": 3,
+  "white_depth": 5,
+  "white_noise": 40,
+  "plies": 43,
+  "winning_line": "e2e3 d4e3 d2e3 a4a3 a1b3 c4b3 c2b3 d5c3 b2c3 b4c3 b1e4 a5b4 c1b1 c3c2 b1c2 b4c3 d1e2 c3c2 e4c2 b5b4 e2d3 e5b2 e3e4 b4d4 d3e2 d4b4 e1d1 b2d4 c2b1 b4b5 d1c1 d4c3 e4e5 c5b4 e5e4 c3d4 e4d4 b4a5 c1e1 b5b3 d4c5 b3b5 c5a3",
+  "level": 322
+ },
+ {
+  "code": "RKQBN/nrbkq",
+  "beatable_vs_hard": true,
+  "try_index": 1,
+  "white_depth": 4,
+  "white_noise": 0,
+  "plies": 43,
+  "winning_line": "e2e3 a4a3 d1e2 d4d3 c2d3 c4d3 e1d3 e4d3 e2d3 a3b2 c1b2 e5b2 b1b2 a5c4 b2c1 b5a5 e3e4 d5e5 d3c4 c5d4 a1b1 a5c5 b1b4 e5e4 c1d1 c5a5 b4b5 a5a4 c4d5 e4d3 b5b3 d4c3 d2c3 a4a5 c3c4 d3d4 b3b5 a5a4 c4c5 d4e5 c5e3 a4e4 d5e4",
+  "level": 323
+ },
+ {
+  "code": "KNRQB/brqnk",
+  "beatable_vs_hard": true,
+  "try_index": 3,
+  "white_depth": 5,
+  "white_noise": 40,
+  "plies": 43,
+  "winning_line": "a2a3 b4b3 c2c3 d4c3 b1c3 c5a3 b2a3 b3b2 a1b1 b2c1 b1c1 b5b3 c3b1 e4e3 d2e3 d5e3 d1b3 a4b3 e1a5 e3d5 a5d2 b3b2 c1b2 e5d4 a3a4 c4c3 b1c3 d5c3 d2c3 d4e3 a4a5 e3e2 c3b4 e2d3 a5d5 d3e2 b2b3 e2e3 b3a3 e3e2 b4d2 e2d1 d5d3",
+  "level": 324
+ },
+ {
+  "code": "BRNKQ/kqbrn",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 43,
+  "winning_line": "b2b3 a4a3 b3c4 e5c4 c1b3 a5a4 d1c1 d4d3 c2d3 c4b2 a1b2 a3b2 c1b2 c5d4 b3d4 d5d4 d3e4 d4e4 d2d3 e4d4 e1d2 d4d5 b2a1 b5c5 b1b3 c5d4 a1b1 d5b5 e2e3 d4e5 d3d4 e5d5 d2d3 b5a5 e3e4 a5c5 e4d5 c5d5 d3c4 d5d4 c4d4 a4b5 d4b4",
+  "level": 325
+ },
+ {
+  "code": "KQBNR/bkqrn",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 45,
+  "winning_line": "e2e3 d4e3 d1e3 d5d4 c2c3 d4d3 e3c2 c5d5 e1d1 e4e3 c3b4 a5b4 c2b4 b5b4 a2a3 b4a5 b1c2 d5d4 d2e3 d3a3 a1b1 d4d1 c2d1 a3d3 d1e2 a5b5 e2c2 d3b3 c2e4 e5d3 e4d5 b5b4 c1d2 c4c3 d5e4 b4b5 e4d3 b5c5 d2c3 a4a3 d3d4 c5b5 d4d5 b5a4 d5a5",
+  "level": 326
+ },
+ {
+  "code": "QBKRN/knqbr",
+  "beatable_vs_hard": true,
+  "try_index": 6,
+  "white_depth": 6,
+  "white_noise": 40,
+  "plies": 45,
+  "winning_line": "c2c3 b4c3 d2c3 d4d3 e1c2 d3c2 c1c2 a4a3 d1e1 a3b2 a1b2 b5a3 c2d1 a5a4 e2e3 a4a5 d1c1 a3b5 b1c2 b5a3 e1e2 a3c2 b2c2 a5b5 c1b2 b5a5 b2c1 a5b5 c1b1 b5a5 c2d2 c5b5 d2b2 b5c5 a2a3 a5a4 b2b4 c5b4 a3b4 a4b3 b4b5 b3c3 b5a5 c3d3 a5d2",
+  "level": 327
+ },
+ {
+  "code": "NBKQR/qknrb",
+  "beatable_vs_hard": true,
+  "try_index": 1,
+  "white_depth": 4,
+  "white_noise": 0,
+  "plies": 47,
+  "winning_line": "a2a3 b4a3 b2a3 e4e3 c2c3 d4c3 d2d3 c4d3 b1d3 c5d3 e2d3 c3c2 a1c2 d5c5 e1e3 a5c3 e3e5 c3e5 c1b1 e5c3 c2e1 c3a3 e1c2 a3b3 b1c1 c5c3 d3d4 b3a3 c1d2 c3d3 d2e2 d3d1 c2a3 b5a5 e2d1 a5b4 d4d5 b4a3 d5c4 a3b2 c4a4 b2c3 d1e2 c3b2 e2d3 b2c1 a4b3",
+  "level": 328
+ },
+ {
+  "code": "BNQKR/rnkbq",
+  "beatable_vs_hard": true,
+  "try_index": 3,
+  "white_depth": 5,
+  "white_noise": 40,
+  "plies": 47,
+  "winning_line": "d2d3 e4e3 a2a3 b4a3 d3c4 d5c4 b1a3 b5a3 b2a3 a5b5 a1b2 e5d5 c1b1 d5e4 b1a1 c4d5 d1c1 d5c4 c1d1 c4d5 d1c1 d5c4 b2c3 d4c3 a1c3 c5d5 e1d1 d5c5 d1d3 e4d5 d3e3 b5b3 c2b3 a4b3 a3a4 b3b2 c1b2 d5d2 c3d2 c4e2 d2c1 e2c4 a4a5 c5d4 c1d1 d4e3 a5e5",
+  "level": 329
+ },
+ {
+  "code": "KQRBN/krnqb",
+  "beatable_vs_hard": true,
+  "try_index": 4,
+  "white_depth": 4,
+  "white_noise": 40,
+  "plies": 47,
+  "winning_line": "b2b3 a4b3 a2b3 c4b3 c2b3 c5b3 d1b3 d4d3 a1a2 e4e3 b3d5 e3d2 a2b3 d2c1 b1c1 e5c3 e2d3 b5d5 e1c2 d5d3 c1b1 c3e5 b3c4 d3c3 c4d5 b4b3 b1a1 a5b5 c2a3 b5b4 d5e5 c3c5 e5d4 c5a5 a1c3 b4a3 c3a5 a3b2 d4c4 b2c1 c4b3 c1d1 a5c3 d1e2 c3c2 e2e3 b3c4",
+  "level": 330
+ },
+ {
+  "code": "QNBRK/qkbrn",
+  "beatable_vs_hard": true,
+  "try_index": 5,
+  "white_depth": 5,
+  "white_noise": 40,
+  "plies": 47,
+  "winning_line": "c2c3 b4c3 b2c3 a4a3 c3d4 c5d4 b1a3 b5c5 c1b2 d4b2 a1b2 e4e3 a3b1 d5d2 b1d2 c5d5 a2a3 e3d2 d1d2 e5d3 e2d3 c4d3 b2b4 a5b4 a3b4 d5c4 d2b2 d3d2 e1d2 c4b5 d2d3 b5a4 b2b1 a4b5 b1b3 b5a4 b3b2 a4b5 d3e4 b5c4 b2b1 c4b5 e4d5 b5a4 b4b5 a4a3 b5a5",
+  "level": 331
+ },
+ {
+  "code": "KBRQN/knbqr",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 47,
+  "winning_line": "d2d3 e4e3 d3c4 d5c4 d1d3 c4d5 d3d1 a4a3 b2a3 b5a3 e1d3 e5e4 c2c3 d4c3 d3c5 d5c5 b1e4 c5b5 d1d5 a3c4 d5d4 c4d2 e4d3 b4b3 d4c3 b5b4 c3b4 a5b4 a1b2 b3a2 b2a2 b4a4 c1c2 a4b4 a2b2 b4a5 b2c3 d2b1 c3d4 b1a3 d4c5 a5a4 c2c3 a3b5 d3b5 a4a5 c3e3",
+  "level": 332
+ },
+ {
+  "code": "KQBRN/rbqkn",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 47,
+  "winning_line": "a2a3 d4d3 c2d3 c4d3 a3b4 c5b4 e2d3 e4d3 b1a2 d5e4 a2a3 b4a3 b2a3 e5c4 c1b2 c4b2 a1b2 b5c4 b2c3 c4b3 d1c1 a5c5 c3b2 c5c1 b2c1 b3c4 c1b2 c4b5 b2c3 e4d5 e1d3 b5c4 d3b4 d5c5 d2d3 c4b3 d3d4 c5b5 d4d5 b3d5 b4d5 b5c5 d5e3 c5b5 c3d4 b5a5 d4c5",
+  "level": 333
+ },
+ {
+  "code": "BNRKQ/kbrnq",
+  "beatable_vs_hard": true,
+  "try_index": 1,
+  "white_depth": 4,
+  "white_noise": 0,
+  "plies": 47,
+  "winning_line": "a2a3 e4e3 a3b4 d5b4 b1a3 d4d3 c2d3 c4d3 c1c5 e5c5 d2e3 d3e2 d1d2 c5d5 d2c1 d5d1 e1d1 b4d3 c1d2 e2d1 d2d1 d3c5 a3b5 a5b5 b2b3 a4b3 a1b2 c5d3 b2c3 b3b2 d1c2 d3b4 c3b4 b5b4 c2b2 b4c5 b2c3 c5d5 c3d3 d5c5 e3e4 c5b4 e4e5 b4a3 e5c3 a3a4 d3c4",
+  "level": 334
+ },
+ {
+  "code": "BQKRN/nrqkb",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 47,
+  "winning_line": "c2c3 a4a3 b2b3 b4c3 d2d3 c4d3 e2d3 c3c2 d3e4 d5e4 e1c2 b5b4 d1d2 b4b5 b3b4 c5c4 b4a5 b5a5 b1b3 a5c5 b3c4 c5c4 c1d1 c4a4 d2e2 e4d5 d1d2 a4a5 c2b4 d5c4 b4d3 a5b5 e2e5 b5e5 d3e5 c4d5 d2d3 d5c5 a1d4 c5b4 d4c3 b4c5 d3e4 c5b5 e4d5 b5a4 d5c4",
+  "level": 335
+ },
+ {
+  "code": "RKBQN/rkbnq",
+  "beatable_vs_hard": true,
+  "try_index": 1,
+  "white_depth": 4,
+  "white_noise": 0,
+  "plies": 47,
+  "winning_line": "a2a3 b4a3 b2a3 e4e3 a1a2 e3d2 a2b2 c5b4 d1d2 d5c3 b1a1 e5e3 d2e3 d4e3 a3b4 a4a3 b4a5 b5a5 b2a2 c3a2 a1a2 a5b4 c1a3 b4c3 a3c1 c3d4 c2c3 d4c3 c1e3 c3b4 e1c2 b4c3 c2d4 c3b4 e3c1 c4c3 e2e3 b4c4 a2b1 c4d5 b1c2 d5e4 d4b5 e4d5 b5c3 d5c4 c1a3",
+  "level": 336
+ },
+ {
+  "code": "NBRQK/qbkrn",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 49,
+  "winning_line": "a2a3 b4a3 b2a3 e4e3 c2c3 d4c3 d2c3 d5d1 e1d1 c5d5 a1c2 d5e4 c2b4 e5d3 b4a2 e4e5 a2b4 d3c5 c1c2 c5e4 c2c1 e4c3 c1c3 e5d4 b4a2 d4c5 c3e3 c5d4 e3c3 d4d5 e2e3 d5e5 a2b4 a5b4 a3b4 e5d5 b1c2 d5e5 c3a3 e5d5 c2a4 d5e4 a4b5 c4c3 a3c3 e4d5 c3c4 d5e5 e3e4",
+  "level": 337
+ },
+ {
+  "code": "RKQBN/rnqbk",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 49,
+  "winning_line": "d2d3 e4e3 d3c4 c5c4 e1d3 e5e4 c2c3 b4c3 d1c2 b5a3 b2a3 a5b5 d3b4 e4e5 c1e1 c4c5 b1c1 d5e4 c2d3 c3c2 d3b5 c5b5 b4c2 b5c5 e1d1 e4d5 a1b1 d5c4 d1e1 c4a2 e1b4 c5d5 b1b2 a2c4 c2e1 c4b3 e1d3 e5e4 b2b3 a4b3 a3a4 b3b2 c1b2 d5e5 d3e5 e4e5 a4a5 e5e4 b2c1",
+  "level": 338
+ },
+ {
+  "code": "NRKBQ/nqbrk",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 49,
+  "winning_line": "b2b3 a4b3 c2b3 e4e3 b3c4 a5c4 d2e3 c4a3 d1b3 a3b1 b3d5 e5d5 c1b1 d4e3 a1b3 b5c4 e1d1 d5e5 d1c2 c4c2 b1c2 c5d4 c2d3 d4c3 a2a3 b4a3 d3c3 e5d5 b3c1 d5e4 c1d3 a3a2 c3b2 a2a1 b2a1 e4d5 a1b2 d5e4 d3c5 e4d5 c5a4 d5e4 b2c3 e4e5 c3c4 e5e4 a4c3 e4e5 c4d3",
+  "level": 339
+ },
+ {
+  "code": "RKQBN/qkbnr",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 55,
+  "winning_line": "a2a3 b4b3 c2c3 e4e3 d2d3 d4c3 d3c4 b5c4 e1d3 c3c2 d1c2 b3c2 c1c2 c4d4 b1a2 e5e4 d3c5 a5d2 a1c1 d2c2 c1c2 e4e5 c5d3 d5b4 d3b4 e5c5 c2c5 d4c5 b4c2 c5d5 c2e3 d5e4 e3c2 e4d5 a2b1 d5e4 b1a2 e4d5 a2b1 d5e4 b1c1 e4d5 c1d2 d5e4 d2c3 e4d5 b2b3 a4b3 c3b3 d5e4 a3a4 e4d5 a4a5 d5e4 b3c4",
+  "level": 340
+ },
+ {
+  "code": "NQKBR/nqrkb",
+  "beatable_vs_hard": true,
+  "try_index": 3,
+  "white_depth": 5,
+  "white_noise": 40,
+  "plies": 55,
+  "winning_line": "c2c3 b4c3 b2c3 b5b1 c1b1 d4c3 d1a4 c3d2 e1d1 c4c3 a1c2 a5c4 a4b3 c5b5 c2e3 d5c5 e3c4 e5d4 e2e3 d4e3 c4e3 c5d4 e3c2 d4d3 c2a3 c3c2 a3c2 e4e3 b1b2 d3e4 a2a3 b5b3 b2b3 e4d3 c2b4 d3e4 b4c2 e4d3 c2b4 d3e4 b4d3 e4d3 a3a4 e3e2 d1d2 d3d2 a4a5 d2e3 a5c3 e3e4 b3c4 e2e1 c3d3 e4e5 d3d5",
+  "level": 341
+ },
+ {
+  "code": "QNBKR/qrkbn",
+  "beatable_vs_hard": true,
+  "try_index": 4,
+  "white_depth": 4,
+  "white_noise": 40,
+  "plies": 55,
+  "winning_line": "a2a3 b4b3 c2c3 e4e3 c3d4 c5d4 b1c3 e3d2 c1d2 d5e4 e2e3 d4c5 c3e4 c5d5 d2a5 b5a5 e4d2 e5d3 e1e2 a5c5 e3e4 d5d4 d2b1 d4e5 b1d2 e5d4 e4e5 c5e5 e2e5 d4e5 d2c4 e5d4 c4d2 d4e5 d2b1 e5d5 b1c3 d5c5 a1b1 c5d4 c3a4 d4e3 a4c3 e3d4 a3a4 d3c5 c3b5 d4c4 a4a5 c5d3 b5a3 c4d4 b1d3 d4d3 a5e5",
+  "level": 342
+ },
+ {
+  "code": "NBKRQ/nrkbq",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 55,
+  "winning_line": "e2e3 d4d3 c2c3 b4c3 d2c3 a4a3 b2a3 a5b3 a2b3 c4b3 c1b2 d5c4 a3a4 b5a5 a1b3 c4b3 b2b3 e5d5 b3b2 a5a4 d1d2 d5c4 d2d1 a4a5 b2c1 c4b3 d1d2 b3c3 d2c2 c3c2 b1c2 a5a1 c2b1 a1a4 e1d2 a4c4 c1b2 c4b4 b2c1 b4a4 b1a2 c5b5 c1b2 a4b4 a2b3 b4a4 d2c3 d3d2 c3d2 a4c4 b3c4 b5c4 d2c3 c4d5 b2c1",
+  "level": 343
+ },
+ {
+  "code": "RNKBQ/nrkbq",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 57,
+  "winning_line": "e2e3 d4d3 c2d3 c4d3 d1a4 a5c4 b1c3 b4c3 b2c3 b5b2 a1b1 b2b1 c1b1 c4a3 b1c1 d5a2 c1b2 a3c2 a4c2 d3c2 b2a2 c5c4 e1e2 c4c5 a2b3 e5d5 b3c2 d5a2 c2c1 a2b3 e2d1 b3a2 d1e2 a2b3 e2d1 b3a2 d2d3 e4d3 d1d3 a2b3 d3d4 c5b5 e3e4 b3a3 c1d2 a3b2 d2e3 b2c1 d4d2 c1d2 e3d2 b5c4 d2c2 c4b5 e4e5 b5c4 e5a5",
+  "level": 344
+ },
+ {
+  "code": "KBNQR/rqbnk",
+  "beatable_vs_hard": true,
+  "try_index": 5,
+  "white_depth": 5,
+  "white_noise": 40,
+  "plies": 57,
+  "winning_line": "c2c3 b4c3 b2c3 d5c3 d2c3 a4a3 d1c2 d4d3 e2d3 b5b2 c2b2 a3b2 a1b2 a5b5 c1b3 c4d3 b1d3 b5b3 b2b3 e5d5 d3e4 d5e5 e4b1 e5d5 e1d1 d5e5 d1e1 e5d5 e1d1 d5e5 a2a3 c5e3 b1c2 e3c5 d1d2 c5e3 d2d1 e3c5 c3c4 c5d4 a3a4 d4e3 d1d3 e3d4 c2b1 e5e4 a4a5 d4e5 a5a3 e5d4 d3d1 e4e5 b1c2 d4e3 a3a5 e3c5 d1d5",
+  "level": 345
+ },
+ {
+  "code": "KBQNR/qbknr",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 57,
+  "winning_line": "e2e3 d4e3 d1e3 c4c3 e3d5 e5d5 d2c3 b4c3 c1e3 c5c4 b2c3 a5c3 e3c3 c4c3 e1e4 b5c4 e4e3 c3d2 e3e4 c4e2 a2a3 d2e1 c2c3 d5d1 e4d4 e2b5 c3c4 b5c4 d4c4 e1d2 c4d4 d2e1 d4a4 d1d2 a4c4 d2d5 a3a4 e1e2 c4e4 e2d1 e4d4 d5d4 a4a5 d4d2 a5c3 d1e2 b1c2 d2d5 a1b2 d5b5 c2b3 b5c5 c3c5 e2d3 b2c1 d3e4 c1d2",
+  "level": 346
+ },
+ {
+  "code": "BQKRN/kqnrb",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 59,
+  "winning_line": "d2d3 e4e3 d3c4 b5c4 e1d3 c5d3 e2d3 c4b5 d1e1 d5c5 c1d1 c5d5 b1c1 b5c5 e1e2 a4a3 b2a3 b4a3 c1b1 a5a4 b1b3 a4a5 d1c1 c5b5 b3a3 b5a4 a1b2 a4a3 b2a3 a5a4 a3b2 d5c5 c1d1 a4b5 d1e1 b5a4 e1d1 a4b5 d1e1 b5a4 a2a3 c5b5 b2c1 b5b1 e1d1 b1a1 e2e1 a1b1 d1e2 a4a5 c1d2 e3d2 e1b1 d2d1 e2d1 a5a4 b1b3 a4a5 b3b4",
+  "level": 347
+ },
+ {
+  "code": "NBKQR/brknq",
+  "beatable_vs_hard": true,
+  "try_index": 6,
+  "white_depth": 6,
+  "white_noise": 40,
+  "plies": 59,
+  "winning_line": "b2b3 a4b3 a2b3 c4c3 b1a2 c3d2 d1d2 d5c3 c1b2 e4e3 d2d3 e5d5 e1c1 c3e4 d3c4 d5c4 b3c4 e4c3 a2b3 c3e2 c1d1 e2c3 c4b5 c3b5 b3a2 b5c3 a1b3 c5d5 b3a5 c3a2 b2a2 d5e5 a5b3 e3e2 d1e1 e5e4 e1e2 e4d5 a2a1 d5c4 e2e5 c4c3 a1b1 c3c4 e5e4 c4d5 e4e2 d5c4 e2e4 c4d5 e4e2 d5c4 e2e5 c4c3 e5d5 c3c4 d5a5 c4c3 a5c5",
+  "level": 348
+ },
+ {
+  "code": "NKBQR/kqnrb",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 61,
+  "winning_line": "d2d3 e4e3 b2b3 c4c3 b3a4 b5a4 a1b3 a5b5 b1a1 c5b3 c2b3 a4a5 d1c2 b5c5 a1b1 c5b5 c1b2 b5c5 b1a1 c5b5 a1b1 b5c5 b1a1 c5b5 b2c1 b5c5 a1b1 c5b5 e1d1 b5c5 b1a1 c5b5 a1b1 b5c5 b1a1 c5b5 c2b1 c3c2 b1c2 d5c5 c2b2 c5c3 b2b1 b5c5 c1b2 c3b3 b1c2 b3c3 b2c3 d4c3 d3d4 e5d4 c2d3 b4b3 d3d4 c5b5 d4d5 b5b4 d5b3 b4c5 d1d5",
+  "level": 349
+ },
+ {
+  "code": "NKBRQ/qbnkr",
+  "beatable_vs_hard": true,
+  "try_index": 5,
+  "white_depth": 5,
+  "white_noise": 40,
+  "plies": 63,
+  "winning_line": "a2a3 b4a3 b2a3 d4d3 c1b2 e4e3 b2c3 e3d2 e1d2 c5e4 c3a5 e4d2 d1d2 e5e2 d2d1 e2e3 a5e1 d5e4 c2c3 e3e2 e1d2 e4d5 d2c1 d5e4 c1b2 e4d5 b1a2 d5e4 a2b1 e4d5 b1c1 d5e4 d1d2 e2e1 d2d1 e1e3 c1b1 e3e2 b1c1 d3d2 c1c2 e4e5 d1d2 e2e1 d2d1 e1e2 d1d2 e2e1 b2c1 e1e4 c2b1 e4e1 d2b2 e1d1 b2b5 e5e4 b5c5 e4d3 c5d5 d3e4 d5d1 e4e5 d1d4",
+  "level": 350
+ },
+ {
+  "code": "QKNBR/rqnkb",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 63,
+  "winning_line": "a2a3 b4b3 e2e3 b3c2 d1c2 d4d3 c2d1 e5c3 d2c3 d3d2 e1e2 d2c1 b1c1 c5d3 c1b1 d5e5 d1c2 b5c5 b1a2 c5b5 a1b1 b5c5 a2a1 c5b5 a1a2 b5c5 a2a1 c5b5 e2d2 b5c5 c2d3 c4d3 b1e1 a5b5 a1a2 b5b3 d2d1 c5c4 a2a1 b3b5 d1c1 c4b3 c1b1 b3c4 b1c1 c4b3 c1b1 b3c4 e1d2 c4b3 b1c1 b3c4 a1b1 c4b3 c3c4 b5c5 d2b4 c5c4 b4a5 b3b5 a5b5 c4c5 c1c5",
+  "level": 351
+ },
+ {
+  "code": "KBNRQ/qrnbk",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 63,
+  "winning_line": "d2d3 e4e3 d3c4 d5c4 c1d3 e5d5 d3c5 b5c5 c2c3 b4c3 e1c3 a5c3 b2c3 c4e2 d1d4 d5e5 d4e4 e5d5 e4e3 e2c4 b1e4 d5e5 a2a3 c4b5 a1b2 b5c4 b2c1 c4b5 c1d2 b5c4 d2e1 c4b5 e1d2 b5c4 d2e1 c4b5 e1d1 c5c3 e3c3 e5e4 c3c5 b5d3 d1c1 d3e2 c5a5 e2d3 a5a4 e4d5 a4d4 d5d4 a3a4 d3e4 a4a5 d4d3 a5c5 e4d5 c5d5 d3c3 c1b1 c3b4 b1c2 b4a3 d5c4",
+  "level": 352
+ },
+ {
+  "code": "KRQNB/rknqb",
+  "beatable_vs_hard": true,
+  "try_index": 6,
+  "white_depth": 6,
+  "white_noise": 40,
+  "plies": 63,
+  "winning_line": "a2a3 b4b3 d2d3 b3c2 c1c2 c4d3 e2d3 c5b3 c2b3 d5b3 b1c1 e4d3 e1a5 d3d2 a5d2 b3d5 d2b4 d4d3 a1b1 e5b2 c1c5 d5c5 b4c5 b2e5 c5b4 b5c4 d1b2 e5b2 b1b2 c4d5 b4d2 d5c4 d2c3 c4d5 b2a1 d5e4 a1b2 e4d5 b2b1 d5e4 c3a5 e4d5 a5d2 d5e4 b1b2 e4d5 b2c3 d5e4 d2c1 d3d2 c1d2 e4d5 d2e3 d5e4 e3c5 e4d5 c5d4 d5e4 d4c5 e4d5 c5d4 d5e4 c3c4",
+  "level": 353
+ },
+ {
+  "code": "RNQBK/bqknr",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 65,
+  "winning_line": "b2b3 a4a3 b3c4 b5c4 c2c3 d4c3 d1b3 c4d4 b3d5 c5d5 d2c3 b4c3 c1a3 a5b4 a3b3 d4c4 b3c2 e4e3 a2a3 b4a5 a1a2 d5c5 a2a1 e5d5 a3a4 d5d2 b1d2 c3d2 e1d1 c4c2 d1c2 c5b4 c2d3 b4b3 a1b1 b3a4 d3e3 a4a3 b1d1 a3b2 e3d3 b2a3 e2e3 a3b2 e3e4 a5c3 d1d2 b2b3 d2e2 c3e5 e2d2 b3a4 d3c4 a4a3 d2d5 a3b2 d5e5 b2c1 e5c5 c1d2 e4e5 d2c1 c4d3 c1d1 c5c4",
+  "level": 354
+ },
+ {
+  "code": "RNBKQ/nqbkr",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 65,
+  "winning_line": "a2a3 b4a3 b1a3 b5b4 a1b1 e4e3 d2e3 b4e1 d1e1 d5e4 e3d4 c5d4 c1d2 e5d5 d2a5 d5a5 c2c3 d4c5 a3c4 a5b5 b1d1 c5e3 c4e3 e4e3 d1d2 e3e4 d2d4 e4e5 d4a4 b5b2 a4b4 b2c2 b4b3 c2a2 b3b5 e5e4 b5b3 a2a1 e1d2 a1a2 d2e1 a2a1 e1d2 a1a2 d2d1 a2a1 d1c2 a1a2 c2d1 a2a1 d1c2 a1a2 b3b2 a2b2 c2b2 e4d5 e2e3 d5e4 c3c4 e4e3 c4c5 e3d2 c5c3 d2e2 b2c1",
+  "level": 355
+ },
+ {
+  "code": "RBNQK/qbnkr",
+  "beatable_vs_hard": true,
+  "try_index": 5,
+  "white_depth": 5,
+  "white_noise": 40,
+  "plies": 67,
+  "winning_line": "c2c3 d4d3 e2e3 a4a3 c3b4 a5b4 b2b3 c4c3 b1c2 d3c2 d1c2 c3d2 c2d2 c5d3 e1e2 b4d2 e2d2 d3b4 a1b1 b5d3 c1d3 e4d3 b1c1 e5e4 c1c3 b4a2 c3d3 d5e5 d2d1 e4b4 d1d2 a2c1 d2c1 a3a2 c1b2 e5e4 d3c3 b4b5 b2a1 b5a5 b3b4 a5b5 c3b3 e4d5 a1a2 d5e5 b3b2 e5d5 a2b3 d5e4 b2a2 e4e5 a2a5 e5d5 a5b5 d5e4 b3c2 e4e3 b5a5 e3d4 a5e5 d4e5 b4b5 e5d4 b5d3 d4e5 c2c1",
+  "level": 356
+ },
+ {
+  "code": "RKNBQ/rnkbq",
+  "beatable_vs_hard": true,
+  "try_index": 6,
+  "white_depth": 6,
+  "white_noise": 40,
+  "plies": 69,
+  "winning_line": "e2e3 a4a3 c2c3 b4c3 e3d4 e5d4 d2c3 d4e5 e1e3 b5d4 c1e2 a3b2 c3d4 e5d4 e3d4 c5b4 a2a3 a5a3 a1a3 b4b5 a3e3 c4c3 d4a4 b5c5 e3c3 d5c4 a4c2 e4e3 c2a4 c5d5 b1b2 c4e2 c3e3 e2d1 a4a5 d5c4 e3e4 c4d3 e4e5 d1e2 a5a1 e2d1 a1a2 d1b3 a2b3 d3d4 b3a2 d4e5 a2a4 e5d5 b2c2 d5c5 c2c3 c5d5 c3b2 d5c5 a4e4 c5b5 b2a3 b5c5 e4e2 c5d4 a3b3 d4c5 e2e3 c5d5 e3d3 d5e5 b3a2",
+  "level": 357
+ },
+ {
+  "code": "NRBKQ/nqkrb",
+  "beatable_vs_hard": true,
+  "try_index": 5,
+  "white_depth": 5,
+  "white_noise": 40,
+  "plies": 69,
+  "winning_line": "d2d3 e4e3 d3c4 c5c4 b2b3 c4c5 a2a3 a4b3 a3b4 b5b4 c2b3 b4e1 d1e1 c5b4 c1a3 b4a3 b3b4 a3a2 b1c1 a5b3 a1b3 d4d3 c1c5 e5c3 c5c3 d3d2 e1d1 a2a3 b4b5 d5b5 b3d4 a3b4 d4b5 b4b5 d1c2 d2d1 c2d1 b5a4 c3e3 a4b5 e3c3 b5a4 e2e3 a4b4 c3c2 b4a5 d1c1 a5b4 e3e4 b4a5 c2b2 a5a4 c1d2 a4a5 d2c3 a5a4 b2b3 a4a5 c3d3 a5a4 e4e5 a4b3 e5a1 b3b4 a1b2 b4a4 d3e2 a4a5 b2b3",
+  "level": 358
+ },
+ {
+  "code": "RQBKN/nbqkr",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 73,
+  "winning_line": "a2a3 b4b3 c2c3 e4e3 d2d3 c4d3 e1d3 b5d3 b1d3 e5e4 a1b1 a5c4 d1e1 c4e5 d3d1 d5c4 b1a1 d4c3 b2c3 c4c3 c1b2 c3b2 d1b1 b2c3 b1e4 b3b2 a1b1 c3b3 e4b4 c5b4 a3b4 b3b4 b1b2 b4c3 b2a2 c3b4 a2b2 b4c3 b2a2 c3b4 a2a1 a4a3 a1b1 b4a4 b1a1 e5c4 e1d1 a4b3 a1b1 c4b2 d1c1 a3a2 b1b2 b3a3 b2a2 a3a2 c1c2 a2a3 c2d3 a3b4 d3e3 b4c5 e3d3 c5b4 e2e3 b4c5 e3e4 c5b4 e4e5 b4a3 e5c3 a3a4 d3c4",
+  "level": 359
+ },
+ {
+  "code": "RQKNB/rbnqk",
+  "beatable_vs_hard": true,
+  "try_index": 1,
+  "white_depth": 4,
+  "white_noise": 0,
+  "plies": 75,
+  "winning_line": "a2a3 b4b3 c2c3 d4c3 d2c3 e4e3 d1e3 d5e4 e1d2 e4b1 c1b1 c5e4 d2e1 e4c5 e3d1 c5e4 b1c1 e4c5 a1b1 c5e4 d1e3 e4c5 e3d1 c5e4 d1e3 e4c5 c1d1 c5e4 b1c1 e4c5 c1b1 c5e4 b1c1 e4c5 c1a1 c5e4 a1b1 e4c5 e1d2 c5e4 d2e1 e4c5 e1d2 c5e4 d2c1 e4c5 b1a1 c5e4 a1b1 e4c5 b1a1 c5e4 d1e1 e4c5 e3d1 c5e4 a1b1 e4c5 c1e3 c5d3 e2d3 c4d3 b1c1 b5c4 e3d4 e5e4 d1e3 c4d5 e1d2 a5b5 c1e1 d5c4 e3d5 e4d5 e1e5",
+  "level": 360
+ },
+ {
+  "code": "KQBNR/qrnkb",
+  "beatable_vs_hard": true,
+  "try_index": 1,
+  "white_depth": 4,
+  "white_noise": 0,
+  "plies": 77,
+  "winning_line": "e2e3 d4d3 a2a3 d3c2 b1c2 b4b3 c2b1 c5d3 e1e2 b5c5 d1c3 e5c3 d2c3 d3c1 b1c1 d5e5 e2d2 a5b5 d2d4 c5d5 c1b1 d5d4 e3d4 e5d5 b1c1 b5a5 c1e3 a5b5 a1b1 b5a5 b1c1 a5b5 c1d1 b5a5 d1e2 a5b5 e2d1 b5a5 d1e2 a5b5 e2e1 b5a5 e1d2 a5b5 d2e1 b5a5 e1d2 a5b5 d2c1 b5a5 c1d1 a5b5 d1e2 b5a5 e2d1 a5b5 d1e2 b5a5 e2e1 a5b5 e3d2 b5a5 d2e3 a5b5 e3d2 b5a5 e1e2 a5b5 d2e1 e4e3 e2e3 b5c5 d4c5 d5c5 e1d2 c5b5 d2d5",
+  "level": 361
+ },
+ {
+  "code": "BRNQK/nqrkb",
+  "beatable_vs_hard": true,
+  "try_index": 6,
+  "white_depth": 6,
+  "white_noise": 40,
+  "plies": 77,
+  "winning_line": "c2c3 b4c3 d2c3 a4a3 c3d4 b5b4 d1d2 b4d2 e1d2 e5d4 b2a3 c4c3 d2c2 a5c4 b1b4 c4a3 c2b3 a3c4 b3c2 c5a5 a1c3 c4e3 c2b3 d4c3 b3c3 a5a3 c1b3 e3d1 c3c2 d1e3 c2b2 e3c2 b2c2 a3a2 c2c3 e4e3 c3d3 a2d2 b3d2 d5c5 b4c4 c5d5 d2b3 d5e5 c4a4 e5d5 a4a1 d5e5 a1a3 e5d5 b3c1 d5c5 a3b3 c5d5 b3c3 d5e5 d3e3 e5d5 c1b3 d5e5 e3d2 e5d5 d2d1 d5e4 c3c5 e4e3 b3a1 e3d4 a1b3 d4e3 d1c2 e3e2 b3c1 e2e3 c1b3 e3e4 c2d2",
+  "level": 362
+ },
+ {
+  "code": "RQKBN/bnkrq",
+  "beatable_vs_hard": true,
+  "try_index": 6,
+  "white_depth": 6,
+  "white_noise": 40,
+  "plies": 81,
+  "winning_line": "a2a3 e4e3 a3b4 a5b4 e1d3 c4d3 c2d3 e3d2 c1c2 b5c3 b2c3 d4c3 b1a2 d5d4 a2a4 d4d5 c2b3 c5d4 a4b4 d4e3 b4e4 e5e4 d3e4 e3e4 b3c4 c3c2 d1c2 e4e5 e2e3 d2d1 c2d1 d5d2 c4c3 d2d5 a1b1 d5c5 c3d3 c5d5 d3c4 d5d2 c4c3 d2d5 d1c2 d5c5 c3d3 e5d5 b1b3 c5a5 d3e2 a5c5 c2d3 d5e5 e2d1 c5a5 d1d2 a5c5 b3a3 e5d5 a3a4 d5e5 e3e4 c5d5 e4d5 e5d5 d2c3 d5e5 c3b2 e5d5 b2c3 d5e5 a4a3 e5d5 c3d2 d5e5 a3a1 e5d5 d2c3 d5e5 a1a4 e5d5 a4a5",
+  "level": 363
+ },
+ {
+  "code": "KQNRB/nkbqr",
+  "beatable_vs_hard": true,
+  "try_index": 6,
+  "white_depth": 6,
+  "white_noise": 40,
+  "plies": 83,
+  "winning_line": "c2c3 b4b3 a2b3 a4b3 d2d3 e4d3 e2d3 c4d3 b1d3 d5c4 d3c4 a5c4 c1b3 d4d3 b3d4 b5a5 b2b3 e5e1 b3b4 c5b4 c3b4 a5b4 d1e1 d3d2 e1b1 b4c3 d4b3 c4e3 b3d2 c3d2 b1b2 d2e1 a1b1 e3c4 b2b4 c4d2 b1c1 e1e2 b4b2 e2d3 b2d2 d3e4 d2b2 e4d5 b2c2 d5e4 c1d1 e4d3 c2c5 d3d4 c5c1 d4d3 c1c2 d3e4 d1e2 e4d4 e2d2 d4e5 d2e3 e5d5 e3d3 d5e5 d3c4 e5e4 c2b2 e4e3 b2a2 e3e4 a2a5 e4e3 a5d5 e3e4 d5b5 e4e3 b5b2 e3e4 b2b4 e4e3 b4b2 e3e4 b2b3 e4e5 b3e3",
+  "level": 364
+ },
+ {
+  "code": "RQBNK/nqrkb",
+  "beatable_vs_hard": true,
+  "try_index": 2,
+  "white_depth": 6,
+  "white_noise": 0,
+  "plies": 105,
+  "winning_line": "a2a3 b4b3 c2c3 e4e3 d1e3 d4e3 d2e3 e5c3 b2c3 b3b2 c1b2 d5e5 a1a2 a5b3 e3e4 b5a5 e2e3 a5b5 b1c2 b5a5 e1d1 a5b5 d1e2 b5a5 c2b1 a5b5 b1c2 b5a5 c2b1 a5b5 b1d1 b5a5 d1c2 a5b5 c2d1 b5a5 d1c2 a5b5 c2b1 b5a5 e2e1 a5b5 b1c2 b5a5 e1d1 a5b5 c2e2 b5a5 d1e1 e5e4 e2c2 e4d5 e1d1 c5b5 d1e2 b5c5 a2a1 c5b5 a1d1 d5e5 e3e4 b5c5 d1d2 a5b5 d2d4 b5a5 e2d1 a5b5 d1e2 b5a5 e2d1 a5b5 d1e1 b5a5 e1e2 a5b5 c2d1 b5a5 d1c2 a5b5 c2d1 b5a5 d1b1 a5b5 e2e3 b3d2 e3d2 b5b3 b1c2 b3a2 b2c1 a2b3 c2b3 a4b3 a3a4 b3b2 c1b2 c5a5 d4c4 a5d5 e4d5 e5d5 a4a5 d5c4 d2c2",
+  "level": 365
+ }
+]
