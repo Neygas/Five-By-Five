@@ -65,6 +65,7 @@ h1{font-size:44px;line-height:1;margin:0;font-weight:700;letter-spacing:-.5px}
 .w .b{fill:var(--pw);stroke:var(--pb)}.k .b{fill:var(--pb);stroke:var(--pw)}
 .w .x{stroke:var(--pb);fill:none}.k .x{stroke:var(--pw);fill:none}
 .w .y{fill:var(--pb);stroke:none}.k .y{fill:var(--pw);stroke:none}
+.w .f{fill:var(--pw);stroke:none}.k .f{fill:var(--pb);stroke:none}
 .w .t{fill:var(--pb)}.k .t{fill:var(--pw)}.t{font:700 15px Rubik,system-ui,sans-serif;stroke:none}
 .ctl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:auto;padding-top:8px}
 .tool{min-height:64px;border-radius:14px;border:0;background:var(--pw);color:var(--pb);font:500 15px Rubik,system-ui,sans-serif;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;box-shadow:0 5px 0 rgba(0,0,0,.2)}
@@ -90,6 +91,7 @@ h1{font-size:44px;line-height:1;margin:0;font-weight:700;letter-spacing:-.5px}
 .pv{width:100%;max-width:300px;margin:0 auto;border-radius:12px;box-shadow:0 10px 0 rgba(0,0,0,.18)}
 .pv .sq{cursor:default}
 .opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+#sets{grid-template-columns:repeat(2,minmax(0,1fr))}
 .opt{border:3px solid transparent;border-radius:14px;padding:8px 6px 6px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;font:500 14px Rubik,system-ui,sans-serif;line-height:1.2}
 .opt[aria-checked=true]{border-color:var(--win)}
 .sw{background:var(--bg);color:var(--ink)}
@@ -296,7 +298,11 @@ N:'<path class="b" d="M13 31l2-10-4-3 3-7 5-5h4c6 3 6 14 4 25z"/><circle class="
 Q:'<path class="b" d="M11 31 8 11l6 8 6-13 6 13 6-8-3 20z"/><circle class="b" cx="8" cy="10" r="2"/><circle class="b" cx="20" cy="5.5" r="2"/><circle class="b" cx="32" cy="10" r="2"/>',
 K:'<path class="b" d="M11 31l1-16h16l1 16z"/><path class="b" d="M18 2h4v4h4v4h-4v5h-4v-5h-4V6h4z"/>'};
 const base='<rect class="b" x="8" y="31" width="24" height="5" rx="2"/>';
-// Piece sets, all drawn for this game. Classic: shapes on a plinth. Pebble: soft rounded shapes. Letters: round tokens with the piece letter.
+// Piece sets, all drawn for this game. Classic: shapes on a plinth. Pebble: soft rounded shapes. Pixel: chunky 16 by 16 pixel art. Letters: round tokens with the piece letter.
+const PIX={P:["", "", "", "......xxxx", ".....x####x", ".....x####x", ".....x####x", "......xxxx", ".....x####x", "......x##x", "......x##x", ".....x####x", "....x######x", "...x########x", "...xxxxxxxxxx", ""],R:["", "..xxx.xxxx.xxx", "..x#x.x##x.x#x", "..x#xxx##xxx#x", "..x##########x", "..xxxxxxxxxxxx", "...x########x", "...x########x", "...x########x", "...x########x", "...x########x", "...x########x", "..xxxxxxxxxxxx", "..x##########x", "..xxxxxxxxxxxx", ""],B:["", ".......xx", "......x##x", ".....x##x#x", "....x##x###x", "....x#x####x", "....x######x", ".....x####x", "......xxxx", ".....x####x", "......x##x", "......x##x", "....xx####xx", "...x########x", "...xxxxxxxxxx", ""],N:["", ".......xx", "......x#xxx", ".....x######x", "....x##x#####x", "...x#########x", "..x##########x", "..x###xx#####x", "...xxx.x#####x", "......x#####x", ".....x######x", ".....x######x", "....xx######xx", "...x##########x", "...xxxxxxxxxxxx", ""],Q:["", "..x....xx....x", ".x#x..x##x..x#x", "..x....xx....x", "..xx..x##x..xx", "..x#x.x##x.x#x", "..x##x####x##x", "..x##########x", "...x########x", "...x########x", "....x######x", "....xxxxxxxx", "....x######x", "...x########x", "...xxxxxxxxxx", ""],K:[".......xx", "......x##x", ".....xx##xx", ".....x####x", ".....xx##xx", "......x##x", "...xxxxxxxxxx", "..x##########x", "..x##########x", "...x########x", "...x########x", "....x######x", "....xxxxxxxx", "...x########x", "..x##########x", "..xxxxxxxxxxxx"]};
+// Pixel set: each piece is a 16 by 16 grid, x = outline pixel, # = body pixel.
+const pixPath=(rows,ch)=>{let d='';rows.forEach((row,y)=>{for(let x=0;x<row.length;x++)if(row[x]===ch)d+=`M${x*2.5} ${y*2.5+1}h2.5v2.5h-2.5z`;});return d};
+const PIXC={};for(const t in PIX)PIXC[t]=`<g shape-rendering="crispEdges"><path class="f" d="${pixPath(PIX[t],'#')}"/><path class="y" d="${pixPath(PIX[t],'x')}"/></g>`;
 const SETS={
 classic:{name:'Classic',sw:1.8,get:t=>SVG[t]+base},
 pebble:{name:'Pebble',sw:1.8,get:t=>({
@@ -306,6 +312,7 @@ B:'<path class="b" d="M20 5c6.5 6.5 10.5 12.5 10.5 18a10.5 10.5 0 0 1-21 0C9.5 1
 N:'<path class="b" d="M11.5 33.5V22A14 14 0 0 1 25.5 8h3v25.5z"/><circle class="y" cx="21.5" cy="15.5" r="2"/>',
 Q:'<circle class="b" cx="20" cy="23.5" r="10"/><circle class="b" cx="11" cy="11" r="3"/><circle class="b" cx="20" cy="7.5" r="3"/><circle class="b" cx="29" cy="11" r="3"/>',
 K:'<rect class="b" x="10" y="15" width="20" height="19" rx="6.5"/><path class="b" d="M18 3.5h4v4h4v4h-4v3.5h-4V11.5h-4v-4h4z"/>'})[t]},
+pixel:{name:'Pixel',sw:0,get:t=>PIXC[t]},
 letters:{name:'Letters',sw:1.6,get:t=>`<circle class="b" cx="20" cy="20" r="15.5"/><circle class="x" cx="20" cy="20" r="12" stroke-width="1"/><text class="t" x="20" y="25.4" text-anchor="middle">${t}</text>`}};
 const NAME={K:'king',Q:'queen',R:'rook',B:'bishop',N:'knight',P:'pawn'};
 let pset='classic';
