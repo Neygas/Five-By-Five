@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Five by Five</title>
+<meta name="claude:search" content="A playable prototype of a 5x5 chess game against the computer. Each side has a king, queen, rook, bishop, knight and five pawns; every puzzle starts in the normal layout with the back rank pieces shuffled, and you try to checkmate the computer before it mates you. Tap a piece, then a square. Looks like a compact mobile puzzle app with a cobalt ground and a sand coloured board, similar to minichess or a shuffled chess variant.">
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#2a44c9"><link rel="apple-touch-icon" href="icons/icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: playful but tidy, a pocket puzzle app
+   IDEA: a travel chess set, the board is the whole screen
+   PICTURE: the 5x5 board with original geometric pieces
+   COLOUR and TYPE: cobalt ground, sand and slate squares, coral accent; Rubik
+   LAYOUT: one column, title, board, status, controls, puzzle strip */
+:root{color-scheme:light dark;--bg:light-dark(#2a44c9,#121a4a);--panel:light-dark(#3651d6,#1b2560);--ink:#fff;--soft:light-dark(#d9defa,#aab3e6);
+--lt:#f1e9d8;--dk:#8c97c9;--acc:#ff5a3c;--win:#ffd23f;--pw:#fffaf0;--pb:#1b1d2e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Rubik,system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+main{max-width:520px;margin:0 auto;padding:20px 16px 40px;display:flex;flex-direction:column;gap:16px}
+header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+h1{font-size:32px;line-height:1.05;margin:0;font-weight:700}
+.tag{color:var(--soft);font-size:15px}
+.board{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:repeat(5,minmax(0,1fr));aspect-ratio:1;border-radius:14px;overflow:hidden;box-shadow:0 14px 0 rgba(0,0,0,.18),0 24px 40px rgba(0,0,0,.25);touch-action:manipulation}
+.sq{aspect-ratio:1;position:relative;border:0;padding:0;margin:0;cursor:pointer;display:grid;place-items:center;font:inherit}
+.sq.l{background:var(--lt)}.sq.d{background:var(--dk)}
+.sq:focus-visible{outline:3px solid var(--win);outline-offset:-3px;z-index:2}
+.sq.last::before{content:"";position:absolute;inset:0;background:rgba(255,210,63,.42)}
+.sq.sel::before{content:"";position:absolute;inset:0;background:rgba(255,90,60,.55)}
+.sq.hint::before{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 5px var(--win)}
+.sq.chk::before{content:"";position:absolute;inset:0;background:radial-gradient(circle,rgba(255,40,40,.85) 0,rgba(255,40,40,0) 70%)}
+.sq.tgt::after{content:"";position:absolute;inset:18%;border-radius:50%;border:5px dashed var(--win)}
+.sq .dot{position:absolute;width:26%;height:26%;border-radius:50%;background:rgba(27,29,46,.35)}
+.sq .ring{position:absolute;inset:6%;border-radius:50%;border:5px solid rgba(27,29,46,.35)}
+.sq svg{position:relative;width:84%;height:84%;filter:drop-shadow(0 3px 0 rgba(0,0,0,.2));transition:transform .15s}
+.sq.sel svg{transform:translateY(-4px)}
+.co{position:absolute;font-size:13px;font-weight:500;color:rgba(27,29,46,.55);line-height:1}
+.co.f{right:4px;bottom:3px}.co.r{left:4px;top:3px}
+.w .b{fill:var(--pw);stroke:var(--pb)}.k .b{fill:var(--pb);stroke:var(--pw)}
+.w .x{stroke:var(--pb);fill:none}.k .x{stroke:var(--pw);fill:none}
+.status{background:var(--panel);border-radius:12px;padding:14px 16px;min-height:76px}
+.status b{display:block;font-size:20px;line-height:1.2}
+.status span{color:var(--soft)}
+.status.won{background:var(--win);color:var(--pb)}.status.won span{color:#4a4020}
+.status.bad{background:var(--acc)}.status.bad span{color:#fff}
+.ctl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+button.btn{min-height:48px;border-radius:10px;border:0;background:var(--pw);color:var(--pb);font:500 15px Rubik,system-ui,sans-serif;cursor:pointer;padding:0 2px}
+button.btn:disabled{opacity:.45;cursor:default}
+button.btn:focus-visible,.chip:focus-visible{outline:3px solid var(--win);outline-offset:2px}
+.strip{display:flex;flex-wrap:wrap;gap:6px}
+.chip{width:44px;height:44px;border-radius:10px;border:2px solid var(--soft);background:transparent;color:var(--ink);font:500 15px Rubik,system-ui,sans-serif;cursor:pointer}
+.chip.on{background:var(--pw);color:var(--pb);border-color:var(--pw)}
+.chip.ok{border-color:var(--win);box-shadow:inset 0 -5px 0 var(--win)}
+h2{font-size:17px;margin:4px 0 0;font-weight:500}
+.lvl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.chip2{min-height:44px;border-radius:10px;border:2px solid var(--soft);background:transparent;color:var(--ink);font:500 15px Rubik,system-ui,sans-serif;cursor:pointer}.chip2.on{background:var(--pw);color:var(--pb);border-color:var(--pw)}.chip2:focus-visible{outline:3px solid var(--win);outline-offset:2px}
+.status.lost{background:var(--pb)}
+.note{color:var(--soft);font-size:14px;margin:0}
+@media(prefers-reduced-motion:reduce){.sq svg{transition:none}}
+</style></head><body>
+<main>
+<header><h1>Five by Five</h1><span class="tag">Shuffled 5x5 chess against the computer</span></header>
+<div class="board" id="bd" role="grid" aria-label="Chess board"></div>
+<div class="status" id="st" aria-live="polite"><b>Loading</b><span></span></div>
+<div class="ctl">
+<button class="btn" id="prev" aria-label="Previous level">Prev</button><button class="btn" id="reset">Restart</button><button class="btn" id="hint">Hint</button>
+<button class="btn" id="undo">Undo</button><button class="btn" id="next" aria-label="Next level">Next</button>
+</div>
+<div class="lvl" role="radiogroup" aria-label="Computer strength"><button class="chip2" data-l="0">Easy</button><button class="chip2" data-l="1">Normal</button><button class="chip2" data-l="2">Hard</button></div>
+<h2>Levels <span id="cnt" class="tag"></span></h2>
+<div class="strip" id="strip"></div>
+<p class="note">Prototype. You play white (light pieces, moving up) and move first. Each level keeps pawns on ranks 2 and 4 and shuffles the pieces on ranks 1 and 5, separately for each side. Hint shows a strong move for you (yellow outline on the piece, dashed circle on the target). Rules used here: pawns move one square, no castling or en passant, pawns promote to a queen. You win by checkmate, or when black has no legal move at all (stalemate). You lose if you are checkmated, if you have no legal move, when the same position appears three times, or when you can no longer checkmate (only your king left, or a lone bishop or knight against a bare king). A yellow bar under a level number means you beat the computer on that level.</p>
+</main>
+<script>
+{
+// 5x5 chess engine. Board: array of 25, index = r*5+f, r=0 is rank 1 (white side).
+// Uppercase = white (player), lowercase = black. No castling, no en passant, no double pawn step.
+const E = (() => {
+  const isW = p => p && p === p.toUpperCase();
+  const side = p => (p ? (isW(p) ? 'w' : 'b') : null);
+  const inB = (f, r) => f >= 0 && f < 5 && r >= 0 && r < 5;
+  const DIAG = [[1,1],[1,-1],[-1,1],[-1,-1]], ORTH = [[1,0],[-1,0],[0,1],[0,-1]];
+  const KN = [[1,2],[2,1],[-1,2],[-2,1],[1,-2],[2,-1],[-1,-2],[-2,-1]];
+  const ALL = DIAG.concat(ORTH);
+
+  function pseudo(b, c) {
+    const out = [];
+    for (let s = 0; s < 25; s++) {
+      const p = b[s]; if (!p || side(p) !== c) continue;
+      const f = s % 5, r = (s / 5) | 0, t = p.toUpperCase();
+      const add = (tf, tr) => {
+        const d = tr * 5 + tf, q = b[d];
+        if (q && side(q) === c) return false;
+        out.push({ from: s, to: d, promo: t === 'P' && (tr === 4 || tr === 0) ? (c === 'w' ? 'Q' : 'q') : null });
+        return !q;
+      };
+      if (t === 'P') {
+        const dir = c === 'w' ? 1 : -1, nr = r + dir;
+        if (inB(f, nr) && !b[nr * 5 + f]) add(f, nr);
+        for (const df of [-1, 1]) if (inB(f + df, nr)) { const q = b[nr * 5 + f + df]; if (q && side(q) !== c) add(f + df, nr); }
+      } else if (t === 'N' || t === 'K') {
+        for (const [df, dr] of t === 'N' ? KN : ALL) if (inB(f + df, r + dr)) add(f + df, r + dr);
+      } else {
+        const dirs = t === 'B' ? DIAG : t === 'R' ? ORTH : ALL;
+        for (const [df, dr] of dirs) { let nf = f + df, nr = r + dr; while (inB(nf, nr) && add(nf, nr)) { nf += df; nr += dr; } }
+      }
+    }
+    return out;
+  }
+  function apply(b, m) { const n = b.slice(); n[m.to] = m.promo || n[m.from]; n[m.from] = ''; return n; }
+  function kingSq(b, c) { return b.indexOf(c === 'w' ? 'K' : 'k'); }
+  function attacked(b, s, by) { return pseudo(b, by).some(m => m.to === s); }
+  function inCheck(b, c) { const k = kingSq(b, c); return k >= 0 && attacked(b, k, c === 'w' ? 'b' : 'w'); }
+  function legal(b, c) { return pseudo(b, c).filter(m => !inCheck(apply(b, m), c)); }
+  function status(b, c) { // for side to move c
+    if (legal(b, c).length) return 'play';
+    return inCheck(b, c) ? 'mate' : 'stalemate';
+  }
+  // Can white (to move) force mate within n white moves?
+  function mateIn(b, n) {
+    if (n <= 0) return false;
+    for (const m of legal(b, 'w')) if (forced(apply(b, m), n - 1)) return true;
+    return false;
+  }
+  // Black to move; does white still force mate with n more white moves?
+  function forced(b, n) {
+    const rs = legal(b, 'b');
+    if (!rs.length) return inCheck(b, 'b');
+    if (n <= 0) return false;
+    return rs.every(r => mateIn(apply(b, r), n));
+  }
+  // Fewest white moves to mate (<= max) or Infinity
+  function dist(b, max) { for (let n = 1; n <= max; n++) if (mateIn(b, n)) return n; return Infinity; }
+  // Black's best defence: the reply that delays mate longest (within cap)
+  function bestReply(b, cap) {
+    const rs = legal(b, 'b'); let best = null, bd = -1;
+    for (const r of rs) { const d = dist(apply(b, r), cap); const v = d === Infinity ? 99 : d; if (v > bd) { bd = v; best = r; } }
+    return best;
+  }
+  function keys(b, n) { return legal(b, 'w').filter(m => forced(apply(b, m), n - 1)); }
+
+  const VAL = { P: 100, N: 300, B: 320, R: 500, Q: 900, K: 0 };
+  const CENTER = [0,1,2,1,0, 1,3,4,3,1, 2,4,6,4,2, 1,3,4,3,1, 0,1,2,1,0];
+  function evalW(b) { // score from white's view
+    let v = 0;
+    for (let s = 0; s < 25; s++) { const p = b[s]; if (!p) continue;
+      const t = p.toUpperCase(), w = p === t, r = (s / 5) | 0;
+      let x = VAL[t] + (t === 'K' ? 0 : CENTER[s] * 3);
+      if (t === 'P') x += (w ? r - 1 : 3 - r) * 12;
+      v += w ? x : -x; }
+    return v;
+  }
+  function order(b, ms) { return ms.map(m => [m, (b[m.to] ? VAL[b[m.to].toUpperCase()] * 10 - VAL[b[m.from].toUpperCase()] : 0) + (m.promo ? 800 : 0)]).sort((a, c) => c[1] - a[1]).map(a => a[0]); }
+  function nega(b, c, d, a, be, ply, stats) {
+    stats.n++;
+    const ms = legal(b, c);
+    if (!ms.length) return -100000 + ply; // no legal moves loses: checkmate or stalemate, for either side
+    if (d <= 0) { const e = evalW(b); return c === 'w' ? e : -e; }
+    const o = c === 'w' ? 'b' : 'w';
+    let best = -Infinity;
+    for (const m of order(b, ms)) {
+      const v = -nega(apply(b, m), o, d - 1, -be, -a, ply + 1, stats);
+      if (v > best) best = v; if (v > a) a = v; if (a >= be) break;
+    }
+    return best;
+  }
+  // Pick a move for side c. depth in plies; noise adds randomness for easy play.
+  function think(b, c, depth, noise, avoid) {
+    const o = c === 'w' ? 'b' : 'w', stats = { n: 0 };
+    let scored = order(b, legal(b, c)).map(m => {
+      const nb = apply(b, m);
+      let v = -nega(nb, o, depth - 1, -Infinity, Infinity, 1, stats);
+      if (avoid) { const a = avoid(nb); if (a === 'loss') v = -99999; else if (a === 'win') v = 99999; }
+      return { m, v: v + (noise ? Math.random() * noise : 0) };
+    });
+    scored.sort((x, y) => y.v - x.v);
+    return scored.length ? scored[0].m : null;
+  }
+  return { think, evalW, legal, apply, inCheck, status, mateIn, forced, dist, bestReply, keys, side };
+})();
+
+
+const PUZ=["RNBQK/rnbqk","KRBNQ/rkqbn","NKQBR/qnbrk","KBNQR/knrbq","KRNBQ/brkqn","QNBKR/bkqrn","QKRNB/qkrnb","RKBNQ/brnqk","KBQRN/kqbrn","QRNKB/qnkbr","NBKQR/bnrkq","NRQBK/knbrq","RBKNQ/nrqkb","NRBQK/qrknb","QRNKB/bnrkq","QNRKB/nbkqr","QBKNR/krqnb","KBRNQ/qnbrk","RQNKB/nqrkb","BKRQN/nbrkq"];
+const SVG={
+P:'<circle class="b" cx="20" cy="13" r="6"/><path class="b" d="M14 31 17 20h6l3 11z"/>',
+R:'<path class="b" d="M13 31l1-17h12l1 17z"/><path class="b" d="M11 14V7h4v3h3V7h4v3h3V7h4v7z"/>',
+B:'<path class="b" d="M20 5c7 7 7 17 4 26h-8c-3-9-3-19 4-26z"/><path class="x" d="M18 16l5-5"/>',
+N:'<path class="b" d="M13 31l2-10-4-3 3-7 5-5h4c6 3 6 14 4 25z"/><circle class="x" cx="19" cy="12" r="1.3"/>',
+Q:'<path class="b" d="M11 31 8 11l6 8 6-13 6 13 6-8-3 20z"/><circle class="b" cx="8" cy="10" r="2"/><circle class="b" cx="20" cy="5.5" r="2"/><circle class="b" cx="32" cy="10" r="2"/>',
+K:'<path class="b" d="M11 31l1-16h16l1 16z"/><path class="b" d="M18 2h4v4h4v4h-4v5h-4v-5h-4V6h4z"/>'};
+const base='<rect class="b" x="8" y="31" width="24" height="5" rx="2"/>';
+const NAME={K:'king',Q:'queen',R:'rook',B:'bishop',N:'knight',P:'pawn'};
+const pieceSvg=p=>{const W=p===p.toUpperCase(),t=p.toUpperCase();return `<svg viewBox="0 0 40 40" class="${W?'w':'k'}" aria-hidden="true"><g stroke-width="1.8" stroke-linejoin="round">${SVG[t]}${base}</g></svg>`};
+const $=id=>document.getElementById(id);
+const LV=[{d:2,n:150,name:'Easy'},{d:3,n:25,name:'Normal'},{d:5,n:0,name:'Hard'}];
+let solved=new Set(),lvl=1,idx=0;
+try{solved=new Set(JSON.parse(localStorage.getItem('fxf-won')||'[]'));lvl=+(localStorage.getItem('fxf-lvl')??1)||0;idx=Math.min(PUZ.length-1,+localStorage.getItem('fxf-idx')||0)}catch(e){}
+const store=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+let b,hint=null,sel=null,last=null,busy=false,state='play',msg=['',''],hist=[],reps={};
+const sqName=s=>'abcde'[s%5]+(((s/5)|0)+1);
+const NM=p=>NAME[p.toUpperCase()];
+const key=(bd,c)=>bd.join()+c;
+function load(i){idx=(i+PUZ.length)%PUZ.length;store('fxf-idx',idx);
+  const [pw,pb=pw.toLowerCase()]=PUZ[idx].split('/');b=Array(25).fill('');for(let f=0;f<5;f++){b[f]=pw[f];b[5+f]='P';b[15+f]='p';b[20+f]=pb[f];}
+  sel=null;last=null;hint=null;busy=false;state='play';hist=[];reps={};reps[key(b,'w')]=1;
+  msg=[`Level ${idx+1}: your move`,'Checkmate the black king before the computer mates yours.'];render();}
+function over(c){ // check game end with side c to move; returns true if ended
+  const st=E.status(b,c);
+  if(st==='mate'){state=c==='b'?'won':'lost';if(c==='b'){solved.add(idx);store('fxf-won',JSON.stringify([...solved]));}
+    msg=c==='b'?['Checkmate, you win',`Solved on ${LV[lvl].name}. Tap Next for the next level.`]:['Checkmate, computer wins','Tap Restart to try this level again, or Undo.'];return true;}
+  if(st==='stalemate'){if(c==='b'){state='won';solved.add(idx);store('fxf-won',JSON.stringify([...solved]));msg=['Stalemate, you win',`Black has no legal move left. Solved on ${LV[lvl].name}. Tap Next for the next level.`];}else{state='lost';msg=['Stalemate, you lose','You have no legal move left. Tap Restart or Undo.'];}return true;}
+  if((reps[key(b,c)]||0)>=3){state='lost';msg=['Repetition, you lose','The same position appeared three times. Tap Restart or Undo.'];return true;}
+  const wm=b.filter(p=>p&&p!=='K'&&p===p.toUpperCase()),bm=b.filter(p=>p&&p!=='k'&&p===p.toLowerCase());
+  if(!wm.length||(wm.length===1&&'BN'.includes(wm[0])&&!bm.length)){state='lost';msg=['Mate is impossible, you lose',(wm.length?'A lone '+NAME[wm[0]]+' cannot checkmate a bare king.':'You have only your king left, so you can never checkmate.')+' Tap Restart or Undo.'];return true;}
+  return false;}
+function render(){
+  const moves=sel!==null?E.legal(b,'w').filter(m=>m.from===sel):[];
+  const chk=E.inCheck(b,'b')?b.indexOf('k'):E.inCheck(b,'w')?b.indexOf('K'):-1;
+  let h='';for(let r=4;r>=0;r--)for(let f=0;f<5;f++){const s=r*5+f,p=b[s],tgt=moves.some(m=>m.to===s);
+    const cls=['sq',(r+f)%2?'l':'d',s===sel?'sel':'',last&&(last.from===s||last.to===s)?'last':'',s===chk?'chk':'',hint&&hint.from===s?'hint':'',hint&&hint.to===s?'hint tgt':''].join(' ');
+    const lab=sqName(s)+(p?' '+(p===p.toUpperCase()?'white ':'black ')+NM(p):'');
+    h+=`<button class="${cls}" data-s="${s}" role="gridcell" aria-label="${lab}">${p?pieceSvg(p):''}${tgt?(p?'<i class="ring"></i>':'<i class="dot"></i>'):''}${f===4?`<span class="co r" style="left:auto;right:4px">${r+1}</span>`:''}${r===0?`<span class="co f" style="right:auto;left:4px">${'abcde'[f]}</span>`:''}</button>`;}
+  $('bd').innerHTML=h;
+  const st=$('st');st.className='status'+({won:' won',lost:' lost',draw:''}[state]||'');st.querySelector('b').textContent=msg[0];st.querySelector('span').textContent=msg[1];
+  $('strip').innerHTML=PUZ.map((p,i)=>`<button class="chip${i===idx?' on':''}${solved.has(i)?' ok':''}" data-i="${i}" aria-label="Level ${i+1}, white ${p.split('/')[0].split('').map(x=>NAME[x]).join(' ')}${solved.has(i)?', won':''}">${i+1}</button>`).join('');
+  document.querySelectorAll('.chip2').forEach(c=>{const on=+c.dataset.l===lvl;c.classList.toggle('on',on);c.setAttribute('aria-checked',on)});
+  $('undo').disabled=busy||!hist.length;$('hint').disabled=busy||state!=='play';$('cnt').textContent=`${solved.size} of ${PUZ.length} won`;
+}
+function tap(s){
+  if(busy||state!=='play')return;
+  const p=b[s];
+  if(sel!==null){const m=E.legal(b,'w').find(m=>m.from===sel&&m.to===s);if(m){move(m);return;}}
+  hint=null;
+  sel=p&&p===p.toUpperCase()&&E.legal(b,'w').some(m=>m.from===s)?(sel===s?null:s):null;render();
+}
+const desc=(m,bd)=>`${NM(bd[m.from])} ${sqName(m.from)} to ${sqName(m.to)}${bd[m.to]?', takes '+NM(bd[m.to]):''}${m.promo?', promotes':''}`;
+function move(m){
+  hist.push({b:b.slice(),last,reps:{...reps}});
+  const d=desc(m,b);b=E.apply(b,m);last=m;sel=null;hint=null;reps[key(b,'b')]=(reps[key(b,'b')]||0)+1;
+  if(over('b')){render();return;}
+  busy=true;msg=['Black is thinking',`You played ${d}.`];render();
+  const wait=350+Math.random()*550+(Math.random()<.1?400:0),t0=performance.now();
+  setTimeout(()=>{const L=LV[lvl];
+    const r=E.think(b,'b',L.d,L.n,nb=>reps[key(nb,'w')]>=2?'win':null);
+    setTimeout(()=>blackMoves(r),Math.max(0,wait-(performance.now()-t0)));},40);
+}
+function blackMoves(r){{
+    const d2=desc(r,b);b=E.apply(b,r);last=r;busy=false;reps[key(b,'w')]=(reps[key(b,'w')]||0)+1;
+    if(!over('w'))msg=[E.inCheck(b,'w')?'Check, your move':'Your move',`Black played ${d2}.`];render();}}
+$('bd').addEventListener('click',e=>{const t=e.target.closest('.sq');if(t)tap(+t.dataset.s)});
+$('strip').addEventListener('click',e=>{const t=e.target.closest('.chip');if(t)load(+t.dataset.i)});
+document.querySelector('.lvl').addEventListener('click',e=>{const t=e.target.closest('.chip2');if(t){lvl=+t.dataset.l;store('fxf-lvl',lvl);render();}});
+$('prev').onclick=()=>load(idx-1);$('next').onclick=()=>load(idx+1);$('reset').onclick=()=>load(idx);
+$('hint').onclick=()=>{if(busy||state!=='play')return;$('hint').disabled=true;msg=['Finding a good move','One moment.'];render();setTimeout(()=>{const m=E.think(b,'w',4,0,nb=>reps[key(nb,'b')]>=2?'loss':null);if(!m)return;hint=m;sel=null;msg=['Hint',`Move your ${NM(b[m.from])} from ${sqName(m.from)} to ${sqName(m.to)}.`];render();},40);};
+$('undo').onclick=()=>{if(busy||!hist.length)return;const h=hist.pop();b=h.b;last=h.last;reps=h.reps;sel=null;hint=null;state='play';msg=['Your move','Last move pair taken back.'];render();};
+load(idx);
+}
+</script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('sw.js').catch(()=>{})}</script>
+</body></html>
