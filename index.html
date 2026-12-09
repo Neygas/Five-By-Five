@@ -1,27 +1,45 @@
 <!DOCTYPE html>
 <html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Five by Five</title>
-<meta name="claude:search" content="A playable prototype of a 5x5 chess game against the computer. Each side has a king, queen, rook, bishop, knight and five pawns; every puzzle starts in the normal layout with the back rank pieces shuffled, and you try to checkmate the computer before it mates you. Tap a piece, then a square. Looks like a compact mobile puzzle app with a cobalt ground and a sand coloured board, similar to minichess or a shuffled chess variant.">
+<meta name="claude:search" content="Five by Five, a 5x5 chess puzzle game against the computer. Home screen with Play or Continue, level select and customize; settings for difficulty and a how to play page. Each side has a king, queen, rook, bishop, knight and five pawns; the back rank pieces are shuffled per level and you win by checkmating the computer. Cobalt ground, sand coloured board, confetti on a win.">
 <link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#2a44c9"><link rel="apple-touch-icon" href="icons/icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE: playful but tidy, a pocket puzzle app
    IDEA: a travel chess set, the board is the whole screen
-   PICTURE: the 5x5 board with original geometric pieces
-   COLOUR and TYPE: cobalt ground, sand and slate squares, coral accent; Rubik
-   LAYOUT: one column, title, board, status, controls, puzzle strip */
+   COLOUR and TYPE: cobalt ground, sand and slate squares, coral accent, gold for wins; Rubik
+   LAYOUT: one screen at a time: home, levels, game, settings, rules, customize */
 :root{color-scheme:light dark;--bg:light-dark(#2a44c9,#121a4a);--panel:light-dark(#3651d6,#1b2560);--ink:#fff;--soft:light-dark(#d9defa,#aab3e6);
 --lt:#f1e9d8;--dk:#8c97c9;--acc:#ff5a3c;--win:#ffd23f;--pw:#fffaf0;--pb:#1b1d2e}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Rubik,system-ui,sans-serif;overflow-x:clip;min-height:100vh}
-main{max-width:520px;margin:0 auto;padding:20px 16px 40px;display:flex;flex-direction:column;gap:16px}
-header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
-h1{font-size:32px;line-height:1.05;margin:0;font-weight:700}
-.tag{color:var(--soft);font-size:15px}
-.board{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:repeat(5,minmax(0,1fr));aspect-ratio:1;border-radius:14px;overflow:hidden;box-shadow:0 14px 0 rgba(0,0,0,.18),0 24px 40px rgba(0,0,0,.25);touch-action:manipulation}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Rubik,system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+.scr{display:none;max-width:520px;margin:0 auto;min-height:100%;padding:calc(14px + env(safe-area-inset-top)) 16px calc(28px + env(safe-area-inset-bottom));flex-direction:column;gap:18px}
+.scr.on{display:flex}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+.top h2{flex:1;margin:0;font-size:22px;font-weight:700;line-height:1.1}
+.ico{width:48px;height:48px;flex:none;border-radius:50%;border:0;background:var(--panel);color:var(--ink);display:grid;place-items:center;cursor:pointer;padding:0}
+.ico svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+button{font-family:inherit}
+button:focus-visible,.tile:focus-visible{outline:3px solid var(--win);outline-offset:2px}
+/* home */
+.hero{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:30px;text-align:center}
+.logo{display:grid;grid-template-columns:repeat(5,22px);grid-template-rows:repeat(5,22px);border-radius:10px;overflow:hidden;box-shadow:0 8px 0 rgba(0,0,0,.18)}
+.logo i{background:var(--dk)}.logo i:nth-child(odd){background:var(--lt)}.logo i.a{background:var(--acc)}.logo i.g{background:var(--win)}
+h1{font-size:44px;line-height:1;margin:0;font-weight:700;letter-spacing:-.5px}
+.sub{color:var(--soft);margin:6px 0 0}
+.menu{display:flex;flex-direction:column;gap:12px;width:100%;max-width:340px}
+.big{min-height:60px;border-radius:16px;border:0;background:var(--pw);color:var(--pb);font:700 20px Rubik,system-ui,sans-serif;cursor:pointer;box-shadow:0 6px 0 rgba(0,0,0,.2);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.15;padding:8px}
+.big small{font-weight:400;font-size:14px;opacity:.75}
+.big.main{background:var(--acc);color:#fff;min-height:72px;font-size:24px}
+.big:active{transform:translateY(3px);box-shadow:0 3px 0 rgba(0,0,0,.2)}
+/* game */
+.glab{flex:1;text-align:center;font-weight:700;font-size:20px}
+.glab small{display:block;font-weight:400;font-size:13px;color:var(--soft)}
+.gtop .ghost{visibility:hidden}
+.board{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:repeat(5,minmax(0,1fr));aspect-ratio:1;border-radius:14px;overflow:hidden;box-shadow:0 14px 0 rgba(0,0,0,.18),0 24px 40px rgba(0,0,0,.25);touch-action:manipulation;margin-top:auto}
 .sq{aspect-ratio:1;position:relative;border:0;padding:0;margin:0;cursor:pointer;display:grid;place-items:center;font:inherit}
 .sq.l{background:var(--lt)}.sq.d{background:var(--dk)}
 .sq:focus-visible{outline:3px solid var(--win);outline-offset:-3px;z-index:2}
@@ -35,41 +53,105 @@ h1{font-size:32px;line-height:1.05;margin:0;font-weight:700}
 .sq svg{position:relative;width:84%;height:84%;filter:drop-shadow(0 3px 0 rgba(0,0,0,.2));transition:transform .15s}
 .sq.sel svg{transform:translateY(-4px)}
 .co{position:absolute;font-size:13px;font-weight:500;color:rgba(27,29,46,.55);line-height:1}
-.co.f{right:4px;bottom:3px}.co.r{left:4px;top:3px}
+.co.f{left:4px;bottom:3px}.co.r{right:4px;top:3px}
 .w .b{fill:var(--pw);stroke:var(--pb)}.k .b{fill:var(--pb);stroke:var(--pw)}
 .w .x{stroke:var(--pb);fill:none}.k .x{stroke:var(--pw);fill:none}
-.status{background:var(--panel);border-radius:12px;padding:14px 16px;min-height:76px}
-.status b{display:block;font-size:20px;line-height:1.2}
-.status span{color:var(--soft)}
-.status.won{background:var(--win);color:var(--pb)}.status.won span{color:#4a4020}
-.status.bad{background:var(--acc)}.status.bad span{color:#fff}
-.ctl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
-button.btn{min-height:48px;border-radius:10px;border:0;background:var(--pw);color:var(--pb);font:500 15px Rubik,system-ui,sans-serif;cursor:pointer;padding:0 2px}
-button.btn:disabled{opacity:.45;cursor:default}
-button.btn:focus-visible,.chip:focus-visible{outline:3px solid var(--win);outline-offset:2px}
-.strip{display:flex;flex-wrap:wrap;gap:6px}
-.strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}.chip{width:auto;height:44px;border-radius:10px;border:2px solid var(--soft);background:transparent;color:var(--ink);font:500 15px Rubik,system-ui,sans-serif;cursor:pointer}
-.chip.on{background:var(--pw);color:var(--pb);border-color:var(--pw)}
-.chip.ok{border-color:var(--win);box-shadow:inset 0 -5px 0 var(--win)}
-h2{font-size:17px;margin:4px 0 0;font-weight:500}
-.lvl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.chip2{min-height:44px;border-radius:10px;border:2px solid var(--soft);background:transparent;color:var(--ink);font:500 15px Rubik,system-ui,sans-serif;cursor:pointer}.chip2.on{background:var(--pw);color:var(--pb);border-color:var(--pw)}.chip2:focus-visible{outline:3px solid var(--win);outline-offset:2px}
-.status.lost{background:var(--pb)}
-.note{color:var(--soft);font-size:14px;margin:0}
-@media(prefers-reduced-motion:reduce){.sq svg{transition:none}}
+.ctl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:auto;padding-top:8px}
+.tool{min-height:64px;border-radius:14px;border:0;background:var(--pw);color:var(--pb);font:500 15px Rubik,system-ui,sans-serif;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;box-shadow:0 5px 0 rgba(0,0,0,.2)}
+.tool svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.tool:disabled{opacity:.45;cursor:default}
+/* levels */
+.cnt{color:var(--soft);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.tile{aspect-ratio:1;border-radius:12px;border:3px solid transparent;font:700 18px Rubik,system-ui,sans-serif;cursor:pointer;background:var(--pw);color:var(--pb)}
+.tile.done{border-color:var(--win);box-shadow:0 0 0 2px rgba(255,210,63,.35)}
+.tile.cur{border-color:var(--acc);box-shadow:0 0 0 3px rgba(255,90,60,.45);background:#fff}
+.tile.lock{background:rgba(255,255,255,.12);color:rgba(255,255,255,.45);cursor:default}
+/* settings, rules */
+.card{background:var(--panel);border-radius:16px;padding:16px}
+.card h3{margin:0 0 4px;font-size:18px}
+.card p,.card li{color:var(--soft);margin:0}
+.card ul{margin:6px 0 0;padding-left:20px}
+.card+.card{margin-top:0}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+.seg button{min-height:48px;border-radius:12px;border:2px solid var(--soft);background:transparent;color:var(--ink);font:500 16px Rubik,system-ui,sans-serif;cursor:pointer}
+.seg button[aria-checked=true]{background:var(--pw);color:var(--pb);border-color:var(--pw)}
+.soon{flex:1;display:grid;place-items:center;text-align:center;color:var(--soft)}
+/* end of game */
+.ov{position:fixed;inset:0;background:rgba(10,14,40,.55);display:none;place-items:center;padding:20px;z-index:10}
+.ov.on{display:grid}
+.pop{background:var(--pw);color:var(--pb);border-radius:20px;padding:24px 20px 20px;width:100%;max-width:360px;text-align:center;box-shadow:0 12px 0 rgba(0,0,0,.2);animation:pop .35s cubic-bezier(.2,1.4,.4,1)}
+.pop h3{margin:0;font-size:28px;line-height:1.1}
+.pop p{margin:8px 0 18px;color:#4a4f6a}
+.pop .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pop button{min-height:52px;border-radius:14px;border:0;font:700 17px Rubik,system-ui,sans-serif;cursor:pointer;background:#e7e2d4;color:var(--pb)}
+.pop button.go{background:var(--acc);color:#fff}
+.pop.won{border-top:8px solid var(--win)}.pop.lost{border-top:8px solid var(--acc)}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:11;width:100%;height:100%}
+@keyframes pop{from{transform:scale(.8);opacity:0}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){.sq svg{transition:none}.pop{animation:none}}
 </style></head><body>
-<main>
-<header><h1>Five by Five</h1><span class="tag">Shuffled 5x5 chess against the computer</span></header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-help" viewBox="0 0 24 24"><path d="M9.2 9a3 3 0 1 1 4.3 2.7c-.9.5-1.5 1.2-1.5 2.3"/><circle cx="12" cy="18" r=".6" fill="currentColor"/></symbol>
+<symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="6.6"/><circle cx="12" cy="12" r="2.4"/><path d="M19.20 12.00L21.60 12.00M17.09 17.09L18.79 18.79M12.00 19.20L12.00 21.60M6.91 17.09L5.21 18.79M4.80 12.00L2.40 12.00M6.91 6.91L5.21 5.21M12.00 4.80L12.00 2.40M17.09 6.91L18.79 5.21" stroke-width="3.6" stroke-linecap="butt"/></symbol>
+<symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7M6 9.5V20h12V9.5"/></symbol>
+<symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></symbol>
+<symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></symbol>
+<symbol id="i-redo" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></symbol>
+</svg>
+
+<section class="scr" id="s-home">
+<div class="top"><button class="ico" data-go="rules" aria-label="How to play"><svg><use href="#i-help"/></svg></button><button class="ico" data-go="settings" aria-label="Settings"><svg><use href="#i-gear"/></svg></button></div>
+<div class="hero">
+<div><div class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="a"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="g"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+<div><h1>Five by Five</h1><p class="sub">Shuffled 5x5 chess puzzles</p></div>
+<div class="menu">
+<button class="big main" id="play"><span id="playT">Play</span><small id="playS">Level 1</small></button>
+<button class="big" data-go="levels">Level select</button>
+<button class="big" data-go="custom">Customize</button>
+</div></div>
+</section>
+
+<section class="scr" id="s-levels">
+<div class="top"><button class="ico" data-back aria-label="Back"><svg><use href="#i-back"/></svg></button><h2>Levels</h2><span class="cnt" id="cnt"></span></div>
+<div class="grid" id="grid"></div>
+</section>
+
+<section class="scr" id="s-game">
+<div class="top gtop"><button class="ico" data-back aria-label="Home"><svg><use href="#i-home"/></svg></button><div class="glab" id="glab">Level 1</div><span class="ico ghost"></span></div>
 <div class="board" id="bd" role="grid" aria-label="Chess board"></div>
-<div class="status" id="st" aria-live="polite"><b>Loading</b><span></span></div>
 <div class="ctl">
-<button class="btn" id="prev" aria-label="Previous level">Prev</button><button class="btn" id="reset">Restart</button><button class="btn" id="hint">Hint</button>
-<button class="btn" id="undo">Undo</button><button class="btn" id="next" aria-label="Next level">Next</button>
+<button class="tool" id="hint"><svg aria-hidden="true"><use href="#i-bulb"/></svg>Hint</button>
+<button class="tool" id="undo"><svg aria-hidden="true"><use href="#i-undo"/></svg>Undo</button>
+<button class="tool" id="reset"><svg aria-hidden="true"><use href="#i-redo"/></svg>Restart</button>
 </div>
-<div class="lvl" role="radiogroup" aria-label="Computer strength"><button class="chip2" data-l="0">Easy</button><button class="chip2" data-l="1">Normal</button><button class="chip2" data-l="2">Hard</button></div>
-<h2><span id="rng">Levels</span> <span id="cnt" class="tag"></span></h2>
-<div class="strip" id="strip"></div>
-<p class="note">Prototype. You play white (light pieces, moving up) and move first. Each level keeps pawns on ranks 2 and 4 and shuffles the pieces on ranks 1 and 5, separately for each side. Hint shows a strong move for you (yellow outline on the piece, dashed circle on the target). Every level has been beaten in a recorded test game against the Hard computer. Rules used here: pawns move one square, no castling or en passant, pawns promote to a queen. You win by checkmate, or when black has no legal move at all (stalemate). You lose if you are checkmated, if you have no legal move, when the same position appears three times, or when you can no longer checkmate (only your king left, or a lone bishop or knight against a bare king). A yellow bar under a level number means you beat the computer on that level.</p>
-</main>
+<p id="live" class="cnt" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)"></p>
+</section>
+
+<section class="scr" id="s-settings">
+<div class="top"><button class="ico" data-back aria-label="Back"><svg><use href="#i-back"/></svg></button><h2>Settings</h2></div>
+<div class="card"><h3>Difficulty</h3><p>How strong the computer plays. Every level has been beaten against Hard.</p>
+<div class="seg" id="diff" role="radiogroup" aria-label="Difficulty"><button data-l="0" role="radio">Easy</button><button data-l="1" role="radio">Normal</button><button data-l="2" role="radio">Hard</button></div></div>
+</section>
+
+<section class="scr" id="s-rules">
+<div class="top"><button class="ico" data-back aria-label="Back"><svg><use href="#i-back"/></svg></button><h2>How to play</h2></div>
+<div class="card"><h3>The goal</h3><p>Checkmate the computer's king. You play White (the light pieces, moving up the board) and you always move first.</p></div>
+<div class="card"><h3>The board</h3><p>A 5 by 5 board. Each side has a king, queen, rook, bishop, knight and five pawns. Pawns start on the second and fourth rows. The other pieces are shuffled into a new order every level, separately for each side.</p></div>
+<div class="card"><h3>How pieces move</h3><ul><li>All pieces move as in normal chess.</li><li>Pawns move one square forward and capture one square diagonally forward.</li><li>A pawn that reaches the far row becomes a queen.</li><li>There is no castling and no en passant.</li></ul></div>
+<div class="card"><h3>Winning and losing</h3><ul><li>You win by checkmate, or when Black has no legal move left.</li><li>You lose if you are checkmated or have no legal move.</li><li>You also lose if the same position appears three times, or if you can no longer give checkmate (only your king left, or a lone bishop or knight against a bare king).</li></ul></div>
+<div class="card"><h3>Buttons</h3><ul><li>Hint: shows a strong move. The piece gets a gold outline and the target square a dashed circle.</li><li>Undo: takes back your last move and the computer's reply.</li><li>Restart: starts the level again.</li></ul></div>
+<div class="card"><h3>Levels</h3><p>Beat a level to unlock the next one. Gold outline: beaten. Red outline: your current level. Grey: still locked. Every level has been beaten in a test game against the Hard computer.</p></div>
+</section>
+
+<section class="scr" id="s-custom">
+<div class="top"><button class="ico" data-back aria-label="Back"><svg><use href="#i-back"/></svg></button><h2>Customize</h2></div>
+<div class="soon"><div><h3 style="margin:0 0 6px;color:var(--ink)">Coming soon</h3><p style="margin:0">Colour themes and piece sets will live here.</p></div></div>
+</section>
+
+<div class="ov" id="ov"><div class="pop" role="dialog" aria-modal="true" aria-labelledby="ovT"><h3 id="ovT"></h3><p id="ovP"></p><div class="row"><button id="ovA"></button><button class="go" id="ovB"></button></div></div></div>
+<canvas id="fx" aria-hidden="true"></canvas>
 <script>
 {
 // 5x5 chess engine. Board: array of 25, index = r*5+f, r=0 is rank 1 (white side).
@@ -192,25 +274,73 @@ const NAME={K:'king',Q:'queen',R:'rook',B:'bishop',N:'knight',P:'pawn'};
 const pieceSvg=p=>{const W=p===p.toUpperCase(),t=p.toUpperCase();return `<svg viewBox="0 0 40 40" class="${W?'w':'k'}" aria-hidden="true"><g stroke-width="1.8" stroke-linejoin="round">${SVG[t]}${base}</g></svg>`};
 const $=id=>document.getElementById(id);
 const LV=[{d:2,n:150,name:'Easy'},{d:3,n:25,name:'Normal'},{d:5,n:0,name:'Hard'}];
-let solved=new Set(),lvl=1,idx=0;
-try{solved=new Set(JSON.parse(localStorage.getItem('fxf2-won')||'[]'));lvl=+(localStorage.getItem('fxf-lvl')??1)||0;idx=Math.min(PUZ.length-1,+localStorage.getItem('fxf2-idx')||0)}catch(e){}
-const store=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
-let b,hint=null,sel=null,last=null,busy=false,state='play',msg=['',''],hist=[],reps={};
+const store=(k,v)=>{try{v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}};
+let solved=new Set(),lvl=1,idx=0,saved=null;
+try{solved=new Set(JSON.parse(localStorage.getItem('fxf2-won')||'[]'));lvl=+(localStorage.getItem('fxf-lvl')??1)||0;saved=JSON.parse(localStorage.getItem('fxf3-save')||'null')}catch(e){}
+// Levels unlock in order: the current level is the first one not yet beaten.
+const cur=()=>{let i=0;while(i<PUZ.length&&solved.has(i))i++;return Math.min(i,PUZ.length-1)};
+const allDone=()=>solved.size>=PUZ.length&&cur()===PUZ.length-1&&solved.has(PUZ.length-1);
+let b,hint=null,sel=null,last=null,busy=false,state='play',hist=[],reps={},timer=null;
 const sqName=s=>'abcde'[s%5]+(((s/5)|0)+1);
 const NM=p=>NAME[p.toUpperCase()];
 const key=(bd,c)=>bd.join()+c;
-function load(i){idx=(i+PUZ.length)%PUZ.length;store('fxf2-idx',idx);
-  const [pw,pb=pw.toLowerCase()]=PUZ[idx].split('/');b=Array(25).fill('');for(let f=0;f<5;f++){b[f]=pw[f];b[5+f]='P';b[15+f]='p';b[20+f]=pb[f];}
-  sel=null;last=null;hint=null;busy=false;state='play';hist=[];reps={};reps[key(b,'w')]=1;
-  msg=[`Level ${idx+1}: your move`,'Checkmate the black king before the computer mates yours.'];render();}
+const say=t=>{$('live').textContent=t};
+
+/* ---------- navigation ---------- */
+let screen='home';
+function show(name,push=true){
+  if(name!=='game'){closeOv();fxStop=true;}
+  document.querySelectorAll('.scr').forEach(s=>s.classList.toggle('on',s.id==='s-'+name));
+  screen=name;if(push==='replace')history.replaceState({s:name},'');else if(push)history.pushState({s:name},'');
+  if(name==='home')renderHome();if(name==='levels')renderLevels();if(name==='settings')renderSettings();
+  window.scrollTo(0,0);
+}
+addEventListener('popstate',e=>show((e.state&&e.state.s)||'home',false));
+document.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g){show(g.dataset.go);return;}
+  if(e.target.closest('[data-back]'))goHome();});
+function goHome(){if(history.state&&history.state.s!=='home')history.back();else show('home',false);}
+
+/* ---------- home ---------- */
+function renderHome(){
+  const c=saved&&saved.hist&&saved.hist.length;
+  $('playT').textContent=c?'Continue':'Play';
+  $('playS').textContent=c?`Level ${saved.idx+1}`:allDone()?'All levels beaten':`Level ${cur()+1}`;
+}
+$('play').onclick=()=>{if(saved&&saved.hist&&saved.hist.length)resume();else load(cur());show('game');};
+
+/* ---------- level select ---------- */
+function renderLevels(){
+  const c=cur();let h='';
+  for(let i=0;i<PUZ.length;i++){const done=solved.has(i)&&i!==c||(i===c&&allDone()),isCur=i===c&&!allDone(),lock=i>c;
+    h+=`<button class="tile${done?' done':''}${isCur?' cur':''}${lock?' lock':''}" data-i="${i}"${lock?' disabled':''} aria-label="Level ${i+1}${done?', beaten':isCur?', current level':', locked'}">${i+1}</button>`;}
+  $('grid').innerHTML=h;$('cnt').textContent=`${solved.size} of ${PUZ.length}`;
+  const t=$('grid').children[c];if(t)requestAnimationFrame(()=>t.scrollIntoView({block:'center'}));
+}
+$('grid').addEventListener('click',e=>{const t=e.target.closest('.tile');if(!t||t.disabled)return;load(+t.dataset.i);show('game','replace');});
+
+/* ---------- settings ---------- */
+function renderSettings(){document.querySelectorAll('#diff button').forEach(c=>c.setAttribute('aria-checked',+c.dataset.l===lvl))}
+$('diff').addEventListener('click',e=>{const t=e.target.closest('button');if(t){lvl=+t.dataset.l;store('fxf-lvl',lvl);renderSettings();}});
+
+/* ---------- game ---------- */
+function save(){saved=state==='play'&&hist.length?{idx,b,hist,last,reps}:null;store('fxf3-save',saved?JSON.stringify(saved):null);}
+function fresh(i){idx=i;const [pw,pb=pw.toLowerCase()]=PUZ[idx].split('/');b=Array(25).fill('');for(let f=0;f<5;f++){b[f]=pw[f];b[5+f]='P';b[15+f]='p';b[20+f]=pb[f];}}
+function load(i){clearTimeout(timer);fresh((i+PUZ.length)%PUZ.length);
+  sel=null;last=null;hint=null;busy=false;state='play';hist=[];reps={};reps[key(b,'w')]=1;save();closeOv();render();}
+function resume(){clearTimeout(timer);idx=saved.idx;b=saved.b;hist=saved.hist;last=saved.last;reps=saved.reps;sel=null;hint=null;busy=false;state='play';closeOv();render();}
+function win(why){state='won';solved.add(idx);store('fxf2-won',JSON.stringify([...solved]));
+  const nx=idx+1<PUZ.length?idx+1:null;
+  openOv('won',why,nx!==null?`Level ${idx+1} beaten on ${LV[lvl].name}.`:'That was the last level. Every level is beaten.',
+    'Home',goHome,nx!==null?'Next level':'Level select',()=>nx!==null?load(nx):show('levels','replace'));
+  confetti();}
+function lose(t,p){state='lost';openOv('lost',t,p,'Undo',undo,'Try again',()=>load(idx));}
 function over(c){ // check game end with side c to move; returns true if ended
   const st=E.status(b,c);
-  if(st==='mate'){state=c==='b'?'won':'lost';if(c==='b'){solved.add(idx);store('fxf2-won',JSON.stringify([...solved]));}
-    msg=c==='b'?['Checkmate, you win',`Solved on ${LV[lvl].name}. Tap Next for the next level.`]:['Checkmate, computer wins','Tap Restart to try this level again, or Undo.'];return true;}
-  if(st==='stalemate'){if(c==='b'){state='won';solved.add(idx);store('fxf2-won',JSON.stringify([...solved]));msg=['Stalemate, you win',`Black has no legal move left. Solved on ${LV[lvl].name}. Tap Next for the next level.`];}else{state='lost';msg=['Stalemate, you lose','You have no legal move left. Tap Restart or Undo.'];}return true;}
-  if((reps[key(b,c)]||0)>=3){state='lost';msg=['Repetition, you lose','The same position appeared three times. Tap Restart or Undo.'];return true;}
+  if(st==='mate'){c==='b'?win('Checkmate!'):lose('Checkmated','The computer mated your king.');return true;}
+  if(st==='stalemate'){c==='b'?win('Stalemate, you win!'):lose('Stalemate','You have no legal move left.');return true;}
+  if((reps[key(b,c)]||0)>=3){lose('Repetition','The same position appeared three times.');return true;}
   const wm=b.filter(p=>p&&p!=='K'&&p===p.toUpperCase()),bm=b.filter(p=>p&&p!=='k'&&p===p.toLowerCase());
-  if(!wm.length||(wm.length===1&&'BN'.includes(wm[0])&&!bm.length)){state='lost';msg=['Mate is impossible, you lose',(wm.length?'A lone '+NAME[wm[0]]+' cannot checkmate a bare king.':'You have only your king left, so you can never checkmate.')+' Tap Restart or Undo.'];return true;}
+  if(!wm.length||(wm.length===1&&'BN'.includes(wm[0])&&!bm.length)){lose('Mate is impossible',wm.length?'A lone '+NAME[wm[0]]+' cannot checkmate a bare king.':'Only your king is left, so you can never checkmate.');return true;}
   return false;}
 function render(){
   const moves=sel!==null?E.legal(b,'w').filter(m=>m.from===sel):[];
@@ -218,13 +348,10 @@ function render(){
   let h='';for(let r=4;r>=0;r--)for(let f=0;f<5;f++){const s=r*5+f,p=b[s],tgt=moves.some(m=>m.to===s);
     const cls=['sq',(r+f)%2?'l':'d',s===sel?'sel':'',last&&(last.from===s||last.to===s)?'last':'',s===chk?'chk':'',hint&&hint.from===s?'hint':'',hint&&hint.to===s?'hint tgt':''].join(' ');
     const lab=sqName(s)+(p?' '+(p===p.toUpperCase()?'white ':'black ')+NM(p):'');
-    h+=`<button class="${cls}" data-s="${s}" role="gridcell" aria-label="${lab}">${p?pieceSvg(p):''}${tgt?(p?'<i class="ring"></i>':'<i class="dot"></i>'):''}${f===4?`<span class="co r" style="left:auto;right:4px">${r+1}</span>`:''}${r===0?`<span class="co f" style="right:auto;left:4px">${'abcde'[f]}</span>`:''}</button>`;}
+    h+=`<button class="${cls}" data-s="${s}" role="gridcell" aria-label="${lab}">${p?pieceSvg(p):''}${tgt?(p?'<i class="ring"></i>':'<i class="dot"></i>'):''}${f===4?`<span class="co r">${r+1}</span>`:''}${r===0?`<span class="co f">${'abcde'[f]}</span>`:''}</button>`;}
   $('bd').innerHTML=h;
-  const st=$('st');st.className='status'+({won:' won',lost:' lost',draw:''}[state]||'');st.querySelector('b').textContent=msg[0];st.querySelector('span').textContent=msg[1];
-  const pg=Math.floor(idx/10)*10;
-  $('strip').innerHTML=PUZ.slice(pg,pg+10).map((p,j)=>{const i=pg+j;return `<button class="chip${i===idx?' on':''}${solved.has(i)?' ok':''}" data-i="${i}" aria-label="Level ${i+1}, white ${p.split('/')[0].split('').map(x=>NAME[x]).join(' ')}${solved.has(i)?', won':''}">${i+1}</button>`}).join('');
-  document.querySelectorAll('.chip2').forEach(c=>{const on=+c.dataset.l===lvl;c.classList.toggle('on',on);c.setAttribute('aria-checked',on)});
-  $('undo').disabled=busy||!hist.length;$('hint').disabled=busy||state!=='play';$('cnt').textContent=`${solved.size} of ${PUZ.length} won`;$('rng').textContent=`Levels ${pg+1} to ${Math.min(pg+10,PUZ.length)}`;
+  $('glab').innerHTML=`Level ${idx+1}<small>${LV[lvl].name}</small>`;
+  $('undo').disabled=busy||!hist.length;$('hint').disabled=busy||state!=='play';$('reset').disabled=busy&&!hist.length;
 }
 function tap(s){
   if(busy||state!=='play')return;
@@ -236,24 +363,53 @@ function tap(s){
 const desc=(m,bd)=>`${NM(bd[m.from])} ${sqName(m.from)} to ${sqName(m.to)}${bd[m.to]?', takes '+NM(bd[m.to]):''}${m.promo?', promotes':''}`;
 function move(m){
   hist.push({b:b.slice(),last,reps:{...reps}});
-  const d=desc(m,b);b=E.apply(b,m);last=m;sel=null;hint=null;reps[key(b,'b')]=(reps[key(b,'b')]||0)+1;
-  if(over('b')){render();return;}
-  busy=true;msg=['Black is thinking',`You played ${d}.`];render();
-  const wait=350+Math.random()*550+(Math.random()<.1?400:0),t0=performance.now();
-  setTimeout(()=>{const L=LV[lvl];
+  b=E.apply(b,m);last=m;sel=null;hint=null;reps[key(b,'b')]=(reps[key(b,'b')]||0)+1;
+  if(over('b')){save();render();return;}
+  busy=true;render();
+  const wait=350+Math.random()*550+(Math.random()<.1?400:0),t0=performance.now(),me=idx;
+  timer=setTimeout(()=>{const L=LV[lvl];
     const r=E.think(b,'b',L.d,L.n,nb=>reps[key(nb,'w')]>=2?'win':null);
-    setTimeout(()=>blackMoves(r),Math.max(0,wait-(performance.now()-t0)));},40);
+    timer=setTimeout(()=>{if(me===idx&&busy)blackMoves(r)},Math.max(0,wait-(performance.now()-t0)));},40);
 }
-function blackMoves(r){{
-    const d2=desc(r,b);b=E.apply(b,r);last=r;busy=false;reps[key(b,'w')]=(reps[key(b,'w')]||0)+1;
-    if(!over('w'))msg=[E.inCheck(b,'w')?'Check, your move':'Your move',`Black played ${d2}.`];render();}}
+function blackMoves(r){
+  const d=desc(r,b);b=E.apply(b,r);last=r;busy=false;reps[key(b,'w')]=(reps[key(b,'w')]||0)+1;
+  if(!over('w'))say((E.inCheck(b,'w')?'Check. ':'')+'Black played '+d+'.');save();render();}
+function undo(){if(busy||!hist.length)return;const h=hist.pop();b=h.b;last=h.last;reps=h.reps;sel=null;hint=null;state='play';closeOv();save();render();}
 $('bd').addEventListener('click',e=>{const t=e.target.closest('.sq');if(t)tap(+t.dataset.s)});
-$('strip').addEventListener('click',e=>{const t=e.target.closest('.chip');if(t)load(+t.dataset.i)});
-document.querySelector('.lvl').addEventListener('click',e=>{const t=e.target.closest('.chip2');if(t){lvl=+t.dataset.l;store('fxf-lvl',lvl);render();}});
-$('prev').onclick=()=>load(idx-1);$('next').onclick=()=>load(idx+1);$('reset').onclick=()=>load(idx);
-$('hint').onclick=()=>{if(busy||state!=='play')return;$('hint').disabled=true;msg=['Finding a good move','One moment.'];render();setTimeout(()=>{const m=E.think(b,'w',4,0,nb=>reps[key(nb,'b')]>=2?'loss':null);if(!m)return;hint=m;sel=null;msg=['Hint',`Move your ${NM(b[m.from])} from ${sqName(m.from)} to ${sqName(m.to)}.`];render();},40);};
-$('undo').onclick=()=>{if(busy||!hist.length)return;const h=hist.pop();b=h.b;last=h.last;reps=h.reps;sel=null;hint=null;state='play';msg=['Your move','Last move pair taken back.'];render();};
-load(idx);
+$('reset').onclick=()=>load(idx);
+$('undo').onclick=undo;
+$('hint').onclick=()=>{if(busy||state!=='play')return;$('hint').disabled=true;setTimeout(()=>{const m=E.think(b,'w',4,0,nb=>reps[key(nb,'b')]>=2?'loss':null);if(!m)return;hint=m;sel=null;say(`Hint: move your ${NM(b[m.from])} from ${sqName(m.from)} to ${sqName(m.to)}.`);render();},40);};
+
+/* ---------- end of game popup ---------- */
+function openOv(kind,t,p,a,fa,bt,fb){const pop=$('ov').firstElementChild;pop.className='pop '+kind;$('ovT').textContent=t;$('ovP').textContent=p;
+  $('ovA').textContent=a;$('ovA').onclick=fa;$('ovB').textContent=bt;$('ovB').onclick=fb;$('ov').classList.add('on');setTimeout(()=>$('ovB').focus(),50);}
+function closeOv(){$('ov').classList.remove('on');}
+
+/* ---------- confetti and fireworks ---------- */
+let fxStop=false;
+function confetti(){
+  fxStop=false;
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  const cv=$('fx'),dpr=Math.min(2,devicePixelRatio||1),W=innerWidth,H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;
+  const x=cv.getContext('2d');x.scale(dpr,dpr);
+  const COL=['#ffd23f','#ff5a3c','#fffaf0','#8c97c9','#f1e9d8','#5fd3a6'],P=[];
+  const burst=(bx,by,n,spd)=>{for(let i=0;i<n;i++){const a=Math.random()*Math.PI*2,v=spd*(.4+Math.random()*.8);
+    P.push({x:bx,y:by,vx:Math.cos(a)*v,vy:Math.sin(a)*v-spd*.35,r:Math.random()*6.28,vr:(Math.random()-.5)*.4,w:6+Math.random()*6,h:4+Math.random()*4,c:COL[i%COL.length],life:1,fw:n<60});}};
+  for(let i=0;i<70;i++)P.push({x:Math.random()*W,y:-20-Math.random()*H*.5,vx:(Math.random()-.5)*2,vy:2+Math.random()*3,r:Math.random()*6.28,vr:(Math.random()-.5)*.3,w:7+Math.random()*7,h:4+Math.random()*5,c:COL[i%COL.length],life:1});
+  const shots=[[.25,.3,0],[.75,.25,350],[.5,.18,700],[.3,.22,1100],[.7,.32,1400]];
+  shots.forEach(([fx,fy,t])=>setTimeout(()=>burst(W*fx,H*fy,45,7),t));
+  const t0=performance.now();
+  (function step(now){x.clearRect(0,0,W,H);let alive=false;
+    for(const p of P){p.vy+=.12;p.vx*=.99;p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;if(p.fw)p.life-=.009;
+      if(p.y<H+20&&p.life>0){alive=true;x.save();x.globalAlpha=Math.max(0,p.life);x.translate(p.x,p.y);x.rotate(p.r);x.fillStyle=p.c;
+        if(p.fw){x.beginPath();x.arc(0,0,p.h/1.6,0,6.28);x.fill();}else x.fillRect(-p.w/2,-p.h/2,p.w,p.h*Math.abs(Math.cos(p.r*2)));x.restore();}}
+    if(!fxStop&&(alive||now-t0<1600))requestAnimationFrame(step);else x.clearRect(0,0,W,H);})(t0);
+}
+
+/* ---------- start ---------- */
+history.replaceState({s:'home'},'');
+if(saved&&saved.hist&&saved.hist.length)resume();else load(cur());
+show('home',false);
 }
 </script>
 <script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(()=>{})}</script>

@@ -4,6 +4,13 @@ A 5x5 chess game against the computer. Every level starts with pawns on ranks 2 
 king, queen, rook, bishop and knight shuffled on ranks 1 and 5 (each side shuffled separately).
 You play White and move first.
 
+## Screens
+- Home: Play (shows Continue when a level was left mid game), Level select, Customize (placeholder),
+  how to play (top left) and settings with difficulty (top right).
+- Level select: beaten levels have a gold outline, the current level a red one, later levels are locked.
+- Game: only the board with Hint, Undo and Restart, plus a home button. A win shows confetti and
+  Home or Next level; a loss offers Undo or Try again.
+
 ## Rules
 - Pawns move one square, no castling, no en passant, promotion is always to a queen.
 - You win by checkmating Black, or when Black has no legal move (stalemate).
